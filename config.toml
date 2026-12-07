@@ -1,0 +1,19 @@
+# Routing policy and extraction settings. Every value here changes what reaches a person.
+
+[extraction]
+# rules  : deterministic parsers only (free, offline, known layouts only)
+# llm    : LLM for every document
+# hybrid : rules first; escalate to the LLM when rules fail validation or meet an unknown layout
+strategy = "hybrid"
+max_repair_attempts = 2
+ocr = true
+
+[routing]
+# Any field whose grounded confidence is below this goes to review.
+confidence_threshold = 0.80
+# A person always looks at a large loss, however clean the extraction.
+large_loss_threshold = 100000
+
+[llm]
+provider = "anthropic"          # anthropic | bedrock
+model = "claude-sonnet-5-5"     # or set LLM_MODEL / BEDROCK_MODEL_ID

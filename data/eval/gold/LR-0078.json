@@ -1,0 +1,194 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Prairie Delivery Corp.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-09-17",
+  "policy_periods": [
+    {
+      "policy_number": "CA 3167862 01",
+      "effective_date": "2022-07-01",
+      "expiration_date": "2023-07-01",
+      "claim_count": 2,
+      "total_incurred": "4017.15"
+    },
+    {
+      "policy_number": "CA 1890240 02",
+      "effective_date": "2023-07-01",
+      "expiration_date": "2024-07-01",
+      "claim_count": 3,
+      "total_incurred": "86959.27"
+    },
+    {
+      "policy_number": "CA 9518255 03",
+      "effective_date": "2024-07-01",
+      "expiration_date": "2025-07-01",
+      "claim_count": 3,
+      "total_incurred": "89004.90"
+    },
+    {
+      "policy_number": "CA 3516609 04",
+      "effective_date": "2025-07-01",
+      "expiration_date": "2026-07-01",
+      "claim_count": 4,
+      "total_incurred": "281699.63"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2022-35671",
+      "policy_number": "CA 3167862 01",
+      "loss_date": "2022-09-24",
+      "report_date": "2022-10-24",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "0.00",
+      "paid_expense": "267.70",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "267.70"
+    },
+    {
+      "claim_number": "GRM-2023-53794",
+      "policy_number": "CA 3167862 01",
+      "loss_date": "2023-05-18",
+      "report_date": "2023-07-02",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "3204.66",
+      "paid_expense": "544.79",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3749.45"
+    },
+    {
+      "claim_number": "GRM-2023-46151",
+      "policy_number": "CA 1890240 02",
+      "loss_date": "2023-12-12",
+      "report_date": "2023-12-12",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "8695.67",
+      "paid_expense": "1460.87",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10156.54"
+    },
+    {
+      "claim_number": "GRM-2024-78668",
+      "policy_number": "CA 1890240 02",
+      "loss_date": "2024-02-02",
+      "report_date": "2024-02-03",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "2107.14",
+      "paid_expense": "198.07",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2305.21"
+    },
+    {
+      "claim_number": "GRM-2024-74608",
+      "policy_number": "CA 1890240 02",
+      "loss_date": "2024-03-25",
+      "report_date": "2024-05-09",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "62602.96",
+      "paid_expense": "11894.56",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "74497.52"
+    },
+    {
+      "claim_number": "GRM-2024-43578",
+      "policy_number": "CA 9518255 03",
+      "loss_date": "2024-08-30",
+      "report_date": "2024-08-30",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "58616.45",
+      "paid_expense": "4572.08",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "63188.53"
+    },
+    {
+      "claim_number": "GRM-2024-22564",
+      "policy_number": "CA 9518255 03",
+      "loss_date": "2024-09-13",
+      "report_date": "2024-09-20",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "15766.21",
+      "paid_expense": "1040.57",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "16806.78"
+    },
+    {
+      "claim_number": "GRM-2024-89083",
+      "policy_number": "CA 9518255 03",
+      "loss_date": "2024-12-10",
+      "report_date": "2024-12-24",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "7590.22",
+      "paid_expense": "1419.37",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "9009.59"
+    },
+    {
+      "claim_number": "GRM-2025-21185",
+      "policy_number": "CA 3516609 04",
+      "loss_date": "2025-09-26",
+      "report_date": "2025-09-28",
+      "status": "Open",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "148025.94",
+      "paid_expense": "30789.40",
+      "reserve": "69212.58",
+      "recovery": "0.00",
+      "total_incurred": "248027.92"
+    },
+    {
+      "claim_number": "GRM-2025-65376",
+      "policy_number": "CA 3516609 04",
+      "loss_date": "2025-11-14",
+      "report_date": "2025-11-21",
+      "status": "Reopened",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "18659.65",
+      "paid_expense": "2033.90",
+      "reserve": "3321.11",
+      "recovery": "0.00",
+      "total_incurred": "24014.66"
+    },
+    {
+      "claim_number": "GRM-2025-20703",
+      "policy_number": "CA 3516609 04",
+      "loss_date": "2025-12-16",
+      "report_date": "2025-12-16",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "6857.45",
+      "paid_expense": "768.03",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7625.48"
+    },
+    {
+      "claim_number": "GRM-2026-97872",
+      "policy_number": "CA 3516609 04",
+      "loss_date": "2026-01-21",
+      "report_date": "2026-01-28",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "5104.47",
+      "paid_expense": "1112.77",
+      "reserve": "0.00",
+      "recovery": "4185.67",
+      "total_incurred": "2031.57"
+    }
+  ]
+}

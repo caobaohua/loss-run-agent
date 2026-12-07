@@ -1,0 +1,116 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Harbor Landscaping Inc.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-02-13",
+  "policy_periods": [
+    {
+      "policy_number": "CI/WC/5858495/1",
+      "effective_date": "2022-01-01",
+      "expiration_date": "2023-01-01",
+      "claim_count": 2,
+      "total_incurred": "12835.08"
+    },
+    {
+      "policy_number": "CI/WC/6302909/2",
+      "effective_date": "2023-01-01",
+      "expiration_date": "2024-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/WC/6558700/3",
+      "effective_date": "2024-01-01",
+      "expiration_date": "2025-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/WC/6675272/4",
+      "effective_date": "2025-01-01",
+      "expiration_date": "2026-01-01",
+      "claim_count": 4,
+      "total_incurred": "20515.37"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-92794-E",
+      "policy_number": "CI/WC/5858495/1",
+      "loss_date": "2022-09-17",
+      "report_date": "2022-10-17",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "10664.37",
+      "paid_expense": "1780.95",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "12445.32"
+    },
+    {
+      "claim_number": "CI-49577-C",
+      "policy_number": "CI/WC/5858495/1",
+      "loss_date": "2022-12-27",
+      "report_date": "2023-01-03",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "0.00",
+      "paid_expense": "389.76",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "389.76"
+    },
+    {
+      "claim_number": "CI-49431-H",
+      "policy_number": "CI/WC/6675272/4",
+      "loss_date": "2025-01-26",
+      "report_date": "2025-03-12",
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "4095.26",
+      "paid_expense": "1003.34",
+      "reserve": "1451.50",
+      "recovery": "0.00",
+      "total_incurred": "6550.10"
+    },
+    {
+      "claim_number": "CI-87224-B",
+      "policy_number": "CI/WC/6675272/4",
+      "loss_date": "2025-03-03",
+      "report_date": "2025-03-06",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "3378.52",
+      "paid_expense": "844.63",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4223.15"
+    },
+    {
+      "claim_number": "CI-51366-D",
+      "policy_number": "CI/WC/6675272/4",
+      "loss_date": "2025-08-08",
+      "report_date": "2025-08-13",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "7875.88",
+      "paid_expense": "1039.62",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8915.50"
+    },
+    {
+      "claim_number": "CI-28162-E",
+      "policy_number": "CI/WC/6675272/4",
+      "loss_date": "2025-08-08",
+      "report_date": "2025-08-08",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "0.00",
+      "paid_expense": "826.62",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "826.62"
+    }
+  ]
+}

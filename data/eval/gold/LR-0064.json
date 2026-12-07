@@ -1,0 +1,155 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Golden Warehousing Corp.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-02-27",
+  "policy_periods": [
+    {
+      "policy_number": "CI/WC/6860483/1",
+      "effective_date": "2022-03-01",
+      "expiration_date": "2023-03-01",
+      "claim_count": 1,
+      "total_incurred": "5825.82"
+    },
+    {
+      "policy_number": "CI/WC/8397435/2",
+      "effective_date": "2023-03-01",
+      "expiration_date": "2024-03-01",
+      "claim_count": 3,
+      "total_incurred": "20248.24"
+    },
+    {
+      "policy_number": "CI/WC/5931861/3",
+      "effective_date": "2024-03-01",
+      "expiration_date": "2025-03-01",
+      "claim_count": 4,
+      "total_incurred": "64347.59"
+    },
+    {
+      "policy_number": "CI/WC/9759811/4",
+      "effective_date": "2025-03-01",
+      "expiration_date": "2026-03-01",
+      "claim_count": 1,
+      "total_incurred": "21234.12"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-20988-B",
+      "policy_number": "CI/WC/6860483/1",
+      "loss_date": "2022-06-02",
+      "report_date": "2022-06-09",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "4858.90",
+      "paid_expense": "966.92",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5825.82"
+    },
+    {
+      "claim_number": "CI-25975-E",
+      "policy_number": "CI/WC/8397435/2",
+      "loss_date": "2023-07-25",
+      "report_date": "2023-07-30",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "5159.10",
+      "paid_expense": "505.59",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5664.69"
+    },
+    {
+      "claim_number": "CI-58905-E",
+      "policy_number": "CI/WC/8397435/2",
+      "loss_date": "2023-09-03",
+      "report_date": "2023-10-03",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "7792.66",
+      "paid_expense": "1722.18",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "9514.84"
+    },
+    {
+      "claim_number": "CI-26988-D",
+      "policy_number": "CI/WC/8397435/2",
+      "loss_date": "2023-11-18",
+      "report_date": "2023-11-23",
+      "status": "Open",
+      "description": "Laceration from box cutter",
+      "paid_loss": "2922.37",
+      "paid_expense": "397.44",
+      "reserve": "1748.90",
+      "recovery": "0.00",
+      "total_incurred": "5068.71"
+    },
+    {
+      "claim_number": "CI-24772-H",
+      "policy_number": "CI/WC/5931861/3",
+      "loss_date": "2024-08-04",
+      "report_date": "2024-08-07",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "0.00",
+      "paid_expense": "813.79",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "813.79"
+    },
+    {
+      "claim_number": "CI-59601-A",
+      "policy_number": "CI/WC/5931861/3",
+      "loss_date": "2024-09-17",
+      "report_date": "2024-11-01",
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "6923.64",
+      "paid_expense": "1550.90",
+      "reserve": "18839.15",
+      "recovery": "0.00",
+      "total_incurred": "27313.69"
+    },
+    {
+      "claim_number": "CI-59344-C",
+      "policy_number": "CI/WC/5931861/3",
+      "loss_date": "2025-01-28",
+      "report_date": "2025-02-02",
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "11817.46",
+      "paid_expense": "614.51",
+      "reserve": "17169.41",
+      "recovery": "0.00",
+      "total_incurred": "29601.38"
+    },
+    {
+      "claim_number": "CI-90316-B",
+      "policy_number": "CI/WC/5931861/3",
+      "loss_date": "2025-02-05",
+      "report_date": "2025-02-08",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "6088.99",
+      "paid_expense": "529.74",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6618.73"
+    },
+    {
+      "claim_number": "CI-69690-C",
+      "policy_number": "CI/WC/9759811/4",
+      "loss_date": "2025-09-26",
+      "report_date": "2025-10-26",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "20242.25",
+      "paid_expense": "991.87",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "21234.12"
+    }
+  ]
+}

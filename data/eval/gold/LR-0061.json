@@ -1,0 +1,83 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Harbor Bakery Inc.",
+  "line_of_business": "General Liability",
+  "valuation_date": "2026-01-26",
+  "policy_periods": [
+    {
+      "policy_number": "GL-2792453-01",
+      "effective_date": "2023-12-01",
+      "expiration_date": "2024-12-01",
+      "claim_count": 1,
+      "total_incurred": "707.54"
+    },
+    {
+      "policy_number": "GL-4039547-02",
+      "effective_date": "2024-12-01",
+      "expiration_date": "2025-12-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "GL-6390834-03",
+      "effective_date": "2025-12-01",
+      "expiration_date": "2026-12-01",
+      "claim_count": 3,
+      "total_incurred": "52870.91"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH24499417",
+      "policy_number": "GL-2792453-01",
+      "loss_date": "2024-06-11",
+      "report_date": "2024-07-26",
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "0.00",
+      "paid_expense": "707.54",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "707.54"
+    },
+    {
+      "claim_number": "BH25368421",
+      "policy_number": "GL-6390834-03",
+      "loss_date": "2025-12-01",
+      "report_date": "2025-12-03",
+      "status": "Open",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "3160.00",
+      "paid_expense": "436.08",
+      "reserve": "7657.77",
+      "recovery": "0.00",
+      "total_incurred": "11253.85"
+    },
+    {
+      "claim_number": "BH26174656",
+      "policy_number": "GL-6390834-03",
+      "loss_date": "2026-01-02",
+      "report_date": "2026-01-02",
+      "status": "Open",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "17367.68",
+      "paid_expense": "1615.19",
+      "reserve": "15215.74",
+      "recovery": "0.00",
+      "total_incurred": "34198.61"
+    },
+    {
+      "claim_number": "BH26193513",
+      "policy_number": "GL-6390834-03",
+      "loss_date": "2026-01-10",
+      "report_date": "2026-01-10",
+      "status": "Open",
+      "description": "Food borne illness complaint",
+      "paid_loss": "2856.10",
+      "paid_expense": "294.18",
+      "reserve": "4268.17",
+      "recovery": "0.00",
+      "total_incurred": "7418.45"
+    }
+  ]
+}

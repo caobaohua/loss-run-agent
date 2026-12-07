@@ -1,0 +1,136 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Ironwood Express Lines LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-05-14",
+  "policy_periods": [
+    {
+      "policy_number": "CI/CA/2525784/1",
+      "effective_date": "2021-08-01",
+      "expiration_date": "2022-08-01",
+      "claim_count": 1,
+      "total_incurred": "10830.39"
+    },
+    {
+      "policy_number": "CI/CA/4515111/2",
+      "effective_date": "2022-08-01",
+      "expiration_date": "2023-08-01",
+      "claim_count": 1,
+      "total_incurred": "12112.72"
+    },
+    {
+      "policy_number": "CI/CA/2911538/3",
+      "effective_date": "2023-08-01",
+      "expiration_date": "2024-08-01",
+      "claim_count": 1,
+      "total_incurred": "8690.00"
+    },
+    {
+      "policy_number": "CI/CA/8671465/4",
+      "effective_date": "2024-08-01",
+      "expiration_date": "2025-08-01",
+      "claim_count": 1,
+      "total_incurred": "19195.32"
+    },
+    {
+      "policy_number": "CI/CA/3879701/5",
+      "effective_date": "2025-08-01",
+      "expiration_date": "2026-08-01",
+      "claim_count": 3,
+      "total_incurred": "29788.77"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-23134-H",
+      "policy_number": "CI/CA/2525784/1",
+      "loss_date": "2021-11-17",
+      "report_date": "2021-11-17",
+      "status": "Open",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "6784.98",
+      "paid_expense": "766.70",
+      "reserve": "3278.71",
+      "recovery": "0.00",
+      "total_incurred": "10830.39"
+    },
+    {
+      "claim_number": "CI-24993-F",
+      "policy_number": "CI/CA/4515111/2",
+      "loss_date": "2023-02-15",
+      "report_date": "2023-02-22",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "10352.75",
+      "paid_expense": "1759.97",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "12112.72"
+    },
+    {
+      "claim_number": "CI-63201-E",
+      "policy_number": "CI/CA/2911538/3",
+      "loss_date": "2024-03-01",
+      "report_date": "2024-03-01",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "7364.41",
+      "paid_expense": "1325.59",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8690.00"
+    },
+    {
+      "claim_number": "CI-34409-E",
+      "policy_number": "CI/CA/8671465/4",
+      "loss_date": "2025-02-08",
+      "report_date": "2025-02-08",
+      "status": "Open",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "16386.93",
+      "paid_expense": "1327.34",
+      "reserve": "1481.05",
+      "recovery": "0.00",
+      "total_incurred": "19195.32"
+    },
+    {
+      "claim_number": "CI-33917-D",
+      "policy_number": "CI/CA/3879701/5",
+      "loss_date": "2025-09-05",
+      "report_date": "2025-09-07",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "5416.77",
+      "paid_expense": "731.26",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6148.03"
+    },
+    {
+      "claim_number": "CI-90832-D",
+      "policy_number": "CI/CA/3879701/5",
+      "loss_date": "2026-01-08",
+      "report_date": "2026-01-13",
+      "status": "Open",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "8354.98",
+      "paid_expense": "877.27",
+      "reserve": "14144.69",
+      "recovery": "0.00",
+      "total_incurred": "23376.94"
+    },
+    {
+      "claim_number": "CI-14350-C",
+      "policy_number": "CI/CA/3879701/5",
+      "loss_date": "2026-01-11",
+      "report_date": "2026-01-13",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "482.28",
+      "paid_expense": "85.36",
+      "reserve": "0.00",
+      "recovery": "303.84",
+      "total_incurred": "263.80"
+    }
+  ]
+}

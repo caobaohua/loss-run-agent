@@ -1,0 +1,70 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Valley Landscaping Corp.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-05-12",
+  "policy_periods": [
+    {
+      "policy_number": "LSIWC31203911",
+      "effective_date": "2023-08-01",
+      "expiration_date": "2024-08-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "LSIWC37518762",
+      "effective_date": "2024-08-01",
+      "expiration_date": "2025-08-01",
+      "claim_count": 3,
+      "total_incurred": "64442.91"
+    },
+    {
+      "policy_number": "LSIWC29029323",
+      "effective_date": "2025-08-01",
+      "expiration_date": "2026-08-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L5769420",
+      "policy_number": "LSIWC37518762",
+      "loss_date": "2024-11-12",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "0.00",
+      "paid_expense": "873.51",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "873.51"
+    },
+    {
+      "claim_number": "L8721205",
+      "policy_number": "LSIWC37518762",
+      "loss_date": "2024-12-28",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "43824.04",
+      "paid_expense": "10167.18",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "53991.22"
+    },
+    {
+      "claim_number": "L8548718",
+      "policy_number": "LSIWC37518762",
+      "loss_date": "2025-03-29",
+      "report_date": null,
+      "status": "Open",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "6585.42",
+      "paid_expense": "1560.74",
+      "reserve": "1432.02",
+      "recovery": "0.00",
+      "total_incurred": "9578.18"
+    }
+  ]
+}

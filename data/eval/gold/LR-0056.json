@@ -1,0 +1,129 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Riverside Roofing LLC",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-10-20",
+  "policy_periods": [
+    {
+      "policy_number": "CI/WC/8856043/1",
+      "effective_date": "2022-09-01",
+      "expiration_date": "2023-09-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/WC/6712378/2",
+      "effective_date": "2023-09-01",
+      "expiration_date": "2024-09-01",
+      "claim_count": 5,
+      "total_incurred": "27161.88"
+    },
+    {
+      "policy_number": "CI/WC/2531333/3",
+      "effective_date": "2024-09-01",
+      "expiration_date": "2025-09-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/WC/6223199/4",
+      "effective_date": "2025-09-01",
+      "expiration_date": "2026-09-01",
+      "claim_count": 2,
+      "total_incurred": "5690.69"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-72857-B",
+      "policy_number": "CI/WC/6712378/2",
+      "loss_date": "2023-09-10",
+      "report_date": "2023-09-11",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "3766.04",
+      "paid_expense": "828.53",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4594.57"
+    },
+    {
+      "claim_number": "CI-75028-D",
+      "policy_number": "CI/WC/6712378/2",
+      "loss_date": "2023-11-30",
+      "report_date": "2023-12-03",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "1579.21",
+      "paid_expense": "393.22",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1972.43"
+    },
+    {
+      "claim_number": "CI-39047-B",
+      "policy_number": "CI/WC/6712378/2",
+      "loss_date": "2024-01-16",
+      "report_date": "2024-01-16",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "6936.46",
+      "paid_expense": "853.18",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7789.64"
+    },
+    {
+      "claim_number": "CI-40098-G",
+      "policy_number": "CI/WC/6712378/2",
+      "loss_date": "2024-02-03",
+      "report_date": "2024-03-19",
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "1579.67",
+      "paid_expense": "77.40",
+      "reserve": "3055.50",
+      "recovery": "0.00",
+      "total_incurred": "4712.57"
+    },
+    {
+      "claim_number": "CI-93142-A",
+      "policy_number": "CI/WC/6712378/2",
+      "loss_date": "2024-02-14",
+      "report_date": "2024-02-14",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "6899.12",
+      "paid_expense": "1193.55",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8092.67"
+    },
+    {
+      "claim_number": "CI-73148-E",
+      "policy_number": "CI/WC/6223199/4",
+      "loss_date": "2026-01-16",
+      "report_date": "2026-01-23",
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "2793.22",
+      "paid_expense": "145.25",
+      "reserve": "2295.60",
+      "recovery": "0.00",
+      "total_incurred": "5234.07"
+    },
+    {
+      "claim_number": "CI-65159-G",
+      "policy_number": "CI/WC/6223199/4",
+      "loss_date": "2026-05-07",
+      "report_date": "2026-05-07",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "0.00",
+      "paid_expense": "456.62",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "456.62"
+    }
+  ]
+}

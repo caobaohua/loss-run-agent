@@ -1,0 +1,149 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Northgate Freight Corp.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-01-14",
+  "policy_periods": [
+    {
+      "policy_number": "CA 2348334 01",
+      "effective_date": "2021-02-01",
+      "expiration_date": "2022-02-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA 7206449 02",
+      "effective_date": "2022-02-01",
+      "expiration_date": "2023-02-01",
+      "claim_count": 1,
+      "total_incurred": "36835.94"
+    },
+    {
+      "policy_number": "CA 4433513 03",
+      "effective_date": "2023-02-01",
+      "expiration_date": "2024-02-01",
+      "claim_count": 1,
+      "total_incurred": "19121.82"
+    },
+    {
+      "policy_number": "CA 8333031 04",
+      "effective_date": "2024-02-01",
+      "expiration_date": "2025-02-01",
+      "claim_count": 4,
+      "total_incurred": "148476.24"
+    },
+    {
+      "policy_number": "CA 6173190 05",
+      "effective_date": "2025-02-01",
+      "expiration_date": "2026-02-01",
+      "claim_count": 2,
+      "total_incurred": "12287.09"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2022-31267",
+      "policy_number": "CA 7206449 02",
+      "loss_date": "2022-11-29",
+      "report_date": "2022-12-13",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "31947.91",
+      "paid_expense": "4888.03",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "36835.94"
+    },
+    {
+      "claim_number": "GRM-2023-45172",
+      "policy_number": "CA 4433513 03",
+      "loss_date": "2023-11-19",
+      "report_date": "2023-12-03",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "16729.50",
+      "paid_expense": "2392.32",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "19121.82"
+    },
+    {
+      "claim_number": "GRM-2024-84001",
+      "policy_number": "CA 8333031 04",
+      "loss_date": "2024-04-07",
+      "report_date": "2024-05-07",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "19138.32",
+      "paid_expense": "3655.42",
+      "reserve": "0.00",
+      "recovery": "17224.49",
+      "total_incurred": "5569.25"
+    },
+    {
+      "claim_number": "GRM-2024-49153",
+      "policy_number": "CA 8333031 04",
+      "loss_date": "2024-06-15",
+      "report_date": "2024-07-15",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "107078.07",
+      "paid_expense": "7923.78",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "115001.85"
+    },
+    {
+      "claim_number": "GRM-2024-70112",
+      "policy_number": "CA 8333031 04",
+      "loss_date": "2024-10-08",
+      "report_date": "2024-11-07",
+      "status": "Open",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "269.78",
+      "paid_expense": "26.44",
+      "reserve": "3478.02",
+      "recovery": "0.00",
+      "total_incurred": "3774.24"
+    },
+    {
+      "claim_number": "GRM-2024-53363",
+      "policy_number": "CA 8333031 04",
+      "loss_date": "2024-12-17",
+      "report_date": "2025-01-31",
+      "status": "Open",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "5334.00",
+      "paid_expense": "1130.81",
+      "reserve": "17666.09",
+      "recovery": "0.00",
+      "total_incurred": "24130.90"
+    },
+    {
+      "claim_number": "GRM-2025-56793",
+      "policy_number": "CA 6173190 05",
+      "loss_date": "2025-05-19",
+      "report_date": "2025-06-18",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "4571.39",
+      "paid_expense": "946.28",
+      "reserve": "0.00",
+      "recovery": "3748.54",
+      "total_incurred": "1769.13"
+    },
+    {
+      "claim_number": "GRM-2025-81777",
+      "policy_number": "CA 6173190 05",
+      "loss_date": "2025-12-27",
+      "report_date": "2026-01-14",
+      "status": "Open",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "6596.77",
+      "paid_expense": "573.92",
+      "reserve": "3347.27",
+      "recovery": "0.00",
+      "total_incurred": "10517.96"
+    }
+  ]
+}

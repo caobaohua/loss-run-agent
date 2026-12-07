@@ -1,0 +1,207 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Cedar Warehousing Corp.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-02-09",
+  "policy_periods": [
+    {
+      "policy_number": "CI/WC/3749523/1",
+      "effective_date": "2022-12-01",
+      "expiration_date": "2023-12-01",
+      "claim_count": 1,
+      "total_incurred": "21815.19"
+    },
+    {
+      "policy_number": "CI/WC/9992362/2",
+      "effective_date": "2023-12-01",
+      "expiration_date": "2024-12-01",
+      "claim_count": 2,
+      "total_incurred": "8759.38"
+    },
+    {
+      "policy_number": "CI/WC/5432107/3",
+      "effective_date": "2024-12-01",
+      "expiration_date": "2025-12-01",
+      "claim_count": 6,
+      "total_incurred": "452375.07"
+    },
+    {
+      "policy_number": "CI/WC/7623889/4",
+      "effective_date": "2025-12-01",
+      "expiration_date": "2026-12-01",
+      "claim_count": 4,
+      "total_incurred": "284758.98"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-41289-B",
+      "policy_number": "CI/WC/3749523/1",
+      "loss_date": "2023-11-05",
+      "report_date": "2023-11-06",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "20580.37",
+      "paid_expense": "1234.82",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "21815.19"
+    },
+    {
+      "claim_number": "CI-40049-B",
+      "policy_number": "CI/WC/9992362/2",
+      "loss_date": "2024-04-01",
+      "report_date": "2024-05-16",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "5454.99",
+      "paid_expense": "1009.17",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6464.16"
+    },
+    {
+      "claim_number": "CI-82783-D",
+      "policy_number": "CI/WC/9992362/2",
+      "loss_date": "2024-05-15",
+      "report_date": "2024-06-14",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "2086.56",
+      "paid_expense": "208.66",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2295.22"
+    },
+    {
+      "claim_number": "CI-70527-C",
+      "policy_number": "CI/WC/5432107/3",
+      "loss_date": "2025-01-07",
+      "report_date": "2025-01-14",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "139066.53",
+      "paid_expense": "15575.45",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "154641.98"
+    },
+    {
+      "claim_number": "CI-77233-E",
+      "policy_number": "CI/WC/5432107/3",
+      "loss_date": "2025-02-22",
+      "report_date": "2025-03-24",
+      "status": "Reopened",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "73700.31",
+      "paid_expense": "12086.85",
+      "reserve": "2544.50",
+      "recovery": "0.00",
+      "total_incurred": "88331.66"
+    },
+    {
+      "claim_number": "CI-95320-F",
+      "policy_number": "CI/WC/5432107/3",
+      "loss_date": "2025-03-12",
+      "report_date": "2025-03-15",
+      "status": "Reopened",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "0.00",
+      "paid_expense": "483.42",
+      "reserve": "3244.50",
+      "recovery": "0.00",
+      "total_incurred": "3727.92"
+    },
+    {
+      "claim_number": "CI-55130-C",
+      "policy_number": "CI/WC/5432107/3",
+      "loss_date": "2025-05-12",
+      "report_date": "2025-05-26",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "128746.02",
+      "paid_expense": "9655.95",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "138401.97"
+    },
+    {
+      "claim_number": "CI-77232-A",
+      "policy_number": "CI/WC/5432107/3",
+      "loss_date": "2025-07-06",
+      "report_date": "2025-07-20",
+      "status": "Open",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "6875.55",
+      "paid_expense": "591.30",
+      "reserve": "679.64",
+      "recovery": "0.00",
+      "total_incurred": "8146.49"
+    },
+    {
+      "claim_number": "CI-74568-A",
+      "policy_number": "CI/WC/5432107/3",
+      "loss_date": "2025-09-30",
+      "report_date": "2025-11-14",
+      "status": "Reopened",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "48038.28",
+      "paid_expense": "4323.45",
+      "reserve": "6763.32",
+      "recovery": "0.00",
+      "total_incurred": "59125.05"
+    },
+    {
+      "claim_number": "CI-92201-A",
+      "policy_number": "CI/WC/7623889/4",
+      "loss_date": "2025-12-19",
+      "report_date": "2025-12-26",
+      "status": "Open",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "0.00",
+      "paid_expense": "283.62",
+      "reserve": "2727.12",
+      "recovery": "0.00",
+      "total_incurred": "3010.74"
+    },
+    {
+      "claim_number": "CI-75493-F",
+      "policy_number": "CI/WC/7623889/4",
+      "loss_date": "2025-12-24",
+      "report_date": "2026-01-07",
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "4425.69",
+      "paid_expense": "743.52",
+      "reserve": "14648.83",
+      "recovery": "0.00",
+      "total_incurred": "19818.04"
+    },
+    {
+      "claim_number": "CI-97308-G",
+      "policy_number": "CI/WC/7623889/4",
+      "loss_date": "2025-12-25",
+      "report_date": "2025-12-27",
+      "status": "Open",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "26413.03",
+      "paid_expense": "5150.54",
+      "reserve": "183764.85",
+      "recovery": "0.00",
+      "total_incurred": "215328.42"
+    },
+    {
+      "claim_number": "CI-89266-E",
+      "policy_number": "CI/WC/7623889/4",
+      "loss_date": "2026-01-13",
+      "report_date": "2026-01-27",
+      "status": "Open",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "29643.61",
+      "paid_expense": "4891.20",
+      "reserve": "12066.97",
+      "recovery": "0.00",
+      "total_incurred": "46601.78"
+    }
+  ]
+}

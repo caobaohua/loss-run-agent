@@ -1,0 +1,188 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Pacific Freight Group LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-08-18",
+  "policy_periods": [
+    {
+      "policy_number": "CI/CA/2637070/1",
+      "effective_date": "2021-06-01",
+      "expiration_date": "2022-06-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/CA/6021586/2",
+      "effective_date": "2022-06-01",
+      "expiration_date": "2023-06-01",
+      "claim_count": 1,
+      "total_incurred": "48322.87"
+    },
+    {
+      "policy_number": "CI/CA/8931822/3",
+      "effective_date": "2023-06-01",
+      "expiration_date": "2024-06-01",
+      "claim_count": 6,
+      "total_incurred": "268387.81"
+    },
+    {
+      "policy_number": "CI/CA/3354489/4",
+      "effective_date": "2024-06-01",
+      "expiration_date": "2025-06-01",
+      "claim_count": 2,
+      "total_incurred": "20627.48"
+    },
+    {
+      "policy_number": "CI/CA/9638872/5",
+      "effective_date": "2025-06-01",
+      "expiration_date": "2026-06-01",
+      "claim_count": 2,
+      "total_incurred": "61662.88"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-69797-F",
+      "policy_number": "CI/CA/6021586/2",
+      "loss_date": "2023-05-02",
+      "report_date": "2023-05-07",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "39936.26",
+      "paid_expense": "8386.61",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "48322.87"
+    },
+    {
+      "claim_number": "CI-59350-D",
+      "policy_number": "CI/CA/8931822/3",
+      "loss_date": "2023-06-24",
+      "report_date": "2023-06-26",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "32853.22",
+      "paid_expense": "7786.21",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "40639.43"
+    },
+    {
+      "claim_number": "CI-71558-F",
+      "policy_number": "CI/CA/8931822/3",
+      "loss_date": "2023-07-02",
+      "report_date": "2023-07-05",
+      "status": "Reopened",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "2670.19",
+      "paid_expense": "648.86",
+      "reserve": "3090.42",
+      "recovery": "0.00",
+      "total_incurred": "6409.47"
+    },
+    {
+      "claim_number": "CI-31986-C",
+      "policy_number": "CI/CA/8931822/3",
+      "loss_date": "2023-12-14",
+      "report_date": "2023-12-17",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "9595.36",
+      "paid_expense": "1429.71",
+      "reserve": "0.00",
+      "recovery": "4030.05",
+      "total_incurred": "6995.02"
+    },
+    {
+      "claim_number": "CI-22497-F",
+      "policy_number": "CI/CA/8931822/3",
+      "loss_date": "2024-01-27",
+      "report_date": "2024-02-26",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "2288.64",
+      "paid_expense": "249.46",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2538.10"
+    },
+    {
+      "claim_number": "CI-89791-C",
+      "policy_number": "CI/CA/8931822/3",
+      "loss_date": "2024-02-15",
+      "report_date": "2024-02-15",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "249787.46",
+      "paid_expense": "55952.39",
+      "reserve": "0.00",
+      "recovery": "99914.98",
+      "total_incurred": "205824.87"
+    },
+    {
+      "claim_number": "CI-39338-E",
+      "policy_number": "CI/CA/8931822/3",
+      "loss_date": "2024-04-26",
+      "report_date": "2024-04-27",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "5502.23",
+      "paid_expense": "478.69",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5980.92"
+    },
+    {
+      "claim_number": "CI-92507-F",
+      "policy_number": "CI/CA/3354489/4",
+      "loss_date": "2024-10-23",
+      "report_date": "2024-10-30",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "6478.34",
+      "paid_expense": "427.57",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6905.91"
+    },
+    {
+      "claim_number": "CI-42009-B",
+      "policy_number": "CI/CA/3354489/4",
+      "loss_date": "2025-02-02",
+      "report_date": "2025-02-05",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "14194.53",
+      "paid_expense": "1462.04",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "15656.57"
+    },
+    {
+      "claim_number": "CI-51025-A",
+      "policy_number": "CI/CA/9638872/5",
+      "loss_date": "2025-07-31",
+      "report_date": "2025-08-03",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "0.00",
+      "paid_expense": "103.85",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "103.85"
+    },
+    {
+      "claim_number": "CI-45055-F",
+      "policy_number": "CI/CA/9638872/5",
+      "loss_date": "2025-11-27",
+      "report_date": "2026-01-11",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "58019.82",
+      "paid_expense": "3539.21",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "61559.03"
+    }
+  ]
+}

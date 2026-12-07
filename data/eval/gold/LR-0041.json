@@ -1,0 +1,188 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Summit Delivery Co.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-05-19",
+  "policy_periods": [
+    {
+      "policy_number": "CA-8177537-01",
+      "effective_date": "2021-03-01",
+      "expiration_date": "2022-03-01",
+      "claim_count": 2,
+      "total_incurred": "25117.40"
+    },
+    {
+      "policy_number": "CA-4962408-02",
+      "effective_date": "2022-03-01",
+      "expiration_date": "2023-03-01",
+      "claim_count": 2,
+      "total_incurred": "41445.90"
+    },
+    {
+      "policy_number": "CA-8106676-03",
+      "effective_date": "2023-03-01",
+      "expiration_date": "2024-03-01",
+      "claim_count": 4,
+      "total_incurred": "97078.86"
+    },
+    {
+      "policy_number": "CA-2675706-04",
+      "effective_date": "2024-03-01",
+      "expiration_date": "2025-03-01",
+      "claim_count": 2,
+      "total_incurred": "64254.69"
+    },
+    {
+      "policy_number": "CA-6402932-05",
+      "effective_date": "2025-03-01",
+      "expiration_date": "2026-03-01",
+      "claim_count": 1,
+      "total_incurred": "11532.84"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH21886471",
+      "policy_number": "CA-8177537-01",
+      "loss_date": "2021-12-04",
+      "report_date": "2021-12-06",
+      "status": "Reopened",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "3544.23",
+      "paid_expense": "212.65",
+      "reserve": "7121.66",
+      "recovery": "0.00",
+      "total_incurred": "10878.54"
+    },
+    {
+      "claim_number": "BH22488042",
+      "policy_number": "CA-8177537-01",
+      "loss_date": "2022-02-02",
+      "report_date": "2022-02-02",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "12317.35",
+      "paid_expense": "1921.51",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "14238.86"
+    },
+    {
+      "claim_number": "BH22193163",
+      "policy_number": "CA-4962408-02",
+      "loss_date": "2022-06-22",
+      "report_date": "2022-06-22",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "56411.87",
+      "paid_expense": "3102.65",
+      "reserve": "0.00",
+      "recovery": "24257.10",
+      "total_incurred": "35257.42"
+    },
+    {
+      "claim_number": "BH22902277",
+      "policy_number": "CA-4962408-02",
+      "loss_date": "2022-06-30",
+      "report_date": "2022-06-30",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "5520.50",
+      "paid_expense": "667.98",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6188.48"
+    },
+    {
+      "claim_number": "BH23274025",
+      "policy_number": "CA-8106676-03",
+      "loss_date": "2023-04-07",
+      "report_date": "2023-05-22",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "13235.24",
+      "paid_expense": "3123.52",
+      "reserve": "0.00",
+      "recovery": "7411.73",
+      "total_incurred": "8947.03"
+    },
+    {
+      "claim_number": "BH23159614",
+      "policy_number": "CA-8106676-03",
+      "loss_date": "2023-09-03",
+      "report_date": "2023-09-10",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "6648.64",
+      "paid_expense": "1442.75",
+      "reserve": "0.00",
+      "recovery": "1728.65",
+      "total_incurred": "6362.74"
+    },
+    {
+      "claim_number": "BH23646218",
+      "policy_number": "CA-8106676-03",
+      "loss_date": "2023-11-10",
+      "report_date": "2023-11-11",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "89085.78",
+      "paid_expense": "8908.58",
+      "reserve": "0.00",
+      "recovery": "20489.73",
+      "total_incurred": "77504.63"
+    },
+    {
+      "claim_number": "BH23820829",
+      "policy_number": "CA-8106676-03",
+      "loss_date": "2023-11-17",
+      "report_date": "2023-12-01",
+      "status": "Reopened",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "0.00",
+      "paid_expense": "181.42",
+      "reserve": "4083.04",
+      "recovery": "0.00",
+      "total_incurred": "4264.46"
+    },
+    {
+      "claim_number": "BH24939778",
+      "policy_number": "CA-2675706-04",
+      "loss_date": "2024-05-12",
+      "report_date": "2024-05-13",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "25798.54",
+      "paid_expense": "6320.64",
+      "reserve": "0.00",
+      "recovery": "18058.98",
+      "total_incurred": "14060.20"
+    },
+    {
+      "claim_number": "BH25596514",
+      "policy_number": "CA-2675706-04",
+      "loss_date": "2025-02-12",
+      "report_date": "2025-03-14",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "47668.08",
+      "paid_expense": "2526.41",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "50194.49"
+    },
+    {
+      "claim_number": "BH25195908",
+      "policy_number": "CA-6402932-05",
+      "loss_date": "2025-06-22",
+      "report_date": "2025-06-27",
+      "status": "Open",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "4066.25",
+      "paid_expense": "996.23",
+      "reserve": "6470.36",
+      "recovery": "0.00",
+      "total_incurred": "11532.84"
+    }
+  ]
+}

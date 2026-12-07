@@ -1,0 +1,181 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Coastal Holdings Co.",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-04-04",
+  "policy_periods": [
+    {
+      "policy_number": "LSICP32814341",
+      "effective_date": "2022-02-01",
+      "expiration_date": "2023-02-01",
+      "claim_count": 5,
+      "total_incurred": "93893.08"
+    },
+    {
+      "policy_number": "LSICP82889742",
+      "effective_date": "2023-02-01",
+      "expiration_date": "2024-02-01",
+      "claim_count": 1,
+      "total_incurred": "30228.84"
+    },
+    {
+      "policy_number": "LSICP15629763",
+      "effective_date": "2024-02-01",
+      "expiration_date": "2025-02-01",
+      "claim_count": 4,
+      "total_incurred": "60052.38"
+    },
+    {
+      "policy_number": "LSICP17789514",
+      "effective_date": "2025-02-01",
+      "expiration_date": "2026-02-01",
+      "claim_count": 1,
+      "total_incurred": "679.48"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L9001290",
+      "policy_number": "LSICP32814341",
+      "loss_date": "2022-02-14",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "0.00",
+      "paid_expense": "598.86",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "598.86"
+    },
+    {
+      "claim_number": "L4322425",
+      "policy_number": "LSICP32814341",
+      "loss_date": "2022-03-20",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "0.00",
+      "paid_expense": "197.08",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "197.08"
+    },
+    {
+      "claim_number": "L1201275",
+      "policy_number": "LSICP32814341",
+      "loss_date": "2022-07-21",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "21356.95",
+      "paid_expense": "2584.19",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "23941.14"
+    },
+    {
+      "claim_number": "L2797024",
+      "policy_number": "LSICP32814341",
+      "loss_date": "2022-07-21",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "20335.80",
+      "paid_expense": "1057.46",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "21393.26"
+    },
+    {
+      "claim_number": "L7471964",
+      "policy_number": "LSICP32814341",
+      "loss_date": "2022-11-10",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "39902.04",
+      "paid_expense": "7860.70",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "47762.74"
+    },
+    {
+      "claim_number": "L1988772",
+      "policy_number": "LSICP82889742",
+      "loss_date": "2023-08-29",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "25044.61",
+      "paid_expense": "5184.23",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "30228.84"
+    },
+    {
+      "claim_number": "L7072662",
+      "policy_number": "LSICP15629763",
+      "loss_date": "2024-10-12",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "18167.07",
+      "paid_expense": "3397.24",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "21564.31"
+    },
+    {
+      "claim_number": "L9666103",
+      "policy_number": "LSICP15629763",
+      "loss_date": "2024-11-07",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "14285.63",
+      "paid_expense": "3399.98",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "17685.61"
+    },
+    {
+      "claim_number": "L5615607",
+      "policy_number": "LSICP15629763",
+      "loss_date": "2025-01-18",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "3856.97",
+      "paid_expense": "848.53",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4705.50"
+    },
+    {
+      "claim_number": "L1071842",
+      "policy_number": "LSICP15629763",
+      "loss_date": "2025-01-27",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "14687.01",
+      "paid_expense": "1409.95",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "16096.96"
+    },
+    {
+      "claim_number": "L2907376",
+      "policy_number": "LSICP17789514",
+      "loss_date": "2025-03-15",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "0.00",
+      "paid_expense": "679.48",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "679.48"
+    }
+  ]
+}

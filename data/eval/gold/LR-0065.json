@@ -1,0 +1,64 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Prairie Transport Inc.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-07-23",
+  "policy_periods": [
+    {
+      "policy_number": "CA-4998335-01",
+      "effective_date": "2022-09-01",
+      "expiration_date": "2023-09-01",
+      "claim_count": 1,
+      "total_incurred": "60710.42"
+    },
+    {
+      "policy_number": "CA-4631790-02",
+      "effective_date": "2023-09-01",
+      "expiration_date": "2024-09-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA-1224692-03",
+      "effective_date": "2024-09-01",
+      "expiration_date": "2025-09-01",
+      "claim_count": 1,
+      "total_incurred": "3633.85"
+    },
+    {
+      "policy_number": "CA-9515440-04",
+      "effective_date": "2025-09-01",
+      "expiration_date": "2026-09-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH22514384",
+      "policy_number": "CA-4998335-01",
+      "loss_date": "2022-10-02",
+      "report_date": "2022-10-03",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "50256.97",
+      "paid_expense": "10453.45",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "60710.42"
+    },
+    {
+      "claim_number": "BH25127005",
+      "policy_number": "CA-1224692-03",
+      "loss_date": "2025-07-07",
+      "report_date": "2025-07-08",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "2944.77",
+      "paid_expense": "689.08",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3633.85"
+    }
+  ]
+}

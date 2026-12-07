@@ -1,0 +1,90 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Mesa Express Lines Corp.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-01-20",
+  "policy_periods": [
+    {
+      "policy_number": "CI/CA/7744151/1",
+      "effective_date": "2022-01-01",
+      "expiration_date": "2023-01-01",
+      "claim_count": 1,
+      "total_incurred": "24932.91"
+    },
+    {
+      "policy_number": "CI/CA/9876841/2",
+      "effective_date": "2023-01-01",
+      "expiration_date": "2024-01-01",
+      "claim_count": 1,
+      "total_incurred": "34181.42"
+    },
+    {
+      "policy_number": "CI/CA/1128047/3",
+      "effective_date": "2024-01-01",
+      "expiration_date": "2025-01-01",
+      "claim_count": 2,
+      "total_incurred": "32994.82"
+    },
+    {
+      "policy_number": "CI/CA/1730652/4",
+      "effective_date": "2025-01-01",
+      "expiration_date": "2026-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-23607-B",
+      "policy_number": "CI/CA/7744151/1",
+      "loss_date": "2022-04-23",
+      "report_date": "2022-04-23",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "23882.10",
+      "paid_expense": "1050.81",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "24932.91"
+    },
+    {
+      "claim_number": "CI-20174-A",
+      "policy_number": "CI/CA/9876841/2",
+      "loss_date": "2023-09-20",
+      "report_date": "2023-09-27",
+      "status": "Open",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "15393.95",
+      "paid_expense": "2616.97",
+      "reserve": "16170.50",
+      "recovery": "0.00",
+      "total_incurred": "34181.42"
+    },
+    {
+      "claim_number": "CI-53889-D",
+      "policy_number": "CI/CA/1128047/3",
+      "loss_date": "2024-02-14",
+      "report_date": "2024-02-17",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "3052.61",
+      "paid_expense": "610.52",
+      "reserve": "0.00",
+      "recovery": "1892.62",
+      "total_incurred": "1770.51"
+    },
+    {
+      "claim_number": "CI-78114-F",
+      "policy_number": "CI/CA/1128047/3",
+      "loss_date": "2024-04-16",
+      "report_date": "2024-04-16",
+      "status": "Reopened",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "18700.01",
+      "paid_expense": "3627.80",
+      "reserve": "8896.50",
+      "recovery": "0.00",
+      "total_incurred": "31224.31"
+    }
+  ]
+}

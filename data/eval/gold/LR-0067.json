@@ -1,0 +1,161 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Golden Fitness Studio Corp.",
+  "line_of_business": "General Liability",
+  "valuation_date": "2026-03-29",
+  "policy_periods": [
+    {
+      "policy_number": "LSIGL30701531",
+      "effective_date": "2023-06-01",
+      "expiration_date": "2024-06-01",
+      "claim_count": 1,
+      "total_incurred": "21717.10"
+    },
+    {
+      "policy_number": "LSIGL50002582",
+      "effective_date": "2024-06-01",
+      "expiration_date": "2025-06-01",
+      "claim_count": 5,
+      "total_incurred": "98092.28"
+    },
+    {
+      "policy_number": "LSIGL36553533",
+      "effective_date": "2025-06-01",
+      "expiration_date": "2026-06-01",
+      "claim_count": 4,
+      "total_incurred": "67737.49"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L5802457",
+      "policy_number": "LSIGL30701531",
+      "loss_date": "2023-09-09",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "20526.56",
+      "paid_expense": "1190.54",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "21717.10"
+    },
+    {
+      "claim_number": "L1061641",
+      "policy_number": "LSIGL50002582",
+      "loss_date": "2024-08-19",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "6832.31",
+      "paid_expense": "1161.49",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7993.80"
+    },
+    {
+      "claim_number": "L5854598",
+      "policy_number": "LSIGL50002582",
+      "loss_date": "2024-10-16",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "21099.61",
+      "paid_expense": "3819.03",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "24918.64"
+    },
+    {
+      "claim_number": "L4619732",
+      "policy_number": "LSIGL50002582",
+      "loss_date": "2024-12-19",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Trip over extension cord at event",
+      "paid_loss": "11399.38",
+      "paid_expense": "1675.71",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "13075.09"
+    },
+    {
+      "claim_number": "L2223908",
+      "policy_number": "LSIGL50002582",
+      "loss_date": "2024-12-25",
+      "report_date": null,
+      "status": "Open",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "11511.86",
+      "paid_expense": "1254.79",
+      "reserve": "5192.73",
+      "recovery": "0.00",
+      "total_incurred": "17959.38"
+    },
+    {
+      "claim_number": "L4271515",
+      "policy_number": "LSIGL50002582",
+      "loss_date": "2025-03-12",
+      "report_date": null,
+      "status": "Open",
+      "description": "Damage to client property during install",
+      "paid_loss": "18071.13",
+      "paid_expense": "3993.72",
+      "reserve": "12080.52",
+      "recovery": "0.00",
+      "total_incurred": "34145.37"
+    },
+    {
+      "claim_number": "L6335121",
+      "policy_number": "LSIGL36553533",
+      "loss_date": "2025-06-06",
+      "report_date": null,
+      "status": "Open",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "5957.94",
+      "paid_expense": "935.40",
+      "reserve": "17468.61",
+      "recovery": "0.00",
+      "total_incurred": "24361.95"
+    },
+    {
+      "claim_number": "L8357363",
+      "policy_number": "LSIGL36553533",
+      "loss_date": "2025-07-09",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "11488.87",
+      "paid_expense": "1240.80",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "12729.67"
+    },
+    {
+      "claim_number": "L3516737",
+      "policy_number": "LSIGL36553533",
+      "loss_date": "2025-10-20",
+      "report_date": null,
+      "status": "Open",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "287.88",
+      "paid_expense": "39.73",
+      "reserve": "2116.84",
+      "recovery": "0.00",
+      "total_incurred": "2444.45"
+    },
+    {
+      "claim_number": "L6801638",
+      "policy_number": "LSIGL36553533",
+      "loss_date": "2025-10-31",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "22743.08",
+      "paid_expense": "5458.34",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "28201.42"
+    }
+  ]
+}

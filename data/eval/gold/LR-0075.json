@@ -1,0 +1,148 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Prairie Cold Storage Inc.",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-10-15",
+  "policy_periods": [
+    {
+      "policy_number": "LSICP92944701",
+      "effective_date": "2023-07-01",
+      "expiration_date": "2024-07-01",
+      "claim_count": 1,
+      "total_incurred": "11909.68"
+    },
+    {
+      "policy_number": "LSICP27971732",
+      "effective_date": "2024-07-01",
+      "expiration_date": "2025-07-01",
+      "claim_count": 2,
+      "total_incurred": "29704.68"
+    },
+    {
+      "policy_number": "LSICP49881603",
+      "effective_date": "2025-07-01",
+      "expiration_date": "2026-07-01",
+      "claim_count": 6,
+      "total_incurred": "1000540.55"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L1096378",
+      "policy_number": "LSICP92944701",
+      "loss_date": "2024-04-17",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "10067.35",
+      "paid_expense": "1842.33",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "11909.68"
+    },
+    {
+      "claim_number": "L4592270",
+      "policy_number": "LSICP27971732",
+      "loss_date": "2024-12-27",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "20292.25",
+      "paid_expense": "4748.39",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "25040.64"
+    },
+    {
+      "claim_number": "L8675964",
+      "policy_number": "LSICP27971732",
+      "loss_date": "2025-01-24",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "4179.25",
+      "paid_expense": "484.79",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4664.04"
+    },
+    {
+      "claim_number": "L7833746",
+      "policy_number": "LSICP49881603",
+      "loss_date": "2025-07-17",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "22261.39",
+      "paid_expense": "934.98",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "23196.37"
+    },
+    {
+      "claim_number": "L7201231",
+      "policy_number": "LSICP49881603",
+      "loss_date": "2025-09-29",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "16122.88",
+      "paid_expense": "1660.66",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "17783.54"
+    },
+    {
+      "claim_number": "L1062543",
+      "policy_number": "LSICP49881603",
+      "loss_date": "2026-01-12",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "2790.01",
+      "paid_expense": "541.26",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3331.27"
+    },
+    {
+      "claim_number": "L6026352",
+      "policy_number": "LSICP49881603",
+      "loss_date": "2026-02-14",
+      "report_date": null,
+      "status": "Open",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "7766.33",
+      "paid_expense": "1693.06",
+      "reserve": "27286.27",
+      "recovery": "0.00",
+      "total_incurred": "36745.66"
+    },
+    {
+      "claim_number": "L7544203",
+      "policy_number": "LSICP49881603",
+      "loss_date": "2026-04-26",
+      "report_date": null,
+      "status": "Open",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "550740.34",
+      "paid_expense": "117858.43",
+      "reserve": "196454.76",
+      "recovery": "0.00",
+      "total_incurred": "865053.53"
+    },
+    {
+      "claim_number": "L7300768",
+      "policy_number": "LSICP49881603",
+      "loss_date": "2026-06-26",
+      "report_date": null,
+      "status": "Open",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "7323.50",
+      "paid_expense": "849.53",
+      "reserve": "46257.15",
+      "recovery": "0.00",
+      "total_incurred": "54430.18"
+    }
+  ]
+}

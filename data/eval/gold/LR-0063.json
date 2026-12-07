@@ -1,0 +1,122 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Prairie Packaging LLC",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-04-19",
+  "policy_periods": [
+    {
+      "policy_number": "LSIWC22464641",
+      "effective_date": "2023-09-01",
+      "expiration_date": "2024-09-01",
+      "claim_count": 2,
+      "total_incurred": "16312.40"
+    },
+    {
+      "policy_number": "LSIWC43547312",
+      "effective_date": "2024-09-01",
+      "expiration_date": "2025-09-01",
+      "claim_count": 1,
+      "total_incurred": "22733.01"
+    },
+    {
+      "policy_number": "LSIWC87203003",
+      "effective_date": "2025-09-01",
+      "expiration_date": "2026-09-01",
+      "claim_count": 4,
+      "total_incurred": "51182.92"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L6459795",
+      "policy_number": "LSIWC22464641",
+      "loss_date": "2023-11-09",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "11710.14",
+      "paid_expense": "1299.83",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "13009.97"
+    },
+    {
+      "claim_number": "L3190887",
+      "policy_number": "LSIWC22464641",
+      "loss_date": "2023-12-06",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "2874.18",
+      "paid_expense": "428.25",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3302.43"
+    },
+    {
+      "claim_number": "L4533688",
+      "policy_number": "LSIWC43547312",
+      "loss_date": "2025-06-03",
+      "report_date": null,
+      "status": "Open",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "15214.54",
+      "paid_expense": "3773.21",
+      "reserve": "3745.26",
+      "recovery": "0.00",
+      "total_incurred": "22733.01"
+    },
+    {
+      "claim_number": "L6035234",
+      "policy_number": "LSIWC87203003",
+      "loss_date": "2025-09-16",
+      "report_date": null,
+      "status": "Open",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "6822.32",
+      "paid_expense": "327.47",
+      "reserve": "7731.12",
+      "recovery": "0.00",
+      "total_incurred": "14880.91"
+    },
+    {
+      "claim_number": "L6939705",
+      "policy_number": "LSIWC87203003",
+      "loss_date": "2025-10-25",
+      "report_date": null,
+      "status": "Open",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "22820.25",
+      "paid_expense": "2487.41",
+      "reserve": "1536.64",
+      "recovery": "0.00",
+      "total_incurred": "26844.30"
+    },
+    {
+      "claim_number": "L9736743",
+      "policy_number": "LSIWC87203003",
+      "loss_date": "2026-01-19",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "1717.97",
+      "paid_expense": "187.26",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1905.23"
+    },
+    {
+      "claim_number": "L1758057",
+      "policy_number": "LSIWC87203003",
+      "loss_date": "2026-01-20",
+      "report_date": null,
+      "status": "Reopened",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "6342.27",
+      "paid_expense": "310.77",
+      "reserve": "899.44",
+      "recovery": "0.00",
+      "total_incurred": "7552.48"
+    }
+  ]
+}

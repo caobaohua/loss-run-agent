@@ -1,0 +1,142 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Valley Staffing Co.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-09-02",
+  "policy_periods": [
+    {
+      "policy_number": "CI/WC/3326333/1",
+      "effective_date": "2022-03-01",
+      "expiration_date": "2023-03-01",
+      "claim_count": 4,
+      "total_incurred": "28249.23"
+    },
+    {
+      "policy_number": "CI/WC/6728048/2",
+      "effective_date": "2023-03-01",
+      "expiration_date": "2024-03-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/WC/2013945/3",
+      "effective_date": "2024-03-01",
+      "expiration_date": "2025-03-01",
+      "claim_count": 3,
+      "total_incurred": "24003.88"
+    },
+    {
+      "policy_number": "CI/WC/3594085/4",
+      "effective_date": "2025-03-01",
+      "expiration_date": "2026-03-01",
+      "claim_count": 1,
+      "total_incurred": "34452.84"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-42305-A",
+      "policy_number": "CI/WC/3326333/1",
+      "loss_date": "2022-08-09",
+      "report_date": "2022-08-16",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "9462.34",
+      "paid_expense": "1513.97",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10976.31"
+    },
+    {
+      "claim_number": "CI-71911-A",
+      "policy_number": "CI/WC/3326333/1",
+      "loss_date": "2022-10-02",
+      "report_date": "2022-10-05",
+      "status": "Reopened",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "2421.89",
+      "paid_expense": "145.31",
+      "reserve": "501.13",
+      "recovery": "0.00",
+      "total_incurred": "3068.33"
+    },
+    {
+      "claim_number": "CI-35972-A",
+      "policy_number": "CI/WC/3326333/1",
+      "loss_date": "2022-10-16",
+      "report_date": "2022-10-19",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "3186.53",
+      "paid_expense": "697.85",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3884.38"
+    },
+    {
+      "claim_number": "CI-54288-F",
+      "policy_number": "CI/WC/3326333/1",
+      "loss_date": "2023-02-06",
+      "report_date": "2023-02-06",
+      "status": "Open",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "2893.40",
+      "paid_expense": "697.31",
+      "reserve": "6729.50",
+      "recovery": "0.00",
+      "total_incurred": "10320.21"
+    },
+    {
+      "claim_number": "CI-43363-H",
+      "policy_number": "CI/WC/2013945/3",
+      "loss_date": "2024-04-27",
+      "report_date": "2024-05-02",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "2846.44",
+      "paid_expense": "441.20",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3287.64"
+    },
+    {
+      "claim_number": "CI-11032-C",
+      "policy_number": "CI/WC/2013945/3",
+      "loss_date": "2024-10-08",
+      "report_date": "2024-10-11",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "15350.44",
+      "paid_expense": "1304.79",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "16655.23"
+    },
+    {
+      "claim_number": "CI-26344-A",
+      "policy_number": "CI/WC/2013945/3",
+      "loss_date": "2024-11-18",
+      "report_date": "2024-11-21",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "3577.98",
+      "paid_expense": "483.03",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4061.01"
+    },
+    {
+      "claim_number": "CI-95347-G",
+      "policy_number": "CI/WC/3594085/4",
+      "loss_date": "2025-04-02",
+      "report_date": "2025-04-09",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "27672.96",
+      "paid_expense": "6779.88",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "34452.84"
+    }
+  ]
+}

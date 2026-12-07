@@ -1,0 +1,96 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Ironwood Properties Co.",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-03-26",
+  "policy_periods": [
+    {
+      "policy_number": "CP-2445008-01",
+      "effective_date": "2023-06-01",
+      "expiration_date": "2024-06-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CP-6334959-02",
+      "effective_date": "2024-06-01",
+      "expiration_date": "2025-06-01",
+      "claim_count": 4,
+      "total_incurred": "20430.42"
+    },
+    {
+      "policy_number": "CP-5362128-03",
+      "effective_date": "2025-06-01",
+      "expiration_date": "2026-06-01",
+      "claim_count": 1,
+      "total_incurred": "28901.57"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH24932611",
+      "policy_number": "CP-6334959-02",
+      "loss_date": "2024-06-14",
+      "report_date": "2024-06-14",
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "1029.24",
+      "paid_expense": "64.84",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1094.08"
+    },
+    {
+      "claim_number": "BH24680976",
+      "policy_number": "CP-6334959-02",
+      "loss_date": "2024-10-01",
+      "report_date": "2024-10-15",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "12496.43",
+      "paid_expense": "2461.80",
+      "reserve": "0.00",
+      "recovery": "9122.39",
+      "total_incurred": "5835.84"
+    },
+    {
+      "claim_number": "BH25934213",
+      "policy_number": "CP-6334959-02",
+      "loss_date": "2025-03-21",
+      "report_date": "2025-03-22",
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "4522.00",
+      "paid_expense": "198.97",
+      "reserve": "0.00",
+      "recovery": "1492.26",
+      "total_incurred": "3228.71"
+    },
+    {
+      "claim_number": "BH25439806",
+      "policy_number": "CP-6334959-02",
+      "loss_date": "2025-04-29",
+      "report_date": "2025-05-01",
+      "status": "Open",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "4006.58",
+      "paid_expense": "312.51",
+      "reserve": "5952.70",
+      "recovery": "0.00",
+      "total_incurred": "10271.79"
+    },
+    {
+      "claim_number": "BH25436792",
+      "policy_number": "CP-5362128-03",
+      "loss_date": "2025-08-14",
+      "report_date": "2025-08-19",
+      "status": "Reopened",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "8006.65",
+      "paid_expense": "1096.91",
+      "reserve": "19798.01",
+      "recovery": "0.00",
+      "total_incurred": "28901.57"
+    }
+  ]
+}

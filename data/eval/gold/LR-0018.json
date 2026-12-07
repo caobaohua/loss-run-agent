@@ -1,0 +1,96 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Redwood Freight Co.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-06-24",
+  "policy_periods": [
+    {
+      "policy_number": "CA 3178774 01",
+      "effective_date": "2023-04-01",
+      "expiration_date": "2024-04-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA 5524272 02",
+      "effective_date": "2024-04-01",
+      "expiration_date": "2025-04-01",
+      "claim_count": 2,
+      "total_incurred": "28962.85"
+    },
+    {
+      "policy_number": "CA 7780522 03",
+      "effective_date": "2025-04-01",
+      "expiration_date": "2026-04-01",
+      "claim_count": 3,
+      "total_incurred": "26864.37"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2024-86119",
+      "policy_number": "CA 5524272 02",
+      "loss_date": "2024-06-05",
+      "report_date": "2024-07-20",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "16767.21",
+      "paid_expense": "3219.30",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "19986.51"
+    },
+    {
+      "claim_number": "GRM-2024-87013",
+      "policy_number": "CA 5524272 02",
+      "loss_date": "2024-08-31",
+      "report_date": "2024-09-30",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "8197.57",
+      "paid_expense": "778.77",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8976.34"
+    },
+    {
+      "claim_number": "GRM-2025-92394",
+      "policy_number": "CA 7780522 03",
+      "loss_date": "2025-05-16",
+      "report_date": "2025-05-19",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "6876.74",
+      "paid_expense": "948.99",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7825.73"
+    },
+    {
+      "claim_number": "GRM-2025-96182",
+      "policy_number": "CA 7780522 03",
+      "loss_date": "2025-07-18",
+      "report_date": "2025-07-20",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "9450.68",
+      "paid_expense": "1909.04",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "11359.72"
+    },
+    {
+      "claim_number": "GRM-2025-18639",
+      "policy_number": "CA 7780522 03",
+      "loss_date": "2025-09-07",
+      "report_date": "2025-09-07",
+      "status": "Open",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "0.00",
+      "paid_expense": "472.49",
+      "reserve": "7206.43",
+      "recovery": "0.00",
+      "total_incurred": "7678.92"
+    }
+  ]
+}

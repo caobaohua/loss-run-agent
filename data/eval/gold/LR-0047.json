@@ -1,0 +1,129 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Riverside Delivery Inc.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-08-18",
+  "policy_periods": [
+    {
+      "policy_number": "LSICA35740091",
+      "effective_date": "2022-04-01",
+      "expiration_date": "2023-04-01",
+      "claim_count": 2,
+      "total_incurred": "38281.24"
+    },
+    {
+      "policy_number": "LSICA13243562",
+      "effective_date": "2023-04-01",
+      "expiration_date": "2024-04-01",
+      "claim_count": 4,
+      "total_incurred": "26278.47"
+    },
+    {
+      "policy_number": "LSICA94537283",
+      "effective_date": "2024-04-01",
+      "expiration_date": "2025-04-01",
+      "claim_count": 1,
+      "total_incurred": "10377.89"
+    },
+    {
+      "policy_number": "LSICA44225204",
+      "effective_date": "2025-04-01",
+      "expiration_date": "2026-04-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L2371260",
+      "policy_number": "LSICA35740091",
+      "loss_date": "2023-02-07",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "4640.69",
+      "paid_expense": "1002.39",
+      "reserve": "0.00",
+      "recovery": "974.54",
+      "total_incurred": "4668.54"
+    },
+    {
+      "claim_number": "L7796139",
+      "policy_number": "LSICA35740091",
+      "loss_date": "2023-02-09",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "31680.21",
+      "paid_expense": "1932.49",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "33612.70"
+    },
+    {
+      "claim_number": "L2637222",
+      "policy_number": "LSICA13243562",
+      "loss_date": "2023-06-10",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "5136.75",
+      "paid_expense": "256.84",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5393.59"
+    },
+    {
+      "claim_number": "L2928290",
+      "policy_number": "LSICA13243562",
+      "loss_date": "2023-08-23",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "0.00",
+      "paid_expense": "1114.46",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1114.46"
+    },
+    {
+      "claim_number": "L8333221",
+      "policy_number": "LSICA13243562",
+      "loss_date": "2023-09-04",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "15424.29",
+      "paid_expense": "2221.10",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "17645.39"
+    },
+    {
+      "claim_number": "L9684895",
+      "policy_number": "LSICA13243562",
+      "loss_date": "2023-10-04",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "1754.77",
+      "paid_expense": "370.26",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2125.03"
+    },
+    {
+      "claim_number": "L8803563",
+      "policy_number": "LSICA94537283",
+      "loss_date": "2024-09-05",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "9512.27",
+      "paid_expense": "865.62",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10377.89"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Mesa Hauling LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-01-18",
+  "policy_periods": [
+    {
+      "policy_number": "CA 2467498 01",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 4,
+      "total_incurred": "65193.19"
+    },
+    {
+      "policy_number": "CA 2356984 02",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 2,
+      "total_incurred": "18494.91"
+    },
+    {
+      "policy_number": "CA 6480448 03",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 2,
+      "total_incurred": "28242.89"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2024-67206",
+      "policy_number": "CA 2467498 01",
+      "loss_date": "2024-03-24",
+      "report_date": "2024-03-24",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "9396.75",
+      "paid_expense": "441.65",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "9838.40"
+    },
+    {
+      "claim_number": "GRM-2024-74419",
+      "policy_number": "CA 2467498 01",
+      "loss_date": "2024-04-26",
+      "report_date": "2024-05-26",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "1048.99",
+      "paid_expense": "43.01",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1092.00"
+    },
+    {
+      "claim_number": "GRM-2024-31730",
+      "policy_number": "CA 2467498 01",
+      "loss_date": "2024-07-11",
+      "report_date": "2024-07-18",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "10552.15",
+      "paid_expense": "2500.86",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "13053.01"
+    },
+    {
+      "claim_number": "GRM-2024-55993",
+      "policy_number": "CA 2467498 01",
+      "loss_date": "2024-09-19",
+      "report_date": "2024-09-24",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "37092.51",
+      "paid_expense": "4117.27",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "41209.78"
+    },
+    {
+      "claim_number": "GRM-2025-89344",
+      "policy_number": "CA 2356984 02",
+      "loss_date": "2025-02-14",
+      "report_date": "2025-02-19",
+      "status": "Open",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "9029.65",
+      "paid_expense": "803.64",
+      "reserve": "6239.64",
+      "recovery": "0.00",
+      "total_incurred": "16072.93"
+    },
+    {
+      "claim_number": "GRM-2025-13299",
+      "policy_number": "CA 2356984 02",
+      "loss_date": "2025-10-23",
+      "report_date": "2025-12-07",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "5950.81",
+      "paid_expense": "1350.83",
+      "reserve": "0.00",
+      "recovery": "4879.66",
+      "total_incurred": "2421.98"
+    },
+    {
+      "claim_number": "GRM-2025-55695",
+      "policy_number": "CA 6480448 03",
+      "loss_date": "2025-12-05",
+      "report_date": "2025-12-10",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "18630.04",
+      "paid_expense": "3576.97",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "22207.01"
+    },
+    {
+      "claim_number": "GRM-2025-41187",
+      "policy_number": "CA 6480448 03",
+      "loss_date": "2025-12-28",
+      "report_date": "2026-01-18",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "5662.18",
+      "paid_expense": "373.70",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6035.88"
+    }
+  ]
+}

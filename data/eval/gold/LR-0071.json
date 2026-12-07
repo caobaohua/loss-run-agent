@@ -1,0 +1,96 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Sierra Manufacturing Inc.",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-05-05",
+  "policy_periods": [
+    {
+      "policy_number": "LSICP62296031",
+      "effective_date": "2023-10-01",
+      "expiration_date": "2024-10-01",
+      "claim_count": 1,
+      "total_incurred": "10183.32"
+    },
+    {
+      "policy_number": "LSICP70187612",
+      "effective_date": "2024-10-01",
+      "expiration_date": "2025-10-01",
+      "claim_count": 1,
+      "total_incurred": "23538.84"
+    },
+    {
+      "policy_number": "LSICP73793923",
+      "effective_date": "2025-10-01",
+      "expiration_date": "2026-10-01",
+      "claim_count": 3,
+      "total_incurred": "127686.77"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L9869911",
+      "policy_number": "LSICP62296031",
+      "loss_date": "2023-10-22",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "8153.18",
+      "paid_expense": "2030.14",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10183.32"
+    },
+    {
+      "claim_number": "L2047755",
+      "policy_number": "LSICP70187612",
+      "loss_date": "2025-06-06",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "22040.11",
+      "paid_expense": "1498.73",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "23538.84"
+    },
+    {
+      "claim_number": "L1217180",
+      "policy_number": "LSICP73793923",
+      "loss_date": "2025-10-03",
+      "report_date": null,
+      "status": "Open",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "16440.76",
+      "paid_expense": "1759.16",
+      "reserve": "28190.69",
+      "recovery": "0.00",
+      "total_incurred": "46390.61"
+    },
+    {
+      "claim_number": "L8069310",
+      "policy_number": "LSICP73793923",
+      "loss_date": "2026-01-20",
+      "report_date": null,
+      "status": "Open",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "6063.45",
+      "paid_expense": "1418.85",
+      "reserve": "11577.40",
+      "recovery": "0.00",
+      "total_incurred": "19059.70"
+    },
+    {
+      "claim_number": "L3815269",
+      "policy_number": "LSICP73793923",
+      "loss_date": "2026-02-03",
+      "report_date": null,
+      "status": "Open",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "38163.81",
+      "paid_expense": "2366.16",
+      "reserve": "21706.49",
+      "recovery": "0.00",
+      "total_incurred": "62236.46"
+    }
+  ]
+}

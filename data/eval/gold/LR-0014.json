@@ -1,0 +1,240 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Northgate Plaza Partners Inc.",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-04-13",
+  "policy_periods": [
+    {
+      "policy_number": "CP 6192051 01",
+      "effective_date": "2021-04-01",
+      "expiration_date": "2022-04-01",
+      "claim_count": 3,
+      "total_incurred": "20761.07"
+    },
+    {
+      "policy_number": "CP 1345109 02",
+      "effective_date": "2022-04-01",
+      "expiration_date": "2023-04-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CP 4433352 03",
+      "effective_date": "2023-04-01",
+      "expiration_date": "2024-04-01",
+      "claim_count": 6,
+      "total_incurred": "122011.88"
+    },
+    {
+      "policy_number": "CP 3401646 04",
+      "effective_date": "2024-04-01",
+      "expiration_date": "2025-04-01",
+      "claim_count": 5,
+      "total_incurred": "35286.59"
+    },
+    {
+      "policy_number": "CP 9834658 05",
+      "effective_date": "2025-04-01",
+      "expiration_date": "2026-04-01",
+      "claim_count": 1,
+      "total_incurred": "12949.66"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2021-13979",
+      "policy_number": "CP 6192051 01",
+      "loss_date": "2021-08-27",
+      "report_date": "2021-09-03",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "10089.32",
+      "paid_expense": "1382.24",
+      "reserve": "0.00",
+      "recovery": "4237.51",
+      "total_incurred": "7234.05"
+    },
+    {
+      "claim_number": "GRM-2021-33683",
+      "policy_number": "CP 6192051 01",
+      "loss_date": "2021-10-21",
+      "report_date": "2021-12-05",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "11816.99",
+      "paid_expense": "945.36",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "12762.35"
+    },
+    {
+      "claim_number": "GRM-2022-18209",
+      "policy_number": "CP 6192051 01",
+      "loss_date": "2022-03-13",
+      "report_date": "2022-03-27",
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "2028.29",
+      "paid_expense": "277.88",
+      "reserve": "0.00",
+      "recovery": "1541.50",
+      "total_incurred": "764.67"
+    },
+    {
+      "claim_number": "GRM-2023-10757",
+      "policy_number": "CP 4433352 03",
+      "loss_date": "2023-04-15",
+      "report_date": "2023-04-15",
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "61695.29",
+      "paid_expense": "3763.41",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "65458.70"
+    },
+    {
+      "claim_number": "GRM-2023-18412",
+      "policy_number": "CP 4433352 03",
+      "loss_date": "2023-04-20",
+      "report_date": "2023-04-27",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "23547.29",
+      "paid_expense": "5627.80",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "29175.09"
+    },
+    {
+      "claim_number": "GRM-2023-17769",
+      "policy_number": "CP 4433352 03",
+      "loss_date": "2023-07-03",
+      "report_date": "2023-08-02",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "2161.76",
+      "paid_expense": "514.50",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2676.26"
+    },
+    {
+      "claim_number": "GRM-2024-27157",
+      "policy_number": "CP 4433352 03",
+      "loss_date": "2024-01-15",
+      "report_date": "2024-02-14",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "0.00",
+      "paid_expense": "319.71",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "319.71"
+    },
+    {
+      "claim_number": "GRM-2024-76388",
+      "policy_number": "CP 4433352 03",
+      "loss_date": "2024-02-22",
+      "report_date": "2024-03-07",
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "3917.22",
+      "paid_expense": "231.12",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4148.34"
+    },
+    {
+      "claim_number": "GRM-2024-59760",
+      "policy_number": "CP 4433352 03",
+      "loss_date": "2024-03-12",
+      "report_date": "2024-03-17",
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "18033.67",
+      "paid_expense": "2200.11",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "20233.78"
+    },
+    {
+      "claim_number": "GRM-2024-40655",
+      "policy_number": "CP 3401646 04",
+      "loss_date": "2024-04-07",
+      "report_date": "2024-05-07",
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "0.00",
+      "paid_expense": "597.99",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "597.99"
+    },
+    {
+      "claim_number": "GRM-2024-45534",
+      "policy_number": "CP 3401646 04",
+      "loss_date": "2024-05-30",
+      "report_date": "2024-06-06",
+      "status": "Open",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "12242.98",
+      "paid_expense": "1175.33",
+      "reserve": "7355.91",
+      "recovery": "0.00",
+      "total_incurred": "20774.22"
+    },
+    {
+      "claim_number": "GRM-2024-41214",
+      "policy_number": "CP 3401646 04",
+      "loss_date": "2024-07-18",
+      "report_date": "2024-09-01",
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "6536.81",
+      "paid_expense": "1621.13",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8157.94"
+    },
+    {
+      "claim_number": "GRM-2024-92706",
+      "policy_number": "CP 3401646 04",
+      "loss_date": "2024-08-30",
+      "report_date": "2024-09-06",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "3206.54",
+      "paid_expense": "230.87",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3437.41"
+    },
+    {
+      "claim_number": "GRM-2024-68065",
+      "policy_number": "CP 3401646 04",
+      "loss_date": "2024-10-17",
+      "report_date": "2024-10-22",
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "2021.82",
+      "paid_expense": "297.21",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2319.03"
+    },
+    {
+      "claim_number": "GRM-2025-88728",
+      "policy_number": "CP 9834658 05",
+      "loss_date": "2025-10-02",
+      "report_date": "2025-10-16",
+      "status": "Open",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "6893.95",
+      "paid_expense": "1034.09",
+      "reserve": "5021.62",
+      "recovery": "0.00",
+      "total_incurred": "12949.66"
+    }
+  ]
+}

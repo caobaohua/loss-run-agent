@@ -1,0 +1,44 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Canyon Roofing Co.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-04-20",
+  "policy_periods": [
+    {
+      "policy_number": "WC 2574374 01",
+      "effective_date": "2023-05-01",
+      "expiration_date": "2024-05-01",
+      "claim_count": 1,
+      "total_incurred": "8165.29"
+    },
+    {
+      "policy_number": "WC 1541320 02",
+      "effective_date": "2024-05-01",
+      "expiration_date": "2025-05-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "WC 8844748 03",
+      "effective_date": "2025-05-01",
+      "expiration_date": "2026-05-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2024-68418",
+      "policy_number": "WC 2574374 01",
+      "loss_date": "2024-02-16",
+      "report_date": "2024-02-17",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "7761.68",
+      "paid_expense": "403.61",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8165.29"
+    }
+  ]
+}

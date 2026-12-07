@@ -1,0 +1,96 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Riverside Packaging Inc.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-05-24",
+  "policy_periods": [
+    {
+      "policy_number": "LSIWC51167521",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 1,
+      "total_incurred": "1372.45"
+    },
+    {
+      "policy_number": "LSIWC13396512",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 2,
+      "total_incurred": "4571.09"
+    },
+    {
+      "policy_number": "LSIWC25100673",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 2,
+      "total_incurred": "23572.42"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L7668583",
+      "policy_number": "LSIWC51167521",
+      "loss_date": "2024-01-28",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "0.00",
+      "paid_expense": "1372.45",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1372.45"
+    },
+    {
+      "claim_number": "L1610626",
+      "policy_number": "LSIWC13396512",
+      "loss_date": "2024-11-11",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "1987.33",
+      "paid_expense": "214.63",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2201.96"
+    },
+    {
+      "claim_number": "L4161175",
+      "policy_number": "LSIWC13396512",
+      "loss_date": "2025-02-04",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "2262.78",
+      "paid_expense": "106.35",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2369.13"
+    },
+    {
+      "claim_number": "L5035983",
+      "policy_number": "LSIWC25100673",
+      "loss_date": "2025-12-02",
+      "report_date": null,
+      "status": "Open",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "4790.61",
+      "paid_expense": "306.60",
+      "reserve": "10775.98",
+      "recovery": "0.00",
+      "total_incurred": "15873.19"
+    },
+    {
+      "claim_number": "L3939197",
+      "policy_number": "LSIWC25100673",
+      "loss_date": "2026-04-12",
+      "report_date": null,
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "3181.39",
+      "paid_expense": "439.03",
+      "reserve": "4078.81",
+      "recovery": "0.00",
+      "total_incurred": "7699.23"
+    }
+  ]
+}

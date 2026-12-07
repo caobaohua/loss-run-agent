@@ -1,0 +1,181 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Bayview Packaging Group LLC",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-08-22",
+  "policy_periods": [
+    {
+      "policy_number": "WC-9494671-01",
+      "effective_date": "2022-08-01",
+      "expiration_date": "2023-08-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "WC-9862384-02",
+      "effective_date": "2023-08-01",
+      "expiration_date": "2024-08-01",
+      "claim_count": 4,
+      "total_incurred": "32696.63"
+    },
+    {
+      "policy_number": "WC-5762430-03",
+      "effective_date": "2024-08-01",
+      "expiration_date": "2025-08-01",
+      "claim_count": 2,
+      "total_incurred": "8790.62"
+    },
+    {
+      "policy_number": "WC-6808363-04",
+      "effective_date": "2025-08-01",
+      "expiration_date": "2026-08-01",
+      "claim_count": 5,
+      "total_incurred": "70030.36"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH23820886",
+      "policy_number": "WC-9862384-02",
+      "loss_date": "2023-09-23",
+      "report_date": "2023-09-30",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "6087.10",
+      "paid_expense": "620.88",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6707.98"
+    },
+    {
+      "claim_number": "BH24188195",
+      "policy_number": "WC-9862384-02",
+      "loss_date": "2024-02-04",
+      "report_date": "2024-02-05",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "18485.82",
+      "paid_expense": "3161.08",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "21646.90"
+    },
+    {
+      "claim_number": "BH24554994",
+      "policy_number": "WC-9862384-02",
+      "loss_date": "2024-04-07",
+      "report_date": "2024-04-09",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "3618.33",
+      "paid_expense": "669.39",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4287.72"
+    },
+    {
+      "claim_number": "BH24134769",
+      "policy_number": "WC-9862384-02",
+      "loss_date": "2024-06-28",
+      "report_date": "2024-07-28",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "0.00",
+      "paid_expense": "54.03",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "54.03"
+    },
+    {
+      "claim_number": "BH25547266",
+      "policy_number": "WC-5762430-03",
+      "loss_date": "2025-02-20",
+      "report_date": "2025-02-22",
+      "status": "Reopened",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "0.00",
+      "paid_expense": "1109.94",
+      "reserve": "4129.29",
+      "recovery": "0.00",
+      "total_incurred": "5239.23"
+    },
+    {
+      "claim_number": "BH25124346",
+      "policy_number": "WC-5762430-03",
+      "loss_date": "2025-03-08",
+      "report_date": "2025-03-09",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "3014.76",
+      "paid_expense": "536.63",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3551.39"
+    },
+    {
+      "claim_number": "BH25737140",
+      "policy_number": "WC-6808363-04",
+      "loss_date": "2025-08-07",
+      "report_date": "2025-08-21",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "4925.46",
+      "paid_expense": "1152.56",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6078.02"
+    },
+    {
+      "claim_number": "BH26231173",
+      "policy_number": "WC-6808363-04",
+      "loss_date": "2026-01-14",
+      "report_date": "2026-01-14",
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "14931.35",
+      "paid_expense": "3150.51",
+      "reserve": "16033.82",
+      "recovery": "0.00",
+      "total_incurred": "34115.68"
+    },
+    {
+      "claim_number": "BH26266670",
+      "policy_number": "WC-6808363-04",
+      "loss_date": "2026-05-06",
+      "report_date": "2026-06-20",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "1482.80",
+      "paid_expense": "361.80",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1844.60"
+    },
+    {
+      "claim_number": "BH26246596",
+      "policy_number": "WC-6808363-04",
+      "loss_date": "2026-05-17",
+      "report_date": "2026-05-17",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "2277.86",
+      "paid_expense": "143.51",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2421.37"
+    },
+    {
+      "claim_number": "BH26413015",
+      "policy_number": "WC-6808363-04",
+      "loss_date": "2026-07-26",
+      "report_date": "2026-07-27",
+      "status": "Open",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "8494.53",
+      "paid_expense": "1155.26",
+      "reserve": "15920.90",
+      "recovery": "0.00",
+      "total_incurred": "25570.69"
+    }
+  ]
+}

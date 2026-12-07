@@ -1,0 +1,175 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Sierra Coffee Roasters Group LLC",
+  "line_of_business": "General Liability",
+  "valuation_date": "2026-06-30",
+  "policy_periods": [
+    {
+      "policy_number": "CI/GL/7933796/1",
+      "effective_date": "2021-11-01",
+      "expiration_date": "2022-11-01",
+      "claim_count": 2,
+      "total_incurred": "15376.24"
+    },
+    {
+      "policy_number": "CI/GL/7461085/2",
+      "effective_date": "2022-11-01",
+      "expiration_date": "2023-11-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/GL/6447576/3",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 4,
+      "total_incurred": "72912.96"
+    },
+    {
+      "policy_number": "CI/GL/8814187/4",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 2,
+      "total_incurred": "11160.44"
+    },
+    {
+      "policy_number": "CI/GL/5220677/5",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 2,
+      "total_incurred": "112501.77"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-96411-F",
+      "policy_number": "CI/GL/7933796/1",
+      "loss_date": "2022-02-04",
+      "report_date": "2022-03-06",
+      "status": "Open",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "4257.99",
+      "paid_expense": "600.38",
+      "reserve": "3993.02",
+      "recovery": "0.00",
+      "total_incurred": "8851.39"
+    },
+    {
+      "claim_number": "CI-43233-G",
+      "policy_number": "CI/GL/7933796/1",
+      "loss_date": "2022-03-31",
+      "report_date": "2022-05-15",
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "5492.30",
+      "paid_expense": "1032.55",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6524.85"
+    },
+    {
+      "claim_number": "CI-69239-F",
+      "policy_number": "CI/GL/6447576/3",
+      "loss_date": "2024-01-11",
+      "report_date": "2024-02-25",
+      "status": "Closed",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "4343.25",
+      "paid_expense": "386.55",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4729.80"
+    },
+    {
+      "claim_number": "CI-81893-E",
+      "policy_number": "CI/GL/6447576/3",
+      "loss_date": "2024-02-15",
+      "report_date": "2024-02-29",
+      "status": "Closed",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "38832.54",
+      "paid_expense": "6989.86",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "45822.40"
+    },
+    {
+      "claim_number": "CI-83737-H",
+      "policy_number": "CI/GL/6447576/3",
+      "loss_date": "2024-07-10",
+      "report_date": "2024-08-24",
+      "status": "Open",
+      "description": "Food borne illness complaint",
+      "paid_loss": "2109.80",
+      "paid_expense": "322.80",
+      "reserve": "16802.87",
+      "recovery": "0.00",
+      "total_incurred": "19235.47"
+    },
+    {
+      "claim_number": "CI-40693-C",
+      "policy_number": "CI/GL/6447576/3",
+      "loss_date": "2024-07-11",
+      "report_date": "2024-07-14",
+      "status": "Closed",
+      "description": "Damage to client property during install",
+      "paid_loss": "2851.54",
+      "paid_expense": "273.75",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3125.29"
+    },
+    {
+      "claim_number": "CI-37620-E",
+      "policy_number": "CI/GL/8814187/4",
+      "loss_date": "2025-06-01",
+      "report_date": "2025-06-03",
+      "status": "Closed",
+      "description": "Damage to client property during install",
+      "paid_loss": "4521.97",
+      "paid_expense": "913.44",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5435.41"
+    },
+    {
+      "claim_number": "CI-28938-A",
+      "policy_number": "CI/GL/8814187/4",
+      "loss_date": "2025-06-03",
+      "report_date": "2025-06-04",
+      "status": "Reopened",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "0.00",
+      "paid_expense": "717.51",
+      "reserve": "5007.52",
+      "recovery": "0.00",
+      "total_incurred": "5725.03"
+    },
+    {
+      "claim_number": "CI-34895-H",
+      "policy_number": "CI/GL/5220677/5",
+      "loss_date": "2026-03-31",
+      "report_date": "2026-04-01",
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "91174.67",
+      "paid_expense": "3738.16",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "94912.83"
+    },
+    {
+      "claim_number": "CI-51562-E",
+      "policy_number": "CI/GL/5220677/5",
+      "loss_date": "2026-05-31",
+      "report_date": "2026-06-05",
+      "status": "Open",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "5018.37",
+      "paid_expense": "732.68",
+      "reserve": "11837.89",
+      "recovery": "0.00",
+      "total_incurred": "17588.94"
+    }
+  ]
+}

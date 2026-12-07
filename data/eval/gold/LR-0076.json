@@ -1,0 +1,142 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Twin Oaks Logistics LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-03-23",
+  "policy_periods": [
+    {
+      "policy_number": "CI/CA/3211652/1",
+      "effective_date": "2022-10-01",
+      "expiration_date": "2023-10-01",
+      "claim_count": 2,
+      "total_incurred": "51160.12"
+    },
+    {
+      "policy_number": "CI/CA/3691601/2",
+      "effective_date": "2023-10-01",
+      "expiration_date": "2024-10-01",
+      "claim_count": 2,
+      "total_incurred": "14395.67"
+    },
+    {
+      "policy_number": "CI/CA/9160704/3",
+      "effective_date": "2024-10-01",
+      "expiration_date": "2025-10-01",
+      "claim_count": 3,
+      "total_incurred": "84747.46"
+    },
+    {
+      "policy_number": "CI/CA/1269501/4",
+      "effective_date": "2025-10-01",
+      "expiration_date": "2026-10-01",
+      "claim_count": 1,
+      "total_incurred": "71.17"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-18347-F",
+      "policy_number": "CI/CA/3211652/1",
+      "loss_date": "2023-01-18",
+      "report_date": "2023-01-23",
+      "status": "Reopened",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "18583.95",
+      "paid_expense": "4125.64",
+      "reserve": "12946.01",
+      "recovery": "0.00",
+      "total_incurred": "35655.60"
+    },
+    {
+      "claim_number": "CI-18588-E",
+      "policy_number": "CI/CA/3211652/1",
+      "loss_date": "2023-08-24",
+      "report_date": "2023-08-31",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "14766.21",
+      "paid_expense": "738.31",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "15504.52"
+    },
+    {
+      "claim_number": "CI-47228-B",
+      "policy_number": "CI/CA/3691601/2",
+      "loss_date": "2024-03-25",
+      "report_date": "2024-04-01",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "4163.14",
+      "paid_expense": "328.89",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4492.03"
+    },
+    {
+      "claim_number": "CI-49452-G",
+      "policy_number": "CI/CA/3691601/2",
+      "loss_date": "2024-09-30",
+      "report_date": "2024-09-30",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "8006.18",
+      "paid_expense": "1897.46",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "9903.64"
+    },
+    {
+      "claim_number": "CI-79168-D",
+      "policy_number": "CI/CA/9160704/3",
+      "loss_date": "2025-01-31",
+      "report_date": "2025-02-03",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "36331.63",
+      "paid_expense": "5195.42",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "41527.05"
+    },
+    {
+      "claim_number": "CI-23320-E",
+      "policy_number": "CI/CA/9160704/3",
+      "loss_date": "2025-06-10",
+      "report_date": "2025-06-17",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "1556.88",
+      "paid_expense": "344.07",
+      "reserve": "0.00",
+      "recovery": "1261.07",
+      "total_incurred": "639.88"
+    },
+    {
+      "claim_number": "CI-47257-A",
+      "policy_number": "CI/CA/9160704/3",
+      "loss_date": "2025-06-26",
+      "report_date": "2025-07-26",
+      "status": "Open",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "13209.54",
+      "paid_expense": "1915.38",
+      "reserve": "27455.61",
+      "recovery": "0.00",
+      "total_incurred": "42580.53"
+    },
+    {
+      "claim_number": "CI-19974-F",
+      "policy_number": "CI/CA/1269501/4",
+      "loss_date": "2025-11-18",
+      "report_date": "2025-12-18",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "0.00",
+      "paid_expense": "71.17",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "71.17"
+    }
+  ]
+}

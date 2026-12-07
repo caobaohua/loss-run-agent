@@ -1,0 +1,90 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Prairie Coffee Roasters Group LLC",
+  "line_of_business": "General Liability",
+  "valuation_date": "2026-02-23",
+  "policy_periods": [
+    {
+      "policy_number": "CI/GL/6433282/1",
+      "effective_date": "2022-08-01",
+      "expiration_date": "2023-08-01",
+      "claim_count": 2,
+      "total_incurred": "5656.04"
+    },
+    {
+      "policy_number": "CI/GL/2442424/2",
+      "effective_date": "2023-08-01",
+      "expiration_date": "2024-08-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/GL/2780497/3",
+      "effective_date": "2024-08-01",
+      "expiration_date": "2025-08-01",
+      "claim_count": 1,
+      "total_incurred": "2560.13"
+    },
+    {
+      "policy_number": "CI/GL/4596294/4",
+      "effective_date": "2025-08-01",
+      "expiration_date": "2026-08-01",
+      "claim_count": 1,
+      "total_incurred": "11630.34"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-68466-F",
+      "policy_number": "CI/GL/6433282/1",
+      "loss_date": "2022-08-25",
+      "report_date": "2022-09-01",
+      "status": "Open",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "0.00",
+      "paid_expense": "424.30",
+      "reserve": "1084.71",
+      "recovery": "0.00",
+      "total_incurred": "1509.01"
+    },
+    {
+      "claim_number": "CI-23699-D",
+      "policy_number": "CI/GL/6433282/1",
+      "loss_date": "2022-11-01",
+      "report_date": "2022-11-03",
+      "status": "Reopened",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "3371.57",
+      "paid_expense": "182.06",
+      "reserve": "593.40",
+      "recovery": "0.00",
+      "total_incurred": "4147.03"
+    },
+    {
+      "claim_number": "CI-71957-D",
+      "policy_number": "CI/GL/2780497/3",
+      "loss_date": "2024-11-29",
+      "report_date": "2024-12-04",
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "2184.41",
+      "paid_expense": "375.72",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2560.13"
+    },
+    {
+      "claim_number": "CI-10771-C",
+      "policy_number": "CI/GL/4596294/4",
+      "loss_date": "2025-09-03",
+      "report_date": "2025-09-03",
+      "status": "Open",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "4020.44",
+      "paid_expense": "253.29",
+      "reserve": "7356.61",
+      "recovery": "0.00",
+      "total_incurred": "11630.34"
+    }
+  ]
+}

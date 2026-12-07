@@ -1,0 +1,214 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Mesa Coffee Roasters Group LLC",
+  "line_of_business": "General Liability",
+  "valuation_date": "2026-03-12",
+  "policy_periods": [
+    {
+      "policy_number": "LSIGL42242431",
+      "effective_date": "2021-11-01",
+      "expiration_date": "2022-11-01",
+      "claim_count": 3,
+      "total_incurred": "50949.41"
+    },
+    {
+      "policy_number": "LSIGL99004892",
+      "effective_date": "2022-11-01",
+      "expiration_date": "2023-11-01",
+      "claim_count": 4,
+      "total_incurred": "28871.29"
+    },
+    {
+      "policy_number": "LSIGL66799023",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 2,
+      "total_incurred": "38209.45"
+    },
+    {
+      "policy_number": "LSIGL13494344",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 1,
+      "total_incurred": "28441.05"
+    },
+    {
+      "policy_number": "LSIGL55874465",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 3,
+      "total_incurred": "41923.20"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L9301425",
+      "policy_number": "LSIGL42242431",
+      "loss_date": "2021-12-07",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Damage to client property during install",
+      "paid_loss": "25277.76",
+      "paid_expense": "1592.50",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "26870.26"
+    },
+    {
+      "claim_number": "L8996261",
+      "policy_number": "LSIGL42242431",
+      "loss_date": "2022-02-12",
+      "report_date": null,
+      "status": "Open",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "0.00",
+      "paid_expense": "891.69",
+      "reserve": "5532.28",
+      "recovery": "0.00",
+      "total_incurred": "6423.97"
+    },
+    {
+      "claim_number": "L8478735",
+      "policy_number": "LSIGL42242431",
+      "loss_date": "2022-10-07",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "15834.24",
+      "paid_expense": "1820.94",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "17655.18"
+    },
+    {
+      "claim_number": "L6883765",
+      "policy_number": "LSIGL99004892",
+      "loss_date": "2022-12-20",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "10846.30",
+      "paid_expense": "1442.56",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "12288.86"
+    },
+    {
+      "claim_number": "L1504550",
+      "policy_number": "LSIGL99004892",
+      "loss_date": "2023-01-08",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "8947.80",
+      "paid_expense": "1404.80",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10352.60"
+    },
+    {
+      "claim_number": "L4808984",
+      "policy_number": "LSIGL99004892",
+      "loss_date": "2023-01-31",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "0.00",
+      "paid_expense": "438.71",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "438.71"
+    },
+    {
+      "claim_number": "L7637628",
+      "policy_number": "LSIGL99004892",
+      "loss_date": "2023-10-09",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "5035.76",
+      "paid_expense": "755.36",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5791.12"
+    },
+    {
+      "claim_number": "L8265214",
+      "policy_number": "LSIGL66799023",
+      "loss_date": "2024-01-15",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "10014.83",
+      "paid_expense": "550.82",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10565.65"
+    },
+    {
+      "claim_number": "L6450577",
+      "policy_number": "LSIGL66799023",
+      "loss_date": "2024-04-20",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "23872.02",
+      "paid_expense": "3771.78",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "27643.80"
+    },
+    {
+      "claim_number": "L1576694",
+      "policy_number": "LSIGL13494344",
+      "loss_date": "2025-06-04",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "23198.25",
+      "paid_expense": "5242.80",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "28441.05"
+    },
+    {
+      "claim_number": "L9619779",
+      "policy_number": "LSIGL55874465",
+      "loss_date": "2025-11-10",
+      "report_date": null,
+      "status": "Open",
+      "description": "Trip over extension cord at event",
+      "paid_loss": "691.24",
+      "paid_expense": "71.89",
+      "reserve": "7466.87",
+      "recovery": "0.00",
+      "total_incurred": "8230.00"
+    },
+    {
+      "claim_number": "L2473831",
+      "policy_number": "LSIGL55874465",
+      "loss_date": "2025-11-22",
+      "report_date": null,
+      "status": "Open",
+      "description": "Food borne illness complaint",
+      "paid_loss": "5669.29",
+      "paid_expense": "1315.28",
+      "reserve": "6723.17",
+      "recovery": "0.00",
+      "total_incurred": "13707.74"
+    },
+    {
+      "claim_number": "L8867937",
+      "policy_number": "LSIGL55874465",
+      "loss_date": "2026-01-13",
+      "report_date": null,
+      "status": "Open",
+      "description": "Trip over extension cord at event",
+      "paid_loss": "9667.98",
+      "paid_expense": "1324.51",
+      "reserve": "6927.97",
+      "recovery": "0.00",
+      "total_incurred": "17920.46"
+    }
+  ]
+}

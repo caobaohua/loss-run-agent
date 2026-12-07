@@ -1,0 +1,135 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Redwood Bakery Inc.",
+  "line_of_business": "General Liability",
+  "valuation_date": "2026-02-10",
+  "policy_periods": [
+    {
+      "policy_number": "GL-1513743-01",
+      "effective_date": "2023-01-01",
+      "expiration_date": "2024-01-01",
+      "claim_count": 3,
+      "total_incurred": "129335.75"
+    },
+    {
+      "policy_number": "GL-9907333-02",
+      "effective_date": "2024-01-01",
+      "expiration_date": "2025-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "GL-5109685-03",
+      "effective_date": "2025-01-01",
+      "expiration_date": "2026-01-01",
+      "claim_count": 5,
+      "total_incurred": "70042.59"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH23925949",
+      "policy_number": "GL-1513743-01",
+      "loss_date": "2023-03-11",
+      "report_date": "2023-03-25",
+      "status": "Closed",
+      "description": "Trip over extension cord at event",
+      "paid_loss": "112060.56",
+      "paid_expense": "7620.12",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "119680.68"
+    },
+    {
+      "claim_number": "BH23341990",
+      "policy_number": "GL-1513743-01",
+      "loss_date": "2023-06-28",
+      "report_date": "2023-06-28",
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "4176.97",
+      "paid_expense": "183.79",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4360.76"
+    },
+    {
+      "claim_number": "BH23227776",
+      "policy_number": "GL-1513743-01",
+      "loss_date": "2023-07-02",
+      "report_date": "2023-07-09",
+      "status": "Open",
+      "description": "Damage to client property during install",
+      "paid_loss": "0.00",
+      "paid_expense": "1141.24",
+      "reserve": "4153.07",
+      "recovery": "0.00",
+      "total_incurred": "5294.31"
+    },
+    {
+      "claim_number": "BH25583007",
+      "policy_number": "GL-5109685-03",
+      "loss_date": "2025-05-21",
+      "report_date": "2025-06-20",
+      "status": "Open",
+      "description": "Trip over extension cord at event",
+      "paid_loss": "3953.50",
+      "paid_expense": "525.82",
+      "reserve": "8632.07",
+      "recovery": "0.00",
+      "total_incurred": "13111.39"
+    },
+    {
+      "claim_number": "BH25715495",
+      "policy_number": "GL-5109685-03",
+      "loss_date": "2025-06-15",
+      "report_date": "2025-06-18",
+      "status": "Open",
+      "description": "Trip over extension cord at event",
+      "paid_loss": "33914.81",
+      "paid_expense": "1424.42",
+      "reserve": "1001.14",
+      "recovery": "0.00",
+      "total_incurred": "36340.37"
+    },
+    {
+      "claim_number": "BH25820244",
+      "policy_number": "GL-5109685-03",
+      "loss_date": "2025-07-28",
+      "report_date": "2025-09-11",
+      "status": "Reopened",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "2863.68",
+      "paid_expense": "658.65",
+      "reserve": "2084.66",
+      "recovery": "0.00",
+      "total_incurred": "5606.99"
+    },
+    {
+      "claim_number": "BH25635061",
+      "policy_number": "GL-5109685-03",
+      "loss_date": "2025-10-30",
+      "report_date": "2025-11-01",
+      "status": "Reopened",
+      "description": "Food borne illness complaint",
+      "paid_loss": "0.00",
+      "paid_expense": "303.22",
+      "reserve": "1508.36",
+      "recovery": "0.00",
+      "total_incurred": "1811.58"
+    },
+    {
+      "claim_number": "BH25774542",
+      "policy_number": "GL-5109685-03",
+      "loss_date": "2025-12-20",
+      "report_date": "2025-12-25",
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "10597.15",
+      "paid_expense": "2575.11",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "13172.26"
+    }
+  ]
+}

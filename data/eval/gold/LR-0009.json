@@ -1,0 +1,110 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Twin Oaks Properties Inc.",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-02-11",
+  "policy_periods": [
+    {
+      "policy_number": "CP-8591476-01",
+      "effective_date": "2021-11-01",
+      "expiration_date": "2022-11-01",
+      "claim_count": 1,
+      "total_incurred": "52084.36"
+    },
+    {
+      "policy_number": "CP-8315750-02",
+      "effective_date": "2022-11-01",
+      "expiration_date": "2023-11-01",
+      "claim_count": 3,
+      "total_incurred": "71297.57"
+    },
+    {
+      "policy_number": "CP-3425900-03",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CP-2877253-04",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CP-3714742-05",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 1,
+      "total_incurred": "47591.61"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH21378908",
+      "policy_number": "CP-8591476-01",
+      "loss_date": "2021-12-24",
+      "report_date": "2021-12-29",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "42762.20",
+      "paid_expense": "9322.16",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "52084.36"
+    },
+    {
+      "claim_number": "BH23980501",
+      "policy_number": "CP-8315750-02",
+      "loss_date": "2023-04-17",
+      "report_date": "2023-04-20",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "22825.00",
+      "paid_expense": "5614.95",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "28439.95"
+    },
+    {
+      "claim_number": "BH23266918",
+      "policy_number": "CP-8315750-02",
+      "loss_date": "2023-07-26",
+      "report_date": "2023-07-31",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "11170.15",
+      "paid_expense": "2423.92",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "13594.07"
+    },
+    {
+      "claim_number": "BH23181581",
+      "policy_number": "CP-8315750-02",
+      "loss_date": "2023-10-24",
+      "report_date": "2023-10-24",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "26971.01",
+      "paid_expense": "2292.54",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "29263.55"
+    },
+    {
+      "claim_number": "BH25796425",
+      "policy_number": "CP-3714742-05",
+      "loss_date": "2025-11-19",
+      "report_date": "2025-11-19",
+      "status": "Open",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "0.00",
+      "paid_expense": "700.87",
+      "reserve": "46890.74",
+      "recovery": "0.00",
+      "total_incurred": "47591.61"
+    }
+  ]
+}

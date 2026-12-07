@@ -1,0 +1,722 @@
+[
+  {
+    "doc_id": "LR-0001",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table_v2",
+    "scanned": true,
+    "claims": 11,
+    "pdf": "pdfs/LR-0001.pdf",
+    "gold": "gold/LR-0001.json"
+  },
+  {
+    "doc_id": "LR-0002",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 20,
+    "pdf": "pdfs/LR-0002.pdf",
+    "gold": "gold/LR-0002.json"
+  },
+  {
+    "doc_id": "LR-0003",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 10,
+    "pdf": "pdfs/LR-0003.pdf",
+    "gold": "gold/LR-0003.json"
+  },
+  {
+    "doc_id": "LR-0004",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 6,
+    "pdf": "pdfs/LR-0004.pdf",
+    "gold": "gold/LR-0004.json"
+  },
+  {
+    "doc_id": "LR-0005",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": true,
+    "claims": 8,
+    "pdf": "pdfs/LR-0005.pdf",
+    "gold": "gold/LR-0005.json"
+  },
+  {
+    "doc_id": "LR-0006",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 6,
+    "pdf": "pdfs/LR-0006.pdf",
+    "gold": "gold/LR-0006.json"
+  },
+  {
+    "doc_id": "LR-0007",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 17,
+    "pdf": "pdfs/LR-0007.pdf",
+    "gold": "gold/LR-0007.json"
+  },
+  {
+    "doc_id": "LR-0008",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 9,
+    "pdf": "pdfs/LR-0008.pdf",
+    "gold": "gold/LR-0008.json"
+  },
+  {
+    "doc_id": "LR-0009",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": true,
+    "claims": 5,
+    "pdf": "pdfs/LR-0009.pdf",
+    "gold": "gold/LR-0009.json"
+  },
+  {
+    "doc_id": "LR-0010",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": true,
+    "claims": 8,
+    "pdf": "pdfs/LR-0010.pdf",
+    "gold": "gold/LR-0010.json"
+  },
+  {
+    "doc_id": "LR-0011",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 9,
+    "pdf": "pdfs/LR-0011.pdf",
+    "gold": "gold/LR-0011.json"
+  },
+  {
+    "doc_id": "LR-0012",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 10,
+    "pdf": "pdfs/LR-0012.pdf",
+    "gold": "gold/LR-0012.json"
+  },
+  {
+    "doc_id": "LR-0013",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 9,
+    "pdf": "pdfs/LR-0013.pdf",
+    "gold": "gold/LR-0013.json"
+  },
+  {
+    "doc_id": "LR-0014",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 15,
+    "pdf": "pdfs/LR-0014.pdf",
+    "gold": "gold/LR-0014.json"
+  },
+  {
+    "doc_id": "LR-0015",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 13,
+    "pdf": "pdfs/LR-0015.pdf",
+    "gold": "gold/LR-0015.json"
+  },
+  {
+    "doc_id": "LR-0016",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 5,
+    "pdf": "pdfs/LR-0016.pdf",
+    "gold": "gold/LR-0016.json"
+  },
+  {
+    "doc_id": "LR-0017",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 10,
+    "pdf": "pdfs/LR-0017.pdf",
+    "gold": "gold/LR-0017.json"
+  },
+  {
+    "doc_id": "LR-0018",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": true,
+    "claims": 5,
+    "pdf": "pdfs/LR-0018.pdf",
+    "gold": "gold/LR-0018.json"
+  },
+  {
+    "doc_id": "LR-0019",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 7,
+    "pdf": "pdfs/LR-0019.pdf",
+    "gold": "gold/LR-0019.json"
+  },
+  {
+    "doc_id": "LR-0020",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 9,
+    "pdf": "pdfs/LR-0020.pdf",
+    "gold": "gold/LR-0020.json"
+  },
+  {
+    "doc_id": "LR-0021",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 13,
+    "pdf": "pdfs/LR-0021.pdf",
+    "gold": "gold/LR-0021.json"
+  },
+  {
+    "doc_id": "LR-0022",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 12,
+    "pdf": "pdfs/LR-0022.pdf",
+    "gold": "gold/LR-0022.json"
+  },
+  {
+    "doc_id": "LR-0023",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 3,
+    "pdf": "pdfs/LR-0023.pdf",
+    "gold": "gold/LR-0023.json"
+  },
+  {
+    "doc_id": "LR-0024",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 4,
+    "pdf": "pdfs/LR-0024.pdf",
+    "gold": "gold/LR-0024.json"
+  },
+  {
+    "doc_id": "LR-0025",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": true,
+    "claims": 7,
+    "pdf": "pdfs/LR-0025.pdf",
+    "gold": "gold/LR-0025.json"
+  },
+  {
+    "doc_id": "LR-0026",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 8,
+    "pdf": "pdfs/LR-0026.pdf",
+    "gold": "gold/LR-0026.json"
+  },
+  {
+    "doc_id": "LR-0027",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 7,
+    "pdf": "pdfs/LR-0027.pdf",
+    "gold": "gold/LR-0027.json"
+  },
+  {
+    "doc_id": "LR-0028",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 13,
+    "pdf": "pdfs/LR-0028.pdf",
+    "gold": "gold/LR-0028.json"
+  },
+  {
+    "doc_id": "LR-0029",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": true,
+    "claims": 12,
+    "pdf": "pdfs/LR-0029.pdf",
+    "gold": "gold/LR-0029.json"
+  },
+  {
+    "doc_id": "LR-0030",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 1,
+    "pdf": "pdfs/LR-0030.pdf",
+    "gold": "gold/LR-0030.json"
+  },
+  {
+    "doc_id": "LR-0031",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 11,
+    "pdf": "pdfs/LR-0031.pdf",
+    "gold": "gold/LR-0031.json"
+  },
+  {
+    "doc_id": "LR-0032",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 4,
+    "pdf": "pdfs/LR-0032.pdf",
+    "gold": "gold/LR-0032.json"
+  },
+  {
+    "doc_id": "LR-0033",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 8,
+    "pdf": "pdfs/LR-0033.pdf",
+    "gold": "gold/LR-0033.json"
+  },
+  {
+    "doc_id": "LR-0034",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 15,
+    "pdf": "pdfs/LR-0034.pdf",
+    "gold": "gold/LR-0034.json"
+  },
+  {
+    "doc_id": "LR-0035",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 10,
+    "pdf": "pdfs/LR-0035.pdf",
+    "gold": "gold/LR-0035.json"
+  },
+  {
+    "doc_id": "LR-0036",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 6,
+    "pdf": "pdfs/LR-0036.pdf",
+    "gold": "gold/LR-0036.json"
+  },
+  {
+    "doc_id": "LR-0037",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 13,
+    "pdf": "pdfs/LR-0037.pdf",
+    "gold": "gold/LR-0037.json"
+  },
+  {
+    "doc_id": "LR-0038",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 9,
+    "pdf": "pdfs/LR-0038.pdf",
+    "gold": "gold/LR-0038.json"
+  },
+  {
+    "doc_id": "LR-0039",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 11,
+    "pdf": "pdfs/LR-0039.pdf",
+    "gold": "gold/LR-0039.json"
+  },
+  {
+    "doc_id": "LR-0040",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 11,
+    "pdf": "pdfs/LR-0040.pdf",
+    "gold": "gold/LR-0040.json"
+  },
+  {
+    "doc_id": "LR-0041",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 11,
+    "pdf": "pdfs/LR-0041.pdf",
+    "gold": "gold/LR-0041.json"
+  },
+  {
+    "doc_id": "LR-0042",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 7,
+    "pdf": "pdfs/LR-0042.pdf",
+    "gold": "gold/LR-0042.json"
+  },
+  {
+    "doc_id": "LR-0043",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 5,
+    "pdf": "pdfs/LR-0043.pdf",
+    "gold": "gold/LR-0043.json"
+  },
+  {
+    "doc_id": "LR-0044",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 7,
+    "pdf": "pdfs/LR-0044.pdf",
+    "gold": "gold/LR-0044.json"
+  },
+  {
+    "doc_id": "LR-0045",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table_v2",
+    "scanned": true,
+    "claims": 10,
+    "pdf": "pdfs/LR-0045.pdf",
+    "gold": "gold/LR-0045.json"
+  },
+  {
+    "doc_id": "LR-0046",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": true,
+    "claims": 7,
+    "pdf": "pdfs/LR-0046.pdf",
+    "gold": "gold/LR-0046.json"
+  },
+  {
+    "doc_id": "LR-0047",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 7,
+    "pdf": "pdfs/LR-0047.pdf",
+    "gold": "gold/LR-0047.json"
+  },
+  {
+    "doc_id": "LR-0048",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 16,
+    "pdf": "pdfs/LR-0048.pdf",
+    "gold": "gold/LR-0048.json"
+  },
+  {
+    "doc_id": "LR-0049",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table_v2",
+    "scanned": false,
+    "claims": 14,
+    "pdf": "pdfs/LR-0049.pdf",
+    "gold": "gold/LR-0049.json"
+  },
+  {
+    "doc_id": "LR-0050",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": true,
+    "claims": 14,
+    "pdf": "pdfs/LR-0050.pdf",
+    "gold": "gold/LR-0050.json"
+  },
+  {
+    "doc_id": "LR-0051",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 12,
+    "pdf": "pdfs/LR-0051.pdf",
+    "gold": "gold/LR-0051.json"
+  },
+  {
+    "doc_id": "LR-0052",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 16,
+    "pdf": "pdfs/LR-0052.pdf",
+    "gold": "gold/LR-0052.json"
+  },
+  {
+    "doc_id": "LR-0053",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 5,
+    "pdf": "pdfs/LR-0053.pdf",
+    "gold": "gold/LR-0053.json"
+  },
+  {
+    "doc_id": "LR-0054",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 14,
+    "pdf": "pdfs/LR-0054.pdf",
+    "gold": "gold/LR-0054.json"
+  },
+  {
+    "doc_id": "LR-0055",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 9,
+    "pdf": "pdfs/LR-0055.pdf",
+    "gold": "gold/LR-0055.json"
+  },
+  {
+    "doc_id": "LR-0056",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 7,
+    "pdf": "pdfs/LR-0056.pdf",
+    "gold": "gold/LR-0056.json"
+  },
+  {
+    "doc_id": "LR-0057",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 6,
+    "pdf": "pdfs/LR-0057.pdf",
+    "gold": "gold/LR-0057.json"
+  },
+  {
+    "doc_id": "LR-0058",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 8,
+    "pdf": "pdfs/LR-0058.pdf",
+    "gold": "gold/LR-0058.json"
+  },
+  {
+    "doc_id": "LR-0059",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 3,
+    "pdf": "pdfs/LR-0059.pdf",
+    "gold": "gold/LR-0059.json"
+  },
+  {
+    "doc_id": "LR-0060",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 4,
+    "pdf": "pdfs/LR-0060.pdf",
+    "gold": "gold/LR-0060.json"
+  },
+  {
+    "doc_id": "LR-0061",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table_v2",
+    "scanned": true,
+    "claims": 4,
+    "pdf": "pdfs/LR-0061.pdf",
+    "gold": "gold/LR-0061.json"
+  },
+  {
+    "doc_id": "LR-0062",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 13,
+    "pdf": "pdfs/LR-0062.pdf",
+    "gold": "gold/LR-0062.json"
+  },
+  {
+    "doc_id": "LR-0063",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 7,
+    "pdf": "pdfs/LR-0063.pdf",
+    "gold": "gold/LR-0063.json"
+  },
+  {
+    "doc_id": "LR-0064",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 9,
+    "pdf": "pdfs/LR-0064.pdf",
+    "gold": "gold/LR-0064.json"
+  },
+  {
+    "doc_id": "LR-0065",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table_v2",
+    "scanned": false,
+    "claims": 2,
+    "pdf": "pdfs/LR-0065.pdf",
+    "gold": "gold/LR-0065.json"
+  },
+  {
+    "doc_id": "LR-0066",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 8,
+    "pdf": "pdfs/LR-0066.pdf",
+    "gold": "gold/LR-0066.json"
+  },
+  {
+    "doc_id": "LR-0067",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 10,
+    "pdf": "pdfs/LR-0067.pdf",
+    "gold": "gold/LR-0067.json"
+  },
+  {
+    "doc_id": "LR-0068",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 5,
+    "pdf": "pdfs/LR-0068.pdf",
+    "gold": "gold/LR-0068.json"
+  },
+  {
+    "doc_id": "LR-0069",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": false,
+    "claims": 11,
+    "pdf": "pdfs/LR-0069.pdf",
+    "gold": "gold/LR-0069.json"
+  },
+  {
+    "doc_id": "LR-0070",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 13,
+    "pdf": "pdfs/LR-0070.pdf",
+    "gold": "gold/LR-0070.json"
+  },
+  {
+    "doc_id": "LR-0071",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 5,
+    "pdf": "pdfs/LR-0071.pdf",
+    "gold": "gold/LR-0071.json"
+  },
+  {
+    "doc_id": "LR-0072",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 8,
+    "pdf": "pdfs/LR-0072.pdf",
+    "gold": "gold/LR-0072.json"
+  },
+  {
+    "doc_id": "LR-0073",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": true,
+    "claims": 4,
+    "pdf": "pdfs/LR-0073.pdf",
+    "gold": "gold/LR-0073.json"
+  },
+  {
+    "doc_id": "LR-0074",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": true,
+    "claims": 9,
+    "pdf": "pdfs/LR-0074.pdf",
+    "gold": "gold/LR-0074.json"
+  },
+  {
+    "doc_id": "LR-0075",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 9,
+    "pdf": "pdfs/LR-0075.pdf",
+    "gold": "gold/LR-0075.json"
+  },
+  {
+    "doc_id": "LR-0076",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 8,
+    "pdf": "pdfs/LR-0076.pdf",
+    "gold": "gold/LR-0076.json"
+  },
+  {
+    "doc_id": "LR-0077",
+    "carrier": "Blue Heron Casualty Company",
+    "layout": "table",
+    "scanned": true,
+    "claims": 11,
+    "pdf": "pdfs/LR-0077.pdf",
+    "gold": "gold/LR-0077.json"
+  },
+  {
+    "doc_id": "LR-0078",
+    "carrier": "Granite Ridge Mutual Insurance",
+    "layout": "block",
+    "scanned": false,
+    "claims": 12,
+    "pdf": "pdfs/LR-0078.pdf",
+    "gold": "gold/LR-0078.json"
+  },
+  {
+    "doc_id": "LR-0079",
+    "carrier": "Lakeshore Specialty Insurance Co.",
+    "layout": "wide",
+    "scanned": false,
+    "claims": 10,
+    "pdf": "pdfs/LR-0079.pdf",
+    "gold": "gold/LR-0079.json"
+  },
+  {
+    "doc_id": "LR-0080",
+    "carrier": "Copperline Indemnity Corp.",
+    "layout": "ledger",
+    "scanned": false,
+    "claims": 11,
+    "pdf": "pdfs/LR-0080.pdf",
+    "gold": "gold/LR-0080.json"
+  }
+]

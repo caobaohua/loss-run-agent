@@ -1,0 +1,148 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Golden Express Lines Group LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-04-19",
+  "policy_periods": [
+    {
+      "policy_number": "CA-8681940-01",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 3,
+      "total_incurred": "105307.44"
+    },
+    {
+      "policy_number": "CA-8922075-02",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 1,
+      "total_incurred": "270135.19"
+    },
+    {
+      "policy_number": "CA-4144223-03",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 5,
+      "total_incurred": "167436.95"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH24245433",
+      "policy_number": "CA-8681940-01",
+      "loss_date": "2024-01-29",
+      "report_date": "2024-01-30",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "7749.50",
+      "paid_expense": "333.23",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8082.73"
+    },
+    {
+      "claim_number": "BH24532450",
+      "policy_number": "CA-8681940-01",
+      "loss_date": "2024-06-03",
+      "report_date": "2024-06-17",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "67197.22",
+      "paid_expense": "16530.52",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "83727.74"
+    },
+    {
+      "claim_number": "BH24964819",
+      "policy_number": "CA-8681940-01",
+      "loss_date": "2024-08-14",
+      "report_date": "2024-08-19",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "11787.75",
+      "paid_expense": "1709.22",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "13496.97"
+    },
+    {
+      "claim_number": "BH25696628",
+      "policy_number": "CA-8922075-02",
+      "loss_date": "2025-01-17",
+      "report_date": "2025-01-17",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "237168.74",
+      "paid_expense": "32966.45",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "270135.19"
+    },
+    {
+      "claim_number": "BH25485420",
+      "policy_number": "CA-4144223-03",
+      "loss_date": "2025-11-03",
+      "report_date": "2025-11-03",
+      "status": "Open",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "2716.19",
+      "paid_expense": "600.28",
+      "reserve": "7022.62",
+      "recovery": "0.00",
+      "total_incurred": "10339.09"
+    },
+    {
+      "claim_number": "BH26549379",
+      "policy_number": "CA-4144223-03",
+      "loss_date": "2026-01-14",
+      "report_date": "2026-01-19",
+      "status": "Open",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "67873.82",
+      "paid_expense": "11334.93",
+      "reserve": "9253.72",
+      "recovery": "0.00",
+      "total_incurred": "88462.47"
+    },
+    {
+      "claim_number": "BH26155218",
+      "policy_number": "CA-4144223-03",
+      "loss_date": "2026-02-02",
+      "report_date": "2026-02-04",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "19223.01",
+      "paid_expense": "4536.63",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "23759.64"
+    },
+    {
+      "claim_number": "BH26387151",
+      "policy_number": "CA-4144223-03",
+      "loss_date": "2026-02-05",
+      "report_date": "2026-02-19",
+      "status": "Reopened",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "4451.86",
+      "paid_expense": "939.34",
+      "reserve": "31362.50",
+      "recovery": "0.00",
+      "total_incurred": "36753.70"
+    },
+    {
+      "claim_number": "BH26385192",
+      "policy_number": "CA-4144223-03",
+      "loss_date": "2026-03-01",
+      "report_date": "2026-03-03",
+      "status": "Open",
+      "description": "Windshield struck by debris",
+      "paid_loss": "4649.07",
+      "paid_expense": "595.08",
+      "reserve": "2877.90",
+      "recovery": "0.00",
+      "total_incurred": "8122.05"
+    }
+  ]
+}

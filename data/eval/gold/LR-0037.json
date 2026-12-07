@@ -1,0 +1,200 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Valley Properties Group LLC",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-10-10",
+  "policy_periods": [
+    {
+      "policy_number": "CP-5354843-01",
+      "effective_date": "2023-02-01",
+      "expiration_date": "2024-02-01",
+      "claim_count": 6,
+      "total_incurred": "175964.45"
+    },
+    {
+      "policy_number": "CP-1805321-02",
+      "effective_date": "2024-02-01",
+      "expiration_date": "2025-02-01",
+      "claim_count": 4,
+      "total_incurred": "138821.87"
+    },
+    {
+      "policy_number": "CP-3094761-03",
+      "effective_date": "2025-02-01",
+      "expiration_date": "2026-02-01",
+      "claim_count": 3,
+      "total_incurred": "97476.46"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH23245844",
+      "policy_number": "CP-5354843-01",
+      "loss_date": "2023-04-10",
+      "report_date": "2023-04-13",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "25481.95",
+      "paid_expense": "5555.07",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "31037.02"
+    },
+    {
+      "claim_number": "BH23893027",
+      "policy_number": "CP-5354843-01",
+      "loss_date": "2023-06-17",
+      "report_date": "2023-06-24",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "8541.37",
+      "paid_expense": "367.28",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8908.65"
+    },
+    {
+      "claim_number": "BH23338993",
+      "policy_number": "CP-5354843-01",
+      "loss_date": "2023-07-25",
+      "report_date": "2023-07-28",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "37415.96",
+      "paid_expense": "1795.97",
+      "reserve": "0.00",
+      "recovery": "33674.36",
+      "total_incurred": "5537.57"
+    },
+    {
+      "claim_number": "BH23885381",
+      "policy_number": "CP-5354843-01",
+      "loss_date": "2023-08-17",
+      "report_date": "2023-09-16",
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "100345.07",
+      "paid_expense": "8228.30",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "108573.37"
+    },
+    {
+      "claim_number": "BH23428668",
+      "policy_number": "CP-5354843-01",
+      "loss_date": "2023-10-10",
+      "report_date": "2023-10-11",
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "12382.05",
+      "paid_expense": "3033.60",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "15415.65"
+    },
+    {
+      "claim_number": "BH23558220",
+      "policy_number": "CP-5354843-01",
+      "loss_date": "2023-11-18",
+      "report_date": "2023-11-21",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "5665.09",
+      "paid_expense": "827.10",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6492.19"
+    },
+    {
+      "claim_number": "BH24771166",
+      "policy_number": "CP-1805321-02",
+      "loss_date": "2024-04-01",
+      "report_date": "2024-04-08",
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "3022.08",
+      "paid_expense": "438.20",
+      "reserve": "0.00",
+      "recovery": "2417.66",
+      "total_incurred": "1042.62"
+    },
+    {
+      "claim_number": "BH24426656",
+      "policy_number": "CP-1805321-02",
+      "loss_date": "2024-07-09",
+      "report_date": "2024-08-08",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "95013.58",
+      "paid_expense": "21758.11",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "116771.69"
+    },
+    {
+      "claim_number": "BH24669133",
+      "policy_number": "CP-1805321-02",
+      "loss_date": "2024-07-30",
+      "report_date": "2024-07-31",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "10018.03",
+      "paid_expense": "881.59",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10899.62"
+    },
+    {
+      "claim_number": "BH24167127",
+      "policy_number": "CP-1805321-02",
+      "loss_date": "2024-11-07",
+      "report_date": "2024-12-07",
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "8472.71",
+      "paid_expense": "1635.23",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10107.94"
+    },
+    {
+      "claim_number": "BH25615136",
+      "policy_number": "CP-3094761-03",
+      "loss_date": "2025-08-07",
+      "report_date": "2025-08-21",
+      "status": "Reopened",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "3169.49",
+      "paid_expense": "786.03",
+      "reserve": "23195.19",
+      "recovery": "0.00",
+      "total_incurred": "27150.71"
+    },
+    {
+      "claim_number": "BH25696745",
+      "policy_number": "CP-3094761-03",
+      "loss_date": "2025-10-15",
+      "report_date": "2025-10-15",
+      "status": "Reopened",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "18351.41",
+      "paid_expense": "4239.18",
+      "reserve": "12696.88",
+      "recovery": "0.00",
+      "total_incurred": "35287.47"
+    },
+    {
+      "claim_number": "BH25160588",
+      "policy_number": "CP-3094761-03",
+      "loss_date": "2025-11-19",
+      "report_date": "2025-11-19",
+      "status": "Open",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "5250.41",
+      "paid_expense": "320.28",
+      "reserve": "31415.59",
+      "recovery": "0.00",
+      "total_incurred": "36986.28"
+    }
+  ]
+}

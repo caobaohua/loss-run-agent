@@ -1,0 +1,129 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Coastal Freight Group LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-01-26",
+  "policy_periods": [
+    {
+      "policy_number": "CA-6442073-01",
+      "effective_date": "2022-12-01",
+      "expiration_date": "2023-12-01",
+      "claim_count": 3,
+      "total_incurred": "52389.33"
+    },
+    {
+      "policy_number": "CA-9849549-02",
+      "effective_date": "2023-12-01",
+      "expiration_date": "2024-12-01",
+      "claim_count": 1,
+      "total_incurred": "15389.25"
+    },
+    {
+      "policy_number": "CA-8181680-03",
+      "effective_date": "2024-12-01",
+      "expiration_date": "2025-12-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA-3581080-04",
+      "effective_date": "2025-12-01",
+      "expiration_date": "2026-12-01",
+      "claim_count": 3,
+      "total_incurred": "28602.34"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH23796508",
+      "policy_number": "CA-6442073-01",
+      "loss_date": "2023-03-31",
+      "report_date": "2023-04-14",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "27390.82",
+      "paid_expense": "5861.64",
+      "reserve": "0.00",
+      "recovery": "20817.02",
+      "total_incurred": "12435.44"
+    },
+    {
+      "claim_number": "BH23672711",
+      "policy_number": "CA-6442073-01",
+      "loss_date": "2023-07-15",
+      "report_date": "2023-08-29",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "11593.07",
+      "paid_expense": "1611.44",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "13204.51"
+    },
+    {
+      "claim_number": "BH23169048",
+      "policy_number": "CA-6442073-01",
+      "loss_date": "2023-10-10",
+      "report_date": "2023-10-15",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "23059.81",
+      "paid_expense": "3689.57",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "26749.38"
+    },
+    {
+      "claim_number": "BH24145360",
+      "policy_number": "CA-9849549-02",
+      "loss_date": "2024-06-05",
+      "report_date": "2024-06-08",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "12614.14",
+      "paid_expense": "2775.11",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "15389.25"
+    },
+    {
+      "claim_number": "BH25217229",
+      "policy_number": "CA-3581080-04",
+      "loss_date": "2025-12-25",
+      "report_date": "2025-12-26",
+      "status": "Open",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "9514.03",
+      "paid_expense": "932.37",
+      "reserve": "3762.57",
+      "recovery": "0.00",
+      "total_incurred": "14208.97"
+    },
+    {
+      "claim_number": "BH26368038",
+      "policy_number": "CA-3581080-04",
+      "loss_date": "2026-01-03",
+      "report_date": "2026-01-10",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "3287.63",
+      "paid_expense": "506.30",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3793.93"
+    },
+    {
+      "claim_number": "BH26752995",
+      "policy_number": "CA-3581080-04",
+      "loss_date": "2026-01-10",
+      "report_date": "2026-01-26",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "9273.35",
+      "paid_expense": "1326.09",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10599.44"
+    }
+  ]
+}

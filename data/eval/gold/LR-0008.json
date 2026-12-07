@@ -1,0 +1,162 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Northgate Delivery Group LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-01-21",
+  "policy_periods": [
+    {
+      "policy_number": "CI/CA/2379775/1",
+      "effective_date": "2021-03-01",
+      "expiration_date": "2022-03-01",
+      "claim_count": 5,
+      "total_incurred": "109581.03"
+    },
+    {
+      "policy_number": "CI/CA/6245376/2",
+      "effective_date": "2022-03-01",
+      "expiration_date": "2023-03-01",
+      "claim_count": 3,
+      "total_incurred": "26340.40"
+    },
+    {
+      "policy_number": "CI/CA/1006703/3",
+      "effective_date": "2023-03-01",
+      "expiration_date": "2024-03-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/CA/9917550/4",
+      "effective_date": "2024-03-01",
+      "expiration_date": "2025-03-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/CA/4114822/5",
+      "effective_date": "2025-03-01",
+      "expiration_date": "2026-03-01",
+      "claim_count": 1,
+      "total_incurred": "16649.06"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-23711-E",
+      "policy_number": "CI/CA/2379775/1",
+      "loss_date": "2021-05-26",
+      "report_date": "2021-05-31",
+      "status": "Open",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "12968.23",
+      "paid_expense": "2036.01",
+      "reserve": "23175.26",
+      "recovery": "0.00",
+      "total_incurred": "38179.50"
+    },
+    {
+      "claim_number": "CI-24363-D",
+      "policy_number": "CI/CA/2379775/1",
+      "loss_date": "2021-08-08",
+      "report_date": "2021-09-22",
+      "status": "Open",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "63305.60",
+      "paid_expense": "2848.75",
+      "reserve": "1047.39",
+      "recovery": "0.00",
+      "total_incurred": "67201.74"
+    },
+    {
+      "claim_number": "CI-48847-E",
+      "policy_number": "CI/CA/2379775/1",
+      "loss_date": "2021-09-07",
+      "report_date": "2021-09-12",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "0.00",
+      "paid_expense": "119.99",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "119.99"
+    },
+    {
+      "claim_number": "CI-69821-C",
+      "policy_number": "CI/CA/2379775/1",
+      "loss_date": "2021-11-07",
+      "report_date": "2021-11-12",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "3152.30",
+      "paid_expense": "718.72",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3871.02"
+    },
+    {
+      "claim_number": "CI-99087-F",
+      "policy_number": "CI/CA/2379775/1",
+      "loss_date": "2021-11-13",
+      "report_date": "2021-12-13",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "0.00",
+      "paid_expense": "208.78",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "208.78"
+    },
+    {
+      "claim_number": "CI-55918-H",
+      "policy_number": "CI/CA/6245376/2",
+      "loss_date": "2022-03-08",
+      "report_date": "2022-03-11",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "13276.08",
+      "paid_expense": "3226.09",
+      "reserve": "0.00",
+      "recovery": "10222.58",
+      "total_incurred": "6279.59"
+    },
+    {
+      "claim_number": "CI-12921-A",
+      "policy_number": "CI/CA/6245376/2",
+      "loss_date": "2022-03-18",
+      "report_date": "2022-03-21",
+      "status": "Open",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "7089.84",
+      "paid_expense": "482.11",
+      "reserve": "1868.74",
+      "recovery": "0.00",
+      "total_incurred": "9440.69"
+    },
+    {
+      "claim_number": "CI-72246-C",
+      "policy_number": "CI/CA/6245376/2",
+      "loss_date": "2022-12-16",
+      "report_date": "2022-12-23",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "9943.93",
+      "paid_expense": "676.19",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10620.12"
+    },
+    {
+      "claim_number": "CI-50551-B",
+      "policy_number": "CI/CA/4114822/5",
+      "loss_date": "2025-03-30",
+      "report_date": "2025-03-31",
+      "status": "Open",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "2415.57",
+      "paid_expense": "422.72",
+      "reserve": "13810.77",
+      "recovery": "0.00",
+      "total_incurred": "16649.06"
+    }
+  ]
+}

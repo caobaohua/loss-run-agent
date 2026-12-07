@@ -1,0 +1,103 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Northgate Plaza Partners Group LLC",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-10-27",
+  "policy_periods": [
+    {
+      "policy_number": "CI/CP/6916533/1",
+      "effective_date": "2022-01-01",
+      "expiration_date": "2023-01-01",
+      "claim_count": 1,
+      "total_incurred": "2486.67"
+    },
+    {
+      "policy_number": "CI/CP/8380249/2",
+      "effective_date": "2023-01-01",
+      "expiration_date": "2024-01-01",
+      "claim_count": 1,
+      "total_incurred": "19886.92"
+    },
+    {
+      "policy_number": "CI/CP/8973177/3",
+      "effective_date": "2024-01-01",
+      "expiration_date": "2025-01-01",
+      "claim_count": 1,
+      "total_incurred": "147.15"
+    },
+    {
+      "policy_number": "CI/CP/6921580/4",
+      "effective_date": "2025-01-01",
+      "expiration_date": "2026-01-01",
+      "claim_count": 2,
+      "total_incurred": "126133.89"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-67669-A",
+      "policy_number": "CI/CP/6916533/1",
+      "loss_date": "2022-05-03",
+      "report_date": "2022-05-10",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "2359.27",
+      "paid_expense": "127.40",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2486.67"
+    },
+    {
+      "claim_number": "CI-90779-E",
+      "policy_number": "CI/CP/8380249/2",
+      "loss_date": "2023-02-25",
+      "report_date": "2023-04-11",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "17851.81",
+      "paid_expense": "2035.11",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "19886.92"
+    },
+    {
+      "claim_number": "CI-70018-E",
+      "policy_number": "CI/CP/8973177/3",
+      "loss_date": "2024-11-18",
+      "report_date": "2024-11-20",
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "0.00",
+      "paid_expense": "147.15",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "147.15"
+    },
+    {
+      "claim_number": "CI-13352-A",
+      "policy_number": "CI/CP/6921580/4",
+      "loss_date": "2025-06-19",
+      "report_date": "2025-06-26",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "5714.73",
+      "paid_expense": "1297.24",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7011.97"
+    },
+    {
+      "claim_number": "CI-59414-D",
+      "policy_number": "CI/CP/6921580/4",
+      "loss_date": "2025-10-12",
+      "report_date": "2025-10-26",
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "98529.30",
+      "paid_expense": "20592.62",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "119121.92"
+    }
+  ]
+}

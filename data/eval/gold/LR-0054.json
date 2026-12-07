@@ -1,0 +1,227 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Northgate Holdings Co.",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-07-02",
+  "policy_periods": [
+    {
+      "policy_number": "CP 7081839 01",
+      "effective_date": "2021-09-01",
+      "expiration_date": "2022-09-01",
+      "claim_count": 2,
+      "total_incurred": "53636.51"
+    },
+    {
+      "policy_number": "CP 4781276 02",
+      "effective_date": "2022-09-01",
+      "expiration_date": "2023-09-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CP 4974614 03",
+      "effective_date": "2023-09-01",
+      "expiration_date": "2024-09-01",
+      "claim_count": 4,
+      "total_incurred": "77098.83"
+    },
+    {
+      "policy_number": "CP 9897131 04",
+      "effective_date": "2024-09-01",
+      "expiration_date": "2025-09-01",
+      "claim_count": 3,
+      "total_incurred": "8991.12"
+    },
+    {
+      "policy_number": "CP 9193285 05",
+      "effective_date": "2025-09-01",
+      "expiration_date": "2026-09-01",
+      "claim_count": 5,
+      "total_incurred": "397574.90"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2021-79327",
+      "policy_number": "CP 7081839 01",
+      "loss_date": "2021-11-10",
+      "report_date": "2021-11-11",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "4539.26",
+      "paid_expense": "217.88",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4757.14"
+    },
+    {
+      "claim_number": "GRM-2022-91681",
+      "policy_number": "CP 7081839 01",
+      "loss_date": "2022-06-11",
+      "report_date": "2022-07-26",
+      "status": "Reopened",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "11870.26",
+      "paid_expense": "2172.26",
+      "reserve": "35509.85",
+      "recovery": "0.00",
+      "total_incurred": "49552.37"
+    },
+    {
+      "claim_number": "GRM-2023-99738",
+      "policy_number": "CP 4974614 03",
+      "loss_date": "2023-09-03",
+      "report_date": "2023-09-06",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "23873.78",
+      "paid_expense": "2769.36",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "26643.14"
+    },
+    {
+      "claim_number": "GRM-2023-72773",
+      "policy_number": "CP 4974614 03",
+      "loss_date": "2023-11-18",
+      "report_date": "2023-12-02",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "3157.89",
+      "paid_expense": "622.10",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3779.99"
+    },
+    {
+      "claim_number": "GRM-2024-62146",
+      "policy_number": "CP 4974614 03",
+      "loss_date": "2024-04-18",
+      "report_date": "2024-04-20",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "0.00",
+      "paid_expense": "354.37",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "354.37"
+    },
+    {
+      "claim_number": "GRM-2024-83223",
+      "policy_number": "CP 4974614 03",
+      "loss_date": "2024-06-17",
+      "report_date": "2024-06-17",
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "157555.54",
+      "paid_expense": "21112.44",
+      "reserve": "0.00",
+      "recovery": "132346.65",
+      "total_incurred": "46321.33"
+    },
+    {
+      "claim_number": "GRM-2025-61068",
+      "policy_number": "CP 9897131 04",
+      "loss_date": "2025-01-01",
+      "report_date": "2025-01-04",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "0.00",
+      "paid_expense": "70.41",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "70.41"
+    },
+    {
+      "claim_number": "GRM-2025-76441",
+      "policy_number": "CP 9897131 04",
+      "loss_date": "2025-02-01",
+      "report_date": "2025-02-03",
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "7503.47",
+      "paid_expense": "1268.09",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8771.56"
+    },
+    {
+      "claim_number": "GRM-2025-97316",
+      "policy_number": "CP 9897131 04",
+      "loss_date": "2025-02-25",
+      "report_date": "2025-03-27",
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "0.00",
+      "paid_expense": "149.15",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "149.15"
+    },
+    {
+      "claim_number": "GRM-2025-77964",
+      "policy_number": "CP 9193285 05",
+      "loss_date": "2025-10-21",
+      "report_date": "2025-10-23",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "9817.40",
+      "paid_expense": "1865.31",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "11682.71"
+    },
+    {
+      "claim_number": "GRM-2025-60132",
+      "policy_number": "CP 9193285 05",
+      "loss_date": "2025-12-20",
+      "report_date": "2026-01-03",
+      "status": "Open",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "31112.99",
+      "paid_expense": "3609.11",
+      "reserve": "65710.83",
+      "recovery": "0.00",
+      "total_incurred": "100432.93"
+    },
+    {
+      "claim_number": "GRM-2025-54309",
+      "policy_number": "CP 9193285 05",
+      "loss_date": "2025-12-28",
+      "report_date": "2026-01-02",
+      "status": "Open",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "14285.29",
+      "paid_expense": "3314.19",
+      "reserve": "4042.95",
+      "recovery": "0.00",
+      "total_incurred": "21642.43"
+    },
+    {
+      "claim_number": "GRM-2026-43393",
+      "policy_number": "CP 9193285 05",
+      "loss_date": "2026-01-10",
+      "report_date": "2026-01-10",
+      "status": "Open",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "159408.25",
+      "paid_expense": "26302.36",
+      "reserve": "36467.63",
+      "recovery": "0.00",
+      "total_incurred": "222178.24"
+    },
+    {
+      "claim_number": "GRM-2026-10283",
+      "policy_number": "CP 9193285 05",
+      "loss_date": "2026-02-16",
+      "report_date": "2026-02-21",
+      "status": "Open",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "34617.33",
+      "paid_expense": "3669.44",
+      "reserve": "3351.82",
+      "recovery": "0.00",
+      "total_incurred": "41638.59"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Canyon Roofing Corp.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-03-20",
+  "policy_periods": [
+    {
+      "policy_number": "WC-5846870-01",
+      "effective_date": "2022-03-01",
+      "expiration_date": "2023-03-01",
+      "claim_count": 5,
+      "total_incurred": "40077.00"
+    },
+    {
+      "policy_number": "WC-2646964-02",
+      "effective_date": "2023-03-01",
+      "expiration_date": "2024-03-01",
+      "claim_count": 4,
+      "total_incurred": "18639.21"
+    },
+    {
+      "policy_number": "WC-2503095-03",
+      "effective_date": "2024-03-01",
+      "expiration_date": "2025-03-01",
+      "claim_count": 5,
+      "total_incurred": "22702.40"
+    },
+    {
+      "policy_number": "WC-2555907-04",
+      "effective_date": "2025-03-01",
+      "expiration_date": "2026-03-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH22167373",
+      "policy_number": "WC-5846870-01",
+      "loss_date": "2022-03-10",
+      "report_date": "2022-04-24",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "15825.75",
+      "paid_expense": "3719.05",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "19544.80"
+    },
+    {
+      "claim_number": "BH22443701",
+      "policy_number": "WC-5846870-01",
+      "loss_date": "2022-05-01",
+      "report_date": "2022-05-04",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "2272.35",
+      "paid_expense": "474.92",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2747.27"
+    },
+    {
+      "claim_number": "BH22421143",
+      "policy_number": "WC-5846870-01",
+      "loss_date": "2022-06-02",
+      "report_date": "2022-06-04",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "0.00",
+      "paid_expense": "891.80",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "891.80"
+    },
+    {
+      "claim_number": "BH22734230",
+      "policy_number": "WC-5846870-01",
+      "loss_date": "2022-06-03",
+      "report_date": "2022-06-10",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "914.61",
+      "paid_expense": "191.15",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1105.76"
+    },
+    {
+      "claim_number": "BH22250119",
+      "policy_number": "WC-5846870-01",
+      "loss_date": "2022-08-16",
+      "report_date": "2022-08-17",
+      "status": "Reopened",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "1946.15",
+      "paid_expense": "128.45",
+      "reserve": "13712.77",
+      "recovery": "0.00",
+      "total_incurred": "15787.37"
+    },
+    {
+      "claim_number": "BH23310888",
+      "policy_number": "WC-2646964-02",
+      "loss_date": "2023-03-04",
+      "report_date": "2023-03-05",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "0.00",
+      "paid_expense": "134.45",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "134.45"
+    },
+    {
+      "claim_number": "BH23603972",
+      "policy_number": "WC-2646964-02",
+      "loss_date": "2023-07-23",
+      "report_date": "2023-07-28",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "3952.01",
+      "paid_expense": "687.65",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4639.66"
+    },
+    {
+      "claim_number": "BH23407171",
+      "policy_number": "WC-2646964-02",
+      "loss_date": "2023-12-26",
+      "report_date": "2024-01-09",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "7190.91",
+      "paid_expense": "870.10",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8061.01"
+    },
+    {
+      "claim_number": "BH24317444",
+      "policy_number": "WC-2646964-02",
+      "loss_date": "2024-02-11",
+      "report_date": "2024-03-12",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "5384.13",
+      "paid_expense": "419.96",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5804.09"
+    },
+    {
+      "claim_number": "BH24531075",
+      "policy_number": "WC-2503095-03",
+      "loss_date": "2024-07-19",
+      "report_date": "2024-09-02",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "12290.76",
+      "paid_expense": "1696.12",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "13986.88"
+    },
+    {
+      "claim_number": "BH24229512",
+      "policy_number": "WC-2503095-03",
+      "loss_date": "2024-10-08",
+      "report_date": "2024-10-11",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "1707.57",
+      "paid_expense": "203.20",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1910.77"
+    },
+    {
+      "claim_number": "BH24264148",
+      "policy_number": "WC-2503095-03",
+      "loss_date": "2024-10-17",
+      "report_date": "2024-10-18",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "0.00",
+      "paid_expense": "405.92",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "405.92"
+    },
+    {
+      "claim_number": "BH24843782",
+      "policy_number": "WC-2503095-03",
+      "loss_date": "2024-12-27",
+      "report_date": "2025-01-26",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "2830.49",
+      "paid_expense": "121.71",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2952.20"
+    },
+    {
+      "claim_number": "BH25590879",
+      "policy_number": "WC-2503095-03",
+      "loss_date": "2025-01-20",
+      "report_date": "2025-01-21",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "3039.36",
+      "paid_expense": "407.27",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3446.63"
+    }
+  ]
+}

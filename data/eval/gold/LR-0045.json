@@ -1,0 +1,175 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Canyon Logistics LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-01-12",
+  "policy_periods": [
+    {
+      "policy_number": "CA-3026855-01",
+      "effective_date": "2021-12-01",
+      "expiration_date": "2022-12-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA-5908715-02",
+      "effective_date": "2022-12-01",
+      "expiration_date": "2023-12-01",
+      "claim_count": 3,
+      "total_incurred": "53994.74"
+    },
+    {
+      "policy_number": "CA-7177539-03",
+      "effective_date": "2023-12-01",
+      "expiration_date": "2024-12-01",
+      "claim_count": 2,
+      "total_incurred": "64562.51"
+    },
+    {
+      "policy_number": "CA-7323001-04",
+      "effective_date": "2024-12-01",
+      "expiration_date": "2025-12-01",
+      "claim_count": 3,
+      "total_incurred": "374227.02"
+    },
+    {
+      "policy_number": "CA-9450773-05",
+      "effective_date": "2025-12-01",
+      "expiration_date": "2026-12-01",
+      "claim_count": 2,
+      "total_incurred": "7764.18"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH23327824",
+      "policy_number": "CA-5908715-02",
+      "loss_date": "2023-03-11",
+      "report_date": "2023-03-14",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "19156.71",
+      "paid_expense": "2356.28",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "21512.99"
+    },
+    {
+      "claim_number": "BH23924250",
+      "policy_number": "CA-5908715-02",
+      "loss_date": "2023-03-27",
+      "report_date": "2023-04-01",
+      "status": "Open",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "11336.92",
+      "paid_expense": "793.58",
+      "reserve": "13626.49",
+      "recovery": "0.00",
+      "total_incurred": "25756.99"
+    },
+    {
+      "claim_number": "BH23867729",
+      "policy_number": "CA-5908715-02",
+      "loss_date": "2023-05-03",
+      "report_date": "2023-05-04",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "5445.15",
+      "paid_expense": "1279.61",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6724.76"
+    },
+    {
+      "claim_number": "BH24465532",
+      "policy_number": "CA-7177539-03",
+      "loss_date": "2024-02-19",
+      "report_date": "2024-04-04",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "12783.70",
+      "paid_expense": "2927.47",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "15711.17"
+    },
+    {
+      "claim_number": "BH24789949",
+      "policy_number": "CA-7177539-03",
+      "loss_date": "2024-05-27",
+      "report_date": "2024-07-11",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "85106.86",
+      "paid_expense": "10553.25",
+      "reserve": "0.00",
+      "recovery": "46808.77",
+      "total_incurred": "48851.34"
+    },
+    {
+      "claim_number": "BH25231541",
+      "policy_number": "CA-7323001-04",
+      "loss_date": "2025-03-22",
+      "report_date": "2025-03-29",
+      "status": "Open",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "214626.03",
+      "paid_expense": "33481.66",
+      "reserve": "86026.26",
+      "recovery": "0.00",
+      "total_incurred": "334133.95"
+    },
+    {
+      "claim_number": "BH25205615",
+      "policy_number": "CA-7323001-04",
+      "loss_date": "2025-04-29",
+      "report_date": "2025-04-30",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "23501.52",
+      "paid_expense": "5640.36",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "29141.88"
+    },
+    {
+      "claim_number": "BH25663837",
+      "policy_number": "CA-7323001-04",
+      "loss_date": "2025-06-29",
+      "report_date": "2025-07-01",
+      "status": "Open",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "7181.08",
+      "paid_expense": "1156.15",
+      "reserve": "2613.96",
+      "recovery": "0.00",
+      "total_incurred": "10951.19"
+    },
+    {
+      "claim_number": "BH25991301",
+      "policy_number": "CA-9450773-05",
+      "loss_date": "2025-12-07",
+      "report_date": "2025-12-07",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "3789.76",
+      "paid_expense": "231.18",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4020.94"
+    },
+    {
+      "claim_number": "BH26364732",
+      "policy_number": "CA-9450773-05",
+      "loss_date": "2026-01-10",
+      "report_date": "2026-01-12",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "6710.82",
+      "paid_expense": "1650.86",
+      "reserve": "0.00",
+      "recovery": "2751.44",
+      "total_incurred": "5610.24"
+    }
+  ]
+}

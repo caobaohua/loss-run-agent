@@ -1,0 +1,90 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Summit Transport LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-07-23",
+  "policy_periods": [
+    {
+      "policy_number": "CA-3362979-01",
+      "effective_date": "2022-01-01",
+      "expiration_date": "2023-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA-1307371-02",
+      "effective_date": "2023-01-01",
+      "expiration_date": "2024-01-01",
+      "claim_count": 1,
+      "total_incurred": "25985.33"
+    },
+    {
+      "policy_number": "CA-3407204-03",
+      "effective_date": "2024-01-01",
+      "expiration_date": "2025-01-01",
+      "claim_count": 3,
+      "total_incurred": "545188.42"
+    },
+    {
+      "policy_number": "CA-9439299-04",
+      "effective_date": "2025-01-01",
+      "expiration_date": "2026-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH23680813",
+      "policy_number": "CA-1307371-02",
+      "loss_date": "2023-05-19",
+      "report_date": "2023-07-03",
+      "status": "Reopened",
+      "description": "Windshield struck by debris",
+      "paid_loss": "8257.72",
+      "paid_expense": "1387.30",
+      "reserve": "16340.31",
+      "recovery": "0.00",
+      "total_incurred": "25985.33"
+    },
+    {
+      "claim_number": "BH24822182",
+      "policy_number": "CA-3407204-03",
+      "loss_date": "2024-06-13",
+      "report_date": "2024-07-28",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "457640.90",
+      "paid_expense": "48967.58",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "506608.48"
+    },
+    {
+      "claim_number": "BH24261962",
+      "policy_number": "CA-3407204-03",
+      "loss_date": "2024-07-08",
+      "report_date": "2024-07-10",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "19943.77",
+      "paid_expense": "2433.14",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "22376.91"
+    },
+    {
+      "claim_number": "BH24332558",
+      "policy_number": "CA-3407204-03",
+      "loss_date": "2024-08-09",
+      "report_date": "2024-08-10",
+      "status": "Reopened",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "4555.63",
+      "paid_expense": "847.35",
+      "reserve": "10800.05",
+      "recovery": "0.00",
+      "total_incurred": "16203.03"
+    }
+  ]
+}

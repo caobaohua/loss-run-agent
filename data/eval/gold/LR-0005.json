@@ -1,0 +1,135 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Northgate Self Storage Co.",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-10-09",
+  "policy_periods": [
+    {
+      "policy_number": "CP-6584032-01",
+      "effective_date": "2023-08-01",
+      "expiration_date": "2024-08-01",
+      "claim_count": 6,
+      "total_incurred": "77951.99"
+    },
+    {
+      "policy_number": "CP-5066085-02",
+      "effective_date": "2024-08-01",
+      "expiration_date": "2025-08-01",
+      "claim_count": 2,
+      "total_incurred": "4286.80"
+    },
+    {
+      "policy_number": "CP-9470453-03",
+      "effective_date": "2025-08-01",
+      "expiration_date": "2026-08-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH23900948",
+      "policy_number": "CP-6584032-01",
+      "loss_date": "2023-09-13",
+      "report_date": "2023-10-28",
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "0.00",
+      "paid_expense": "633.58",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "633.58"
+    },
+    {
+      "claim_number": "BH23583069",
+      "policy_number": "CP-6584032-01",
+      "loss_date": "2023-09-20",
+      "report_date": "2023-09-21",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "5378.02",
+      "paid_expense": "215.12",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5593.14"
+    },
+    {
+      "claim_number": "BH24820112",
+      "policy_number": "CP-6584032-01",
+      "loss_date": "2024-02-13",
+      "report_date": "2024-02-27",
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "2243.03",
+      "paid_expense": "361.13",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2604.16"
+    },
+    {
+      "claim_number": "BH24886072",
+      "policy_number": "CP-6584032-01",
+      "loss_date": "2024-03-18",
+      "report_date": "2024-04-01",
+      "status": "Open",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "0.00",
+      "paid_expense": "218.77",
+      "reserve": "25381.53",
+      "recovery": "0.00",
+      "total_incurred": "25600.30"
+    },
+    {
+      "claim_number": "BH24900787",
+      "policy_number": "CP-6584032-01",
+      "loss_date": "2024-04-27",
+      "report_date": "2024-04-30",
+      "status": "Open",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "6288.93",
+      "paid_expense": "666.63",
+      "reserve": "2892.86",
+      "recovery": "0.00",
+      "total_incurred": "9848.42"
+    },
+    {
+      "claim_number": "BH24901951",
+      "policy_number": "CP-6584032-01",
+      "loss_date": "2024-05-27",
+      "report_date": "2024-06-26",
+      "status": "Open",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "6777.22",
+      "paid_expense": "1016.58",
+      "reserve": "25878.59",
+      "recovery": "0.00",
+      "total_incurred": "33672.39"
+    },
+    {
+      "claim_number": "BH24369752",
+      "policy_number": "CP-5066085-02",
+      "loss_date": "2024-11-29",
+      "report_date": "2025-01-13",
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "0.00",
+      "paid_expense": "396.45",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "396.45"
+    },
+    {
+      "claim_number": "BH25935782",
+      "policy_number": "CP-5066085-02",
+      "loss_date": "2025-07-08",
+      "report_date": "2025-07-22",
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "3288.55",
+      "paid_expense": "601.80",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3890.35"
+    }
+  ]
+}

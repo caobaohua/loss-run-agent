@@ -1,0 +1,122 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Silver Creek Warehousing Co.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-07-31",
+  "policy_periods": [
+    {
+      "policy_number": "LSIWC87608331",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 1,
+      "total_incurred": "211.33"
+    },
+    {
+      "policy_number": "LSIWC43233592",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 4,
+      "total_incurred": "62582.55"
+    },
+    {
+      "policy_number": "LSIWC44555863",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 2,
+      "total_incurred": "18286.79"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L1678669",
+      "policy_number": "LSIWC87608331",
+      "loss_date": "2024-05-24",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "3673.42",
+      "paid_expense": "315.91",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3989.33"
+    },
+    {
+      "claim_number": "L8296953",
+      "policy_number": "LSIWC43233592",
+      "loss_date": "2025-01-19",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "6924.99",
+      "paid_expense": "1031.82",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7956.81"
+    },
+    {
+      "claim_number": "L9533870",
+      "policy_number": "LSIWC43233592",
+      "loss_date": "2025-04-28",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "6102.44",
+      "paid_expense": "1043.52",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7145.96"
+    },
+    {
+      "claim_number": "L9847038",
+      "policy_number": "LSIWC43233592",
+      "loss_date": "2025-10-15",
+      "report_date": null,
+      "status": "Open",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "12407.60",
+      "paid_expense": "1588.17",
+      "reserve": "6187.54",
+      "recovery": "0.00",
+      "total_incurred": "20183.31"
+    },
+    {
+      "claim_number": "L1794347",
+      "policy_number": "LSIWC43233592",
+      "loss_date": "2025-10-17",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "22301.04",
+      "paid_expense": "4995.43",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "27296.47"
+    },
+    {
+      "claim_number": "L9646667",
+      "policy_number": "LSIWC44555863",
+      "loss_date": "2026-05-03",
+      "report_date": null,
+      "status": "Open",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "4117.96",
+      "paid_expense": "745.35",
+      "reserve": "2652.72",
+      "recovery": "0.00",
+      "total_incurred": "7516.03"
+    },
+    {
+      "claim_number": "L1996283",
+      "policy_number": "LSIWC44555863",
+      "loss_date": "2026-07-21",
+      "report_date": null,
+      "status": "Open",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "6784.49",
+      "paid_expense": "1384.04",
+      "reserve": "2602.23",
+      "recovery": "0.00",
+      "total_incurred": "10770.76"
+    }
+  ]
+}

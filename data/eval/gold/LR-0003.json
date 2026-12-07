@@ -1,0 +1,161 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Harbor Staffing Inc.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-04-21",
+  "policy_periods": [
+    {
+      "policy_number": "LSIWC43323651",
+      "effective_date": "2023-06-01",
+      "expiration_date": "2024-06-01",
+      "claim_count": 4,
+      "total_incurred": "12631.31"
+    },
+    {
+      "policy_number": "LSIWC75350012",
+      "effective_date": "2024-06-01",
+      "expiration_date": "2025-06-01",
+      "claim_count": 4,
+      "total_incurred": "73820.05"
+    },
+    {
+      "policy_number": "LSIWC87232243",
+      "effective_date": "2025-06-01",
+      "expiration_date": "2026-06-01",
+      "claim_count": 2,
+      "total_incurred": "27481.72"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L9878327",
+      "policy_number": "LSIWC43323651",
+      "loss_date": "2023-06-03",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "0.00",
+      "paid_expense": "258.20",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "258.20"
+    },
+    {
+      "claim_number": "L5163759",
+      "policy_number": "LSIWC43323651",
+      "loss_date": "2023-06-18",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "4407.91",
+      "paid_expense": "784.61",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5192.52"
+    },
+    {
+      "claim_number": "L6427998",
+      "policy_number": "LSIWC43323651",
+      "loss_date": "2023-10-29",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "5288.91",
+      "paid_expense": "1290.49",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6579.40"
+    },
+    {
+      "claim_number": "L5063658",
+      "policy_number": "LSIWC43323651",
+      "loss_date": "2024-05-27",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "0.00",
+      "paid_expense": "601.19",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "601.19"
+    },
+    {
+      "claim_number": "L8666324",
+      "policy_number": "LSIWC75350012",
+      "loss_date": "2024-06-22",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "0.00",
+      "paid_expense": "220.57",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "220.57"
+    },
+    {
+      "claim_number": "L9481571",
+      "policy_number": "LSIWC75350012",
+      "loss_date": "2025-02-09",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "12796.06",
+      "paid_expense": "2392.86",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "15188.92"
+    },
+    {
+      "claim_number": "L4871109",
+      "policy_number": "LSIWC75350012",
+      "loss_date": "2025-02-13",
+      "report_date": null,
+      "status": "Open",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "13369.49",
+      "paid_expense": "2914.55",
+      "reserve": "741.23",
+      "recovery": "0.00",
+      "total_incurred": "17025.27"
+    },
+    {
+      "claim_number": "L2427601",
+      "policy_number": "LSIWC75350012",
+      "loss_date": "2025-02-24",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "35221.52",
+      "paid_expense": "6163.77",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "41385.29"
+    },
+    {
+      "claim_number": "L6107272",
+      "policy_number": "LSIWC87232243",
+      "loss_date": "2025-12-13",
+      "report_date": null,
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "19835.77",
+      "paid_expense": "1110.80",
+      "reserve": "2133.76",
+      "recovery": "0.00",
+      "total_incurred": "23080.33"
+    },
+    {
+      "claim_number": "L8795749",
+      "policy_number": "LSIWC87232243",
+      "loss_date": "2026-03-18",
+      "report_date": null,
+      "status": "Open",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "1790.28",
+      "paid_expense": "325.83",
+      "reserve": "2285.28",
+      "recovery": "0.00",
+      "total_incurred": "4401.39"
+    }
+  ]
+}

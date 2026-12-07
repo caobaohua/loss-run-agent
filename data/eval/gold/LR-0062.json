@@ -1,0 +1,214 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Valley Hauling Group LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-06-04",
+  "policy_periods": [
+    {
+      "policy_number": "CA 9203736 01",
+      "effective_date": "2021-11-01",
+      "expiration_date": "2022-11-01",
+      "claim_count": 5,
+      "total_incurred": "94345.94"
+    },
+    {
+      "policy_number": "CA 3906124 02",
+      "effective_date": "2022-11-01",
+      "expiration_date": "2023-11-01",
+      "claim_count": 4,
+      "total_incurred": "50110.11"
+    },
+    {
+      "policy_number": "CA 2208840 03",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 3,
+      "total_incurred": "63812.34"
+    },
+    {
+      "policy_number": "CA 4401674 04",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA 7027416 05",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 1,
+      "total_incurred": "38386.29"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2021-21478",
+      "policy_number": "CA 9203736 01",
+      "loss_date": "2021-11-23",
+      "report_date": "2021-11-30",
+      "status": "Open",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "9870.03",
+      "paid_expense": "2309.59",
+      "reserve": "42104.42",
+      "recovery": "0.00",
+      "total_incurred": "54284.04"
+    },
+    {
+      "claim_number": "GRM-2021-74489",
+      "policy_number": "CA 9203736 01",
+      "loss_date": "2021-12-24",
+      "report_date": "2021-12-31",
+      "status": "Reopened",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "0.00",
+      "paid_expense": "855.06",
+      "reserve": "22828.14",
+      "recovery": "0.00",
+      "total_incurred": "23683.20"
+    },
+    {
+      "claim_number": "GRM-2022-90967",
+      "policy_number": "CA 9203736 01",
+      "loss_date": "2022-06-26",
+      "report_date": "2022-07-10",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "0.00",
+      "paid_expense": "73.75",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "73.75"
+    },
+    {
+      "claim_number": "GRM-2022-35923",
+      "policy_number": "CA 9203736 01",
+      "loss_date": "2022-08-11",
+      "report_date": "2022-08-25",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "4467.85",
+      "paid_expense": "634.43",
+      "reserve": "0.00",
+      "recovery": "2010.53",
+      "total_incurred": "3091.75"
+    },
+    {
+      "claim_number": "GRM-2022-12356",
+      "policy_number": "CA 9203736 01",
+      "loss_date": "2022-09-16",
+      "report_date": "2022-09-16",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "21141.13",
+      "paid_expense": "3065.46",
+      "reserve": "0.00",
+      "recovery": "10993.39",
+      "total_incurred": "13213.20"
+    },
+    {
+      "claim_number": "GRM-2022-96904",
+      "policy_number": "CA 3906124 02",
+      "loss_date": "2022-12-25",
+      "report_date": "2022-12-26",
+      "status": "Open",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "4855.91",
+      "paid_expense": "791.51",
+      "reserve": "1805.57",
+      "recovery": "0.00",
+      "total_incurred": "7452.99"
+    },
+    {
+      "claim_number": "GRM-2023-93442",
+      "policy_number": "CA 3906124 02",
+      "loss_date": "2023-01-22",
+      "report_date": "2023-01-24",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "3751.70",
+      "paid_expense": "195.09",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3946.79"
+    },
+    {
+      "claim_number": "GRM-2023-15170",
+      "policy_number": "CA 3906124 02",
+      "loss_date": "2023-03-30",
+      "report_date": "2023-03-31",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "18300.66",
+      "paid_expense": "2854.90",
+      "reserve": "0.00",
+      "recovery": "8235.30",
+      "total_incurred": "12920.26"
+    },
+    {
+      "claim_number": "GRM-2023-80670",
+      "policy_number": "CA 3906124 02",
+      "loss_date": "2023-08-04",
+      "report_date": "2023-08-06",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "23488.22",
+      "paid_expense": "2301.85",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "25790.07"
+    },
+    {
+      "claim_number": "GRM-2024-81111",
+      "policy_number": "CA 2208840 03",
+      "loss_date": "2024-01-21",
+      "report_date": "2024-02-20",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "40265.03",
+      "paid_expense": "7891.95",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "48156.98"
+    },
+    {
+      "claim_number": "GRM-2024-99962",
+      "policy_number": "CA 2208840 03",
+      "loss_date": "2024-03-10",
+      "report_date": "2024-03-10",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "16800.66",
+      "paid_expense": "3780.15",
+      "reserve": "0.00",
+      "recovery": "7560.30",
+      "total_incurred": "13020.51"
+    },
+    {
+      "claim_number": "GRM-2024-54528",
+      "policy_number": "CA 2208840 03",
+      "loss_date": "2024-07-31",
+      "report_date": "2024-07-31",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "2130.03",
+      "paid_expense": "504.82",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2634.85"
+    },
+    {
+      "claim_number": "GRM-2026-65739",
+      "policy_number": "CA 7027416 05",
+      "loss_date": "2026-03-19",
+      "report_date": "2026-05-03",
+      "status": "Open",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "23186.43",
+      "paid_expense": "4243.12",
+      "reserve": "10956.74",
+      "recovery": "0.00",
+      "total_incurred": "38386.29"
+    }
+  ]
+}

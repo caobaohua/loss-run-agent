@@ -1,0 +1,110 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Silver Creek Logistics Inc.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-01-08",
+  "policy_periods": [
+    {
+      "policy_number": "CI/CA/2956352/1",
+      "effective_date": "2021-01-01",
+      "expiration_date": "2022-01-01",
+      "claim_count": 2,
+      "total_incurred": "101777.97"
+    },
+    {
+      "policy_number": "CI/CA/6978989/2",
+      "effective_date": "2022-01-01",
+      "expiration_date": "2023-01-01",
+      "claim_count": 3,
+      "total_incurred": "112470.73"
+    },
+    {
+      "policy_number": "CI/CA/6030545/3",
+      "effective_date": "2023-01-01",
+      "expiration_date": "2024-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/CA/7728087/4",
+      "effective_date": "2024-01-01",
+      "expiration_date": "2025-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CI/CA/1781111/5",
+      "effective_date": "2025-01-01",
+      "expiration_date": "2026-01-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-90886-G",
+      "policy_number": "CI/CA/2956352/1",
+      "loss_date": "2021-03-10",
+      "report_date": "2021-03-15",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "72239.82",
+      "paid_expense": "11124.93",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "83364.75"
+    },
+    {
+      "claim_number": "CI-24062-E",
+      "policy_number": "CI/CA/2956352/1",
+      "loss_date": "2021-05-30",
+      "report_date": "2021-06-04",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "14921.57",
+      "paid_expense": "3491.65",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "18413.22"
+    },
+    {
+      "claim_number": "CI-68241-E",
+      "policy_number": "CI/CA/6978989/2",
+      "loss_date": "2022-02-02",
+      "report_date": "2022-02-03",
+      "status": "Closed",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "12235.36",
+      "paid_expense": "1872.01",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "14107.37"
+    },
+    {
+      "claim_number": "CI-42721-D",
+      "policy_number": "CI/CA/6978989/2",
+      "loss_date": "2022-05-21",
+      "report_date": "2022-05-23",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "32820.57",
+      "paid_expense": "3282.06",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "36102.63"
+    },
+    {
+      "claim_number": "CI-88061-A",
+      "policy_number": "CI/CA/6978989/2",
+      "loss_date": "2022-11-04",
+      "report_date": "2022-11-09",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "114449.86",
+      "paid_expense": "26781.27",
+      "reserve": "0.00",
+      "recovery": "78970.40",
+      "total_incurred": "62260.73"
+    }
+  ]
+}

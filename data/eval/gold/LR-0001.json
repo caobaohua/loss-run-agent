@@ -1,0 +1,188 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Harbor Delivery Co.",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-02-07",
+  "policy_periods": [
+    {
+      "policy_number": "CA-7135241-01",
+      "effective_date": "2021-02-01",
+      "expiration_date": "2022-02-01",
+      "claim_count": 3,
+      "total_incurred": "21282.34"
+    },
+    {
+      "policy_number": "CA-5167906-02",
+      "effective_date": "2022-02-01",
+      "expiration_date": "2023-02-01",
+      "claim_count": 4,
+      "total_incurred": "29979.84"
+    },
+    {
+      "policy_number": "CA-7738472-03",
+      "effective_date": "2023-02-01",
+      "expiration_date": "2024-02-01",
+      "claim_count": 2,
+      "total_incurred": "13392.60"
+    },
+    {
+      "policy_number": "CA-7583025-04",
+      "effective_date": "2024-02-01",
+      "expiration_date": "2025-02-01",
+      "claim_count": 2,
+      "total_incurred": "21235.38"
+    },
+    {
+      "policy_number": "CA-6232013-05",
+      "effective_date": "2025-02-01",
+      "expiration_date": "2026-02-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH21714006",
+      "policy_number": "CA-7135241-01",
+      "loss_date": "2021-08-10",
+      "report_date": "2021-08-11",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "3475.51",
+      "paid_expense": "451.82",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3927.33"
+    },
+    {
+      "claim_number": "BH21331821",
+      "policy_number": "CA-7135241-01",
+      "loss_date": "2021-10-18",
+      "report_date": "2021-10-21",
+      "status": "Open",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "4260.43",
+      "paid_expense": "370.66",
+      "reserve": "8964.94",
+      "recovery": "0.00",
+      "total_incurred": "13596.03"
+    },
+    {
+      "claim_number": "BH21769949",
+      "policy_number": "CA-7135241-01",
+      "loss_date": "2021-11-13",
+      "report_date": "2021-11-15",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "3486.99",
+      "paid_expense": "271.99",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3758.98"
+    },
+    {
+      "claim_number": "BH22467188",
+      "policy_number": "CA-5167906-02",
+      "loss_date": "2022-04-19",
+      "report_date": "2022-05-19",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "1746.42",
+      "paid_expense": "370.24",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2116.66"
+    },
+    {
+      "claim_number": "BH22620625",
+      "policy_number": "CA-5167906-02",
+      "loss_date": "2022-08-17",
+      "report_date": "2022-08-24",
+      "status": "Open",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "0.00",
+      "paid_expense": "678.57",
+      "reserve": "3536.65",
+      "recovery": "0.00",
+      "total_incurred": "4215.22"
+    },
+    {
+      "claim_number": "BH22567288",
+      "policy_number": "CA-5167906-02",
+      "loss_date": "2022-11-24",
+      "report_date": "2022-12-24",
+      "status": "Open",
+      "description": "Third party sideswiped insured tractor on I-5",
+      "paid_loss": "0.00",
+      "paid_expense": "710.42",
+      "reserve": "10952.57",
+      "recovery": "0.00",
+      "total_incurred": "11662.99"
+    },
+    {
+      "claim_number": "BH23272975",
+      "policy_number": "CA-5167906-02",
+      "loss_date": "2023-01-24",
+      "report_date": "2023-01-27",
+      "status": "Open",
+      "description": "Windshield struck by debris",
+      "paid_loss": "8885.88",
+      "paid_expense": "1492.83",
+      "reserve": "1606.26",
+      "recovery": "0.00",
+      "total_incurred": "11984.97"
+    },
+    {
+      "claim_number": "BH23231587",
+      "policy_number": "CA-7738472-03",
+      "loss_date": "2023-02-07",
+      "report_date": "2023-03-09",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "5808.54",
+      "paid_expense": "975.83",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6784.37"
+    },
+    {
+      "claim_number": "BH23343224",
+      "policy_number": "CA-7738472-03",
+      "loss_date": "2023-04-12",
+      "report_date": "2023-04-26",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "7175.06",
+      "paid_expense": "1729.19",
+      "reserve": "0.00",
+      "recovery": "2296.02",
+      "total_incurred": "6608.23"
+    },
+    {
+      "claim_number": "BH24611776",
+      "policy_number": "CA-7583025-04",
+      "loss_date": "2024-08-05",
+      "report_date": "2024-08-05",
+      "status": "Open",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "5035.10",
+      "paid_expense": "835.83",
+      "reserve": "6847.99",
+      "recovery": "0.00",
+      "total_incurred": "12718.92"
+    },
+    {
+      "claim_number": "BH24662685",
+      "policy_number": "CA-7583025-04",
+      "loss_date": "2024-08-20",
+      "report_date": "2024-08-21",
+      "status": "Closed",
+      "description": "Backing incident at customer loading dock",
+      "paid_loss": "8026.82",
+      "paid_expense": "489.64",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8516.46"
+    }
+  ]
+}

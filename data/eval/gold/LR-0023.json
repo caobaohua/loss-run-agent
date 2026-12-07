@@ -1,0 +1,70 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Summit Plaza Partners LLC",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-08-24",
+  "policy_periods": [
+    {
+      "policy_number": "LSICP14441321",
+      "effective_date": "2023-06-01",
+      "expiration_date": "2024-06-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "LSICP12589812",
+      "effective_date": "2024-06-01",
+      "expiration_date": "2025-06-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "LSICP77419873",
+      "effective_date": "2025-06-01",
+      "expiration_date": "2026-06-01",
+      "claim_count": 3,
+      "total_incurred": "93185.01"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L8366477",
+      "policy_number": "LSICP77419873",
+      "loss_date": "2025-07-16",
+      "report_date": null,
+      "status": "Open",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "5851.67",
+      "paid_expense": "1410.25",
+      "reserve": "13441.35",
+      "recovery": "0.00",
+      "total_incurred": "20703.27"
+    },
+    {
+      "claim_number": "L6034585",
+      "policy_number": "LSICP77419873",
+      "loss_date": "2025-11-14",
+      "report_date": null,
+      "status": "Open",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "12671.19",
+      "paid_expense": "2825.68",
+      "reserve": "1764.52",
+      "recovery": "0.00",
+      "total_incurred": "17261.39"
+    },
+    {
+      "claim_number": "L6944239",
+      "policy_number": "LSICP77419873",
+      "loss_date": "2025-11-27",
+      "report_date": null,
+      "status": "Open",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "33653.52",
+      "paid_expense": "7437.43",
+      "reserve": "14129.40",
+      "recovery": "0.00",
+      "total_incurred": "55220.35"
+    }
+  ]
+}

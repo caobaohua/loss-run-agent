@@ -1,0 +1,135 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Sierra Logistics LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-04-14",
+  "policy_periods": [
+    {
+      "policy_number": "CA 5872989 01",
+      "effective_date": "2023-07-01",
+      "expiration_date": "2024-07-01",
+      "claim_count": 3,
+      "total_incurred": "59705.40"
+    },
+    {
+      "policy_number": "CA 5932187 02",
+      "effective_date": "2024-07-01",
+      "expiration_date": "2025-07-01",
+      "claim_count": 2,
+      "total_incurred": "8371.03"
+    },
+    {
+      "policy_number": "CA 8050117 03",
+      "effective_date": "2025-07-01",
+      "expiration_date": "2026-07-01",
+      "claim_count": 3,
+      "total_incurred": "26592.58"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2024-85851",
+      "policy_number": "CA 5872989 01",
+      "loss_date": "2024-01-07",
+      "report_date": "2024-01-07",
+      "status": "Closed",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "37096.91",
+      "paid_expense": "3487.11",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "40584.02"
+    },
+    {
+      "claim_number": "GRM-2024-80997",
+      "policy_number": "CA 5872989 01",
+      "loss_date": "2024-03-11",
+      "report_date": "2024-03-11",
+      "status": "Open",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "7345.59",
+      "paid_expense": "308.51",
+      "reserve": "4055.58",
+      "recovery": "0.00",
+      "total_incurred": "11709.68"
+    },
+    {
+      "claim_number": "GRM-2024-61545",
+      "policy_number": "CA 5872989 01",
+      "loss_date": "2024-05-12",
+      "report_date": "2024-05-15",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "10424.33",
+      "paid_expense": "2303.78",
+      "reserve": "0.00",
+      "recovery": "5316.41",
+      "total_incurred": "7411.70"
+    },
+    {
+      "claim_number": "GRM-2025-64778",
+      "policy_number": "CA 5932187 02",
+      "loss_date": "2025-01-15",
+      "report_date": "2025-02-14",
+      "status": "Open",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "0.00",
+      "paid_expense": "1171.47",
+      "reserve": "6978.60",
+      "recovery": "0.00",
+      "total_incurred": "8150.07"
+    },
+    {
+      "claim_number": "GRM-2025-49161",
+      "policy_number": "CA 5932187 02",
+      "loss_date": "2025-01-25",
+      "report_date": "2025-01-25",
+      "status": "Closed",
+      "description": "Insured vehicle hit while legally parked",
+      "paid_loss": "0.00",
+      "paid_expense": "220.96",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "220.96"
+    },
+    {
+      "claim_number": "GRM-2025-36720",
+      "policy_number": "CA 8050117 03",
+      "loss_date": "2025-07-19",
+      "report_date": "2025-07-24",
+      "status": "Open",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "4699.59",
+      "paid_expense": "789.53",
+      "reserve": "3981.52",
+      "recovery": "0.00",
+      "total_incurred": "9470.64"
+    },
+    {
+      "claim_number": "GRM-2025-84046",
+      "policy_number": "CA 8050117 03",
+      "loss_date": "2025-09-11",
+      "report_date": "2025-09-18",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "6974.05",
+      "paid_expense": "1345.99",
+      "reserve": "0.00",
+      "recovery": "1743.51",
+      "total_incurred": "6576.53"
+    },
+    {
+      "claim_number": "GRM-2025-70846",
+      "policy_number": "CA 8050117 03",
+      "loss_date": "2025-12-05",
+      "report_date": "2025-12-10",
+      "status": "Open",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "7093.21",
+      "paid_expense": "482.34",
+      "reserve": "1700.86",
+      "recovery": "0.00",
+      "total_incurred": "9276.41"
+    }
+  ]
+}

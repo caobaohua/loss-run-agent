@@ -1,0 +1,149 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Golden Logistics Group LLC",
+  "line_of_business": "Commercial Auto",
+  "valuation_date": "2026-08-15",
+  "policy_periods": [
+    {
+      "policy_number": "CA 9124792 01",
+      "effective_date": "2021-02-01",
+      "expiration_date": "2022-02-01",
+      "claim_count": 1,
+      "total_incurred": "23502.48"
+    },
+    {
+      "policy_number": "CA 6629617 02",
+      "effective_date": "2022-02-01",
+      "expiration_date": "2023-02-01",
+      "claim_count": 3,
+      "total_incurred": "15429.22"
+    },
+    {
+      "policy_number": "CA 2855338 03",
+      "effective_date": "2023-02-01",
+      "expiration_date": "2024-02-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA 9723510 04",
+      "effective_date": "2024-02-01",
+      "expiration_date": "2025-02-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "CA 2488492 05",
+      "effective_date": "2025-02-01",
+      "expiration_date": "2026-02-01",
+      "claim_count": 4,
+      "total_incurred": "49893.91"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2021-28970",
+      "policy_number": "CA 9124792 01",
+      "loss_date": "2021-03-22",
+      "report_date": "2021-03-23",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "20652.44",
+      "paid_expense": "2850.04",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "23502.48"
+    },
+    {
+      "claim_number": "GRM-2022-71663",
+      "policy_number": "CA 6629617 02",
+      "loss_date": "2022-06-04",
+      "report_date": "2022-07-04",
+      "status": "Closed",
+      "description": "Windshield struck by debris",
+      "paid_loss": "8965.11",
+      "paid_expense": "2008.18",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10973.29"
+    },
+    {
+      "claim_number": "GRM-2022-34655",
+      "policy_number": "CA 6629617 02",
+      "loss_date": "2022-08-02",
+      "report_date": "2022-08-04",
+      "status": "Closed",
+      "description": "Jackknife on wet pavement, bodily injury to claimant",
+      "paid_loss": "1445.56",
+      "paid_expense": "156.12",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1601.68"
+    },
+    {
+      "claim_number": "GRM-2023-22033",
+      "policy_number": "CA 6629617 02",
+      "loss_date": "2023-01-06",
+      "report_date": "2023-02-05",
+      "status": "Closed",
+      "description": "Cargo shifted causing rollover on ramp",
+      "paid_loss": "2655.12",
+      "paid_expense": "199.13",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2854.25"
+    },
+    {
+      "claim_number": "GRM-2025-71262",
+      "policy_number": "CA 2488492 05",
+      "loss_date": "2025-09-17",
+      "report_date": "2025-09-22",
+      "status": "Open",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "0.00",
+      "paid_expense": "654.31",
+      "reserve": "7591.97",
+      "recovery": "0.00",
+      "total_incurred": "8246.28"
+    },
+    {
+      "claim_number": "GRM-2025-11470",
+      "policy_number": "CA 2488492 05",
+      "loss_date": "2025-10-29",
+      "report_date": "2025-11-03",
+      "status": "Open",
+      "description": "Windshield struck by debris",
+      "paid_loss": "5808.95",
+      "paid_expense": "418.24",
+      "reserve": "5940.02",
+      "recovery": "0.00",
+      "total_incurred": "12167.21"
+    },
+    {
+      "claim_number": "GRM-2025-44578",
+      "policy_number": "CA 2488492 05",
+      "loss_date": "2025-12-22",
+      "report_date": "2025-12-29",
+      "status": "Closed",
+      "description": "Insured rear-ended third party at signal",
+      "paid_loss": "0.00",
+      "paid_expense": "572.03",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "572.03"
+    },
+    {
+      "claim_number": "GRM-2026-19490",
+      "policy_number": "CA 2488492 05",
+      "loss_date": "2026-01-23",
+      "report_date": "2026-01-24",
+      "status": "Open",
+      "description": "Trailer swing struck parked vehicle",
+      "paid_loss": "9095.35",
+      "paid_expense": "573.01",
+      "reserve": "19240.03",
+      "recovery": "0.00",
+      "total_incurred": "28908.39"
+    }
+  ]
+}

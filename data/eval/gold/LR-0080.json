@@ -1,0 +1,181 @@
+{
+  "carrier": "Copperline Indemnity Corp.",
+  "insured_name": "Valley Landscaping Co.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-03-28",
+  "policy_periods": [
+    {
+      "policy_number": "CI/WC/7132915/1",
+      "effective_date": "2022-09-01",
+      "expiration_date": "2023-09-01",
+      "claim_count": 2,
+      "total_incurred": "38835.41"
+    },
+    {
+      "policy_number": "CI/WC/3044237/2",
+      "effective_date": "2023-09-01",
+      "expiration_date": "2024-09-01",
+      "claim_count": 4,
+      "total_incurred": "9099.23"
+    },
+    {
+      "policy_number": "CI/WC/8878660/3",
+      "effective_date": "2024-09-01",
+      "expiration_date": "2025-09-01",
+      "claim_count": 4,
+      "total_incurred": "33811.28"
+    },
+    {
+      "policy_number": "CI/WC/3432896/4",
+      "effective_date": "2025-09-01",
+      "expiration_date": "2026-09-01",
+      "claim_count": 1,
+      "total_incurred": "6703.27"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "CI-21517-D",
+      "policy_number": "CI/WC/7132915/1",
+      "loss_date": "2023-03-08",
+      "report_date": "2023-03-10",
+      "status": "Closed",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "6110.71",
+      "paid_expense": "501.08",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6611.79"
+    },
+    {
+      "claim_number": "CI-40556-F",
+      "policy_number": "CI/WC/7132915/1",
+      "loss_date": "2023-06-18",
+      "report_date": "2023-07-02",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "29188.06",
+      "paid_expense": "3035.56",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "32223.62"
+    },
+    {
+      "claim_number": "CI-26733-A",
+      "policy_number": "CI/WC/3044237/2",
+      "loss_date": "2024-03-23",
+      "report_date": "2024-03-28",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "2052.76",
+      "paid_expense": "82.11",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "2134.87"
+    },
+    {
+      "claim_number": "CI-17751-D",
+      "policy_number": "CI/WC/3044237/2",
+      "loss_date": "2024-05-02",
+      "report_date": "2024-06-01",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "5193.08",
+      "paid_expense": "976.30",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6169.38"
+    },
+    {
+      "claim_number": "CI-13975-E",
+      "policy_number": "CI/WC/3044237/2",
+      "loss_date": "2024-07-27",
+      "report_date": "2024-08-01",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "0.00",
+      "paid_expense": "252.84",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "252.84"
+    },
+    {
+      "claim_number": "CI-27480-A",
+      "policy_number": "CI/WC/3044237/2",
+      "loss_date": "2024-08-22",
+      "report_date": "2024-08-22",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "0.00",
+      "paid_expense": "542.14",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "542.14"
+    },
+    {
+      "claim_number": "CI-56119-F",
+      "policy_number": "CI/WC/8878660/3",
+      "loss_date": "2024-09-13",
+      "report_date": "2024-09-13",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "8184.32",
+      "paid_expense": "1244.02",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "9428.34"
+    },
+    {
+      "claim_number": "CI-57427-F",
+      "policy_number": "CI/WC/8878660/3",
+      "loss_date": "2025-02-17",
+      "report_date": "2025-02-19",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "0.00",
+      "paid_expense": "3100.64",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3100.64"
+    },
+    {
+      "claim_number": "CI-76059-A",
+      "policy_number": "CI/WC/8878660/3",
+      "loss_date": "2025-04-25",
+      "report_date": "2025-06-09",
+      "status": "Open",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "12478.64",
+      "paid_expense": "611.45",
+      "reserve": "1807.07",
+      "recovery": "0.00",
+      "total_incurred": "14897.16"
+    },
+    {
+      "claim_number": "CI-70624-C",
+      "policy_number": "CI/WC/8878660/3",
+      "loss_date": "2025-04-30",
+      "report_date": "2025-05-02",
+      "status": "Closed",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "5665.61",
+      "paid_expense": "719.53",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6385.14"
+    },
+    {
+      "claim_number": "CI-45001-G",
+      "policy_number": "CI/WC/3432896/4",
+      "loss_date": "2026-03-20",
+      "report_date": "2026-03-28",
+      "status": "Open",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "929.37",
+      "paid_expense": "171.00",
+      "reserve": "5602.90",
+      "recovery": "0.00",
+      "total_incurred": "6703.27"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Valley Manufacturing Group LLC",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-07-07",
+  "policy_periods": [
+    {
+      "policy_number": "LSICP22318701",
+      "effective_date": "2021-05-01",
+      "expiration_date": "2022-05-01",
+      "claim_count": 3,
+      "total_incurred": "117526.97"
+    },
+    {
+      "policy_number": "LSICP65706422",
+      "effective_date": "2022-05-01",
+      "expiration_date": "2023-05-01",
+      "claim_count": 2,
+      "total_incurred": "26213.12"
+    },
+    {
+      "policy_number": "LSICP99733143",
+      "effective_date": "2023-05-01",
+      "expiration_date": "2024-05-01",
+      "claim_count": 2,
+      "total_incurred": "29189.28"
+    },
+    {
+      "policy_number": "LSICP37256204",
+      "effective_date": "2024-05-01",
+      "expiration_date": "2025-05-01",
+      "claim_count": 1,
+      "total_incurred": "79584.02"
+    },
+    {
+      "policy_number": "LSICP80937155",
+      "effective_date": "2025-05-01",
+      "expiration_date": "2026-05-01",
+      "claim_count": 2,
+      "total_incurred": "23290.72"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L4024034",
+      "policy_number": "LSICP22318701",
+      "loss_date": "2021-05-30",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "40296.50",
+      "paid_expense": "8059.30",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "48355.80"
+    },
+    {
+      "claim_number": "L7221091",
+      "policy_number": "LSICP22318701",
+      "loss_date": "2021-10-14",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "64333.22",
+      "paid_expense": "4374.66",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "68707.88"
+    },
+    {
+      "claim_number": "L2305163",
+      "policy_number": "LSICP22318701",
+      "loss_date": "2022-04-28",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "0.00",
+      "paid_expense": "463.29",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "463.29"
+    },
+    {
+      "claim_number": "L5902074",
+      "policy_number": "LSICP65706422",
+      "loss_date": "2022-10-30",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Theft of tools from secured unit",
+      "paid_loss": "0.00",
+      "paid_expense": "573.20",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "573.20"
+    },
+    {
+      "claim_number": "L1765564",
+      "policy_number": "LSICP65706422",
+      "loss_date": "2023-03-25",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "21137.61",
+      "paid_expense": "4502.31",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "25639.92"
+    },
+    {
+      "claim_number": "L5337191",
+      "policy_number": "LSICP99733143",
+      "loss_date": "2023-06-12",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "6089.67",
+      "paid_expense": "779.48",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "6869.15"
+    },
+    {
+      "claim_number": "L1401678",
+      "policy_number": "LSICP99733143",
+      "loss_date": "2024-02-12",
+      "report_date": null,
+      "status": "Open",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "6531.83",
+      "paid_expense": "1495.79",
+      "reserve": "16704.51",
+      "recovery": "0.00",
+      "total_incurred": "24732.13"
+    },
+    {
+      "claim_number": "L1859836",
+      "policy_number": "LSICP37256204",
+      "loss_date": "2024-06-02",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "69627.31",
+      "paid_expense": "9956.71",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "79584.02"
+    },
+    {
+      "claim_number": "L8859051",
+      "policy_number": "LSICP80937155",
+      "loss_date": "2025-05-09",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "10457.48",
+      "paid_expense": "2164.70",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "12622.18"
+    },
+    {
+      "claim_number": "L8672465",
+      "policy_number": "LSICP80937155",
+      "loss_date": "2026-03-15",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "9832.76",
+      "paid_expense": "835.78",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10668.54"
+    }
+  ]
+}

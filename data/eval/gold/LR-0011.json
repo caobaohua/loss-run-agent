@@ -1,0 +1,148 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Riverside Event Rentals Inc.",
+  "line_of_business": "General Liability",
+  "valuation_date": "2026-02-22",
+  "policy_periods": [
+    {
+      "policy_number": "LSIGL35326901",
+      "effective_date": "2023-07-01",
+      "expiration_date": "2024-07-01",
+      "claim_count": 6,
+      "total_incurred": "85631.34"
+    },
+    {
+      "policy_number": "LSIGL86635752",
+      "effective_date": "2024-07-01",
+      "expiration_date": "2025-07-01",
+      "claim_count": 2,
+      "total_incurred": "15597.67"
+    },
+    {
+      "policy_number": "LSIGL47652653",
+      "effective_date": "2025-07-01",
+      "expiration_date": "2026-07-01",
+      "claim_count": 1,
+      "total_incurred": "37593.19"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L3624936",
+      "policy_number": "LSIGL35326901",
+      "loss_date": "2023-10-01",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Trip over extension cord at event",
+      "paid_loss": "8933.84",
+      "paid_expense": "1822.50",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10756.34"
+    },
+    {
+      "claim_number": "L4835374",
+      "policy_number": "LSIGL35326901",
+      "loss_date": "2023-11-02",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "36076.11",
+      "paid_expense": "6385.47",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "42461.58"
+    },
+    {
+      "claim_number": "L1569277",
+      "policy_number": "LSIGL35326901",
+      "loss_date": "2023-12-02",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "9124.33",
+      "paid_expense": "1113.17",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "10237.50"
+    },
+    {
+      "claim_number": "L4352281",
+      "policy_number": "LSIGL35326901",
+      "loss_date": "2024-01-16",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "4056.15",
+      "paid_expense": "973.48",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5029.63"
+    },
+    {
+      "claim_number": "L7789963",
+      "policy_number": "LSIGL35326901",
+      "loss_date": "2024-01-21",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "10687.03",
+      "paid_expense": "1784.73",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "12471.76"
+    },
+    {
+      "claim_number": "L6503825",
+      "policy_number": "LSIGL35326901",
+      "loss_date": "2024-02-02",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "4336.30",
+      "paid_expense": "338.23",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "4674.53"
+    },
+    {
+      "claim_number": "L6907677",
+      "policy_number": "LSIGL86635752",
+      "loss_date": "2024-07-29",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "1665.09",
+      "paid_expense": "311.37",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1976.46"
+    },
+    {
+      "claim_number": "L6963847",
+      "policy_number": "LSIGL86635752",
+      "loss_date": "2025-03-01",
+      "report_date": null,
+      "status": "Open",
+      "description": "Food borne illness complaint",
+      "paid_loss": "4984.39",
+      "paid_expense": "677.88",
+      "reserve": "7958.94",
+      "recovery": "0.00",
+      "total_incurred": "13621.21"
+    },
+    {
+      "claim_number": "L2155865",
+      "policy_number": "LSIGL47652653",
+      "loss_date": "2025-10-11",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "30439.83",
+      "paid_expense": "7153.36",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "37593.19"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "carrier": "Granite Ridge Mutual Insurance",
+  "insured_name": "Cedar Landscaping Inc.",
+  "line_of_business": "Workers Compensation",
+  "valuation_date": "2026-10-23",
+  "policy_periods": [
+    {
+      "policy_number": "WC 8623170 01",
+      "effective_date": "2021-11-01",
+      "expiration_date": "2022-11-01",
+      "claim_count": 3,
+      "total_incurred": "22451.35"
+    },
+    {
+      "policy_number": "WC 8409358 02",
+      "effective_date": "2022-11-01",
+      "expiration_date": "2023-11-01",
+      "claim_count": 5,
+      "total_incurred": "114240.53"
+    },
+    {
+      "policy_number": "WC 6871845 03",
+      "effective_date": "2023-11-01",
+      "expiration_date": "2024-11-01",
+      "claim_count": 2,
+      "total_incurred": "1948.81"
+    },
+    {
+      "policy_number": "WC 5901118 04",
+      "effective_date": "2024-11-01",
+      "expiration_date": "2025-11-01",
+      "claim_count": 3,
+      "total_incurred": "54198.75"
+    },
+    {
+      "policy_number": "WC 1220398 05",
+      "effective_date": "2025-11-01",
+      "expiration_date": "2026-11-01",
+      "claim_count": 1,
+      "total_incurred": "3802.58"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "GRM-2022-74694",
+      "policy_number": "WC 8623170 01",
+      "loss_date": "2022-01-27",
+      "report_date": "2022-01-30",
+      "status": "Closed",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "6817.57",
+      "paid_expense": "722.66",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7540.23"
+    },
+    {
+      "claim_number": "GRM-2022-64801",
+      "policy_number": "WC 8623170 01",
+      "loss_date": "2022-05-07",
+      "report_date": "2022-05-21",
+      "status": "Open",
+      "description": "Heat exhaustion on job site",
+      "paid_loss": "6484.06",
+      "paid_expense": "1595.08",
+      "reserve": "3820.15",
+      "recovery": "0.00",
+      "total_incurred": "11899.29"
+    },
+    {
+      "claim_number": "GRM-2022-40983",
+      "policy_number": "WC 8623170 01",
+      "loss_date": "2022-06-17",
+      "report_date": "2022-06-17",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "2454.63",
+      "paid_expense": "557.20",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3011.83"
+    },
+    {
+      "claim_number": "GRM-2022-38891",
+      "policy_number": "WC 8409358 02",
+      "loss_date": "2022-11-05",
+      "report_date": "2022-12-05",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "8614.48",
+      "paid_expense": "1378.32",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "9992.80"
+    },
+    {
+      "claim_number": "GRM-2023-51802",
+      "policy_number": "WC 8409358 02",
+      "loss_date": "2023-02-06",
+      "report_date": "2023-02-11",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "0.00",
+      "paid_expense": "276.52",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "276.52"
+    },
+    {
+      "claim_number": "GRM-2023-46592",
+      "policy_number": "WC 8409358 02",
+      "loss_date": "2023-04-16",
+      "report_date": "2023-04-30",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "70368.02",
+      "paid_expense": "12032.93",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "82400.95"
+    },
+    {
+      "claim_number": "GRM-2023-28563",
+      "policy_number": "WC 8409358 02",
+      "loss_date": "2023-05-29",
+      "report_date": "2023-07-13",
+      "status": "Open",
+      "description": "Struck by forklift in aisle 4",
+      "paid_loss": "0.00",
+      "paid_expense": "113.37",
+      "reserve": "9327.03",
+      "recovery": "0.00",
+      "total_incurred": "9440.40"
+    },
+    {
+      "claim_number": "GRM-2023-83636",
+      "policy_number": "WC 8409358 02",
+      "loss_date": "2023-06-17",
+      "report_date": "2023-06-20",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "10024.68",
+      "paid_expense": "2105.18",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "12129.86"
+    },
+    {
+      "claim_number": "GRM-2024-71842",
+      "policy_number": "WC 6871845 03",
+      "loss_date": "2024-02-15",
+      "report_date": "2024-02-29",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "0.00",
+      "paid_expense": "725.22",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "725.22"
+    },
+    {
+      "claim_number": "GRM-2024-51292",
+      "policy_number": "WC 6871845 03",
+      "loss_date": "2024-07-02",
+      "report_date": "2024-07-09",
+      "status": "Closed",
+      "description": "Repetitive motion injury, right shoulder",
+      "paid_loss": "1017.96",
+      "paid_expense": "205.63",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "1223.59"
+    },
+    {
+      "claim_number": "GRM-2024-83550",
+      "policy_number": "WC 5901118 04",
+      "loss_date": "2024-12-20",
+      "report_date": "2024-12-25",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "17135.77",
+      "paid_expense": "3187.25",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "20323.02"
+    },
+    {
+      "claim_number": "GRM-2025-35917",
+      "policy_number": "WC 5901118 04",
+      "loss_date": "2025-01-10",
+      "report_date": "2025-02-09",
+      "status": "Closed",
+      "description": "Laceration from box cutter",
+      "paid_loss": "13765.23",
+      "paid_expense": "1087.45",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "14852.68"
+    },
+    {
+      "claim_number": "GRM-2025-87194",
+      "policy_number": "WC 5901118 04",
+      "loss_date": "2025-05-23",
+      "report_date": "2025-05-30",
+      "status": "Open",
+      "description": "Fall from ladder, fractured wrist",
+      "paid_loss": "14512.72",
+      "paid_expense": "1843.12",
+      "reserve": "2667.21",
+      "recovery": "0.00",
+      "total_incurred": "19023.05"
+    },
+    {
+      "claim_number": "GRM-2026-46952",
+      "policy_number": "WC 1220398 05",
+      "loss_date": "2026-02-26",
+      "report_date": "2026-03-05",
+      "status": "Closed",
+      "description": "Lower back strain lifting boxes",
+      "paid_loss": "3233.49",
+      "paid_expense": "569.09",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3802.58"
+    }
+  ]
+}

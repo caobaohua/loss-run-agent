@@ -1,0 +1,214 @@
+{
+  "carrier": "Blue Heron Casualty Company",
+  "insured_name": "Bayview Fitness Studio Inc.",
+  "line_of_business": "General Liability",
+  "valuation_date": "2026-04-24",
+  "policy_periods": [
+    {
+      "policy_number": "GL-8505203-01",
+      "effective_date": "2021-12-01",
+      "expiration_date": "2022-12-01",
+      "claim_count": 3,
+      "total_incurred": "77786.49"
+    },
+    {
+      "policy_number": "GL-8374045-02",
+      "effective_date": "2022-12-01",
+      "expiration_date": "2023-12-01",
+      "claim_count": 0,
+      "total_incurred": "0.00"
+    },
+    {
+      "policy_number": "GL-9441130-03",
+      "effective_date": "2023-12-01",
+      "expiration_date": "2024-12-01",
+      "claim_count": 2,
+      "total_incurred": "18055.04"
+    },
+    {
+      "policy_number": "GL-8146681-04",
+      "effective_date": "2024-12-01",
+      "expiration_date": "2025-12-01",
+      "claim_count": 5,
+      "total_incurred": "45640.20"
+    },
+    {
+      "policy_number": "GL-3655557-05",
+      "effective_date": "2025-12-01",
+      "expiration_date": "2026-12-01",
+      "claim_count": 3,
+      "total_incurred": "64264.33"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "BH22338283",
+      "policy_number": "GL-8505203-01",
+      "loss_date": "2022-02-14",
+      "report_date": "2022-02-21",
+      "status": "Closed",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "5102.83",
+      "paid_expense": "484.77",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "5587.60"
+    },
+    {
+      "claim_number": "BH22843543",
+      "policy_number": "GL-8505203-01",
+      "loss_date": "2022-03-14",
+      "report_date": "2022-04-28",
+      "status": "Closed",
+      "description": "Damage to client property during install",
+      "paid_loss": "36516.10",
+      "paid_expense": "6609.41",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "43125.51"
+    },
+    {
+      "claim_number": "BH22992901",
+      "policy_number": "GL-8505203-01",
+      "loss_date": "2022-03-27",
+      "report_date": "2022-05-11",
+      "status": "Closed",
+      "description": "Damage to client property during install",
+      "paid_loss": "25084.88",
+      "paid_expense": "3988.50",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "29073.38"
+    },
+    {
+      "claim_number": "BH24414499",
+      "policy_number": "GL-9441130-03",
+      "loss_date": "2024-07-31",
+      "report_date": "2024-08-01",
+      "status": "Open",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "2588.93",
+      "paid_expense": "111.32",
+      "reserve": "6878.33",
+      "recovery": "0.00",
+      "total_incurred": "9578.58"
+    },
+    {
+      "claim_number": "BH24300954",
+      "policy_number": "GL-9441130-03",
+      "loss_date": "2024-11-30",
+      "report_date": "2024-12-01",
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "7345.29",
+      "paid_expense": "1131.17",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "8476.46"
+    },
+    {
+      "claim_number": "BH25900711",
+      "policy_number": "GL-8146681-04",
+      "loss_date": "2025-01-14",
+      "report_date": "2025-01-17",
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "15035.69",
+      "paid_expense": "1684.00",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "16719.69"
+    },
+    {
+      "claim_number": "BH25122317",
+      "policy_number": "GL-8146681-04",
+      "loss_date": "2025-05-30",
+      "report_date": "2025-05-31",
+      "status": "Open",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "8406.03",
+      "paid_expense": "764.95",
+      "reserve": "2475.46",
+      "recovery": "0.00",
+      "total_incurred": "11646.44"
+    },
+    {
+      "claim_number": "BH25729109",
+      "policy_number": "GL-8146681-04",
+      "loss_date": "2025-06-13",
+      "report_date": "2025-06-15",
+      "status": "Open",
+      "description": "Damage to client property during install",
+      "paid_loss": "0.00",
+      "paid_expense": "388.80",
+      "reserve": "10016.01",
+      "recovery": "0.00",
+      "total_incurred": "10404.81"
+    },
+    {
+      "claim_number": "BH25820542",
+      "policy_number": "GL-8146681-04",
+      "loss_date": "2025-07-14",
+      "report_date": "2025-07-15",
+      "status": "Closed",
+      "description": "Food borne illness complaint",
+      "paid_loss": "2611.32",
+      "paid_expense": "616.27",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3227.59"
+    },
+    {
+      "claim_number": "BH25145617",
+      "policy_number": "GL-8146681-04",
+      "loss_date": "2025-11-14",
+      "report_date": "2025-11-14",
+      "status": "Closed",
+      "description": "Falling shelf item struck customer",
+      "paid_loss": "3055.09",
+      "paid_expense": "586.58",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3641.67"
+    },
+    {
+      "claim_number": "BH26765450",
+      "policy_number": "GL-3655557-05",
+      "loss_date": "2026-01-07",
+      "report_date": "2026-01-09",
+      "status": "Open",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "7000.03",
+      "paid_expense": "1057.00",
+      "reserve": "20192.68",
+      "recovery": "0.00",
+      "total_incurred": "28249.71"
+    },
+    {
+      "claim_number": "BH26738231",
+      "policy_number": "GL-3655557-05",
+      "loss_date": "2026-03-03",
+      "report_date": "2026-04-02",
+      "status": "Open",
+      "description": "Customer slip and fall on wet floor",
+      "paid_loss": "20912.59",
+      "paid_expense": "2969.59",
+      "reserve": "2999.63",
+      "recovery": "0.00",
+      "total_incurred": "26881.81"
+    },
+    {
+      "claim_number": "BH26321648",
+      "policy_number": "GL-3655557-05",
+      "loss_date": "2026-03-25",
+      "report_date": "2026-04-08",
+      "status": "Open",
+      "description": "Product caused allergic reaction",
+      "paid_loss": "7326.80",
+      "paid_expense": "769.31",
+      "reserve": "1036.70",
+      "recovery": "0.00",
+      "total_incurred": "9132.81"
+    }
+  ]
+}

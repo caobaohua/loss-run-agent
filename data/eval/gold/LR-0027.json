@@ -1,0 +1,122 @@
+{
+  "carrier": "Lakeshore Specialty Insurance Co.",
+  "insured_name": "Summit Manufacturing Group LLC",
+  "line_of_business": "Commercial Property",
+  "valuation_date": "2026-04-03",
+  "policy_periods": [
+    {
+      "policy_number": "LSICP37535591",
+      "effective_date": "2023-12-01",
+      "expiration_date": "2024-12-01",
+      "claim_count": 2,
+      "total_incurred": "27551.60"
+    },
+    {
+      "policy_number": "LSICP64424002",
+      "effective_date": "2024-12-01",
+      "expiration_date": "2025-12-01",
+      "claim_count": 2,
+      "total_incurred": "23172.60"
+    },
+    {
+      "policy_number": "LSICP60827023",
+      "effective_date": "2025-12-01",
+      "expiration_date": "2026-12-01",
+      "claim_count": 3,
+      "total_incurred": "98141.56"
+    }
+  ],
+  "claims": [
+    {
+      "claim_number": "L3583503",
+      "policy_number": "LSICP37535591",
+      "loss_date": "2024-04-10",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Kitchen fire, smoke damage",
+      "paid_loss": "6934.61",
+      "paid_expense": "742.00",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "7676.61"
+    },
+    {
+      "claim_number": "L4754226",
+      "policy_number": "LSICP37535591",
+      "loss_date": "2024-11-10",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Hail damage to rooftop units",
+      "paid_loss": "23604.50",
+      "paid_expense": "1935.57",
+      "reserve": "0.00",
+      "recovery": "5665.08",
+      "total_incurred": "19874.99"
+    },
+    {
+      "claim_number": "L2560138",
+      "policy_number": "LSICP64424002",
+      "loss_date": "2025-02-15",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Roof damage from wind storm",
+      "paid_loss": "11723.51",
+      "paid_expense": "2321.25",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "14044.76"
+    },
+    {
+      "claim_number": "L4324507",
+      "policy_number": "LSICP64424002",
+      "loss_date": "2025-03-20",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "7748.59",
+      "paid_expense": "1379.25",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "9127.84"
+    },
+    {
+      "claim_number": "L4000728",
+      "policy_number": "LSICP60827023",
+      "loss_date": "2026-01-14",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "3457.00",
+      "paid_expense": "318.04",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "3775.04"
+    },
+    {
+      "claim_number": "L2688905",
+      "policy_number": "LSICP60827023",
+      "loss_date": "2026-02-08",
+      "report_date": null,
+      "status": "Open",
+      "description": "Water damage from burst pipe",
+      "paid_loss": "77735.11",
+      "paid_expense": "12593.09",
+      "reserve": "3884.77",
+      "recovery": "0.00",
+      "total_incurred": "94212.97"
+    },
+    {
+      "claim_number": "L2631194",
+      "policy_number": "LSICP60827023",
+      "loss_date": "2026-03-11",
+      "report_date": null,
+      "status": "Closed",
+      "description": "Vandalism to storefront glass",
+      "paid_loss": "0.00",
+      "paid_expense": "153.55",
+      "reserve": "0.00",
+      "recovery": "0.00",
+      "total_incurred": "153.55"
+    }
+  ]
+}
