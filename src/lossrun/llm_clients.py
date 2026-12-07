@@ -61,11 +61,12 @@ class AnthropicClient:
         body = {
             "model": self.model,
             "max_tokens": max_tokens,
-            "temperature": 0,
+            # NOTE (Dec 7 2026): the 5-5 model generation rejects `temperature` (400: deprecated for this model); omit it entirely.
             "system": system,
             "messages": [{"role": "user", "content": user}],
             "tools": [{"name": tool_name, "description": tool_description, "input_schema": schema}],
-            "tool_choice": {"type": "tool", "name": tool_name},
+            # NOTE (Dec 7 2026): the 5-5 model generation rejects forced tool_choice ("tool"/"any" -> 400 invalid_request_error). "auto" still returns a tool_use block for this single-tool extraction prompt.
+            "tool_choice": {"type": "auto"},
         }
         headers = {"x-api-key": self.api_key, "anthropic-version": "2023-06-01", "content-type": "application/json"}
         start = time.monotonic()

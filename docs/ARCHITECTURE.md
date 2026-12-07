@@ -149,9 +149,10 @@ One small protocol, `LLMClient.call_tool(system, user, tool_name, tool_descripti
 max_tokens) -> ToolCallResult`, with three implementations:
 
 - `AnthropicClient`: the Anthropic HTTP API called directly with `urllib` (no SDK dependency),
-  temperature 0, forced tool choice, up to 4 retries on 408/429/500/502/503/529 with capped
-  exponential backoff. Model from `LLM_MODEL` (default `claude-sonnet-5-5`), key from
-  `ANTHROPIC_API_KEY`.
+  up to 4 retries on 408/429/500/502/503/529 with capped exponential backoff. Model from
+  `LLM_MODEL` (default `claude-sonnet-5-5`), key from `ANTHROPIC_API_KEY`. Note: the 5-5 model
+  generation rejects `temperature` and forced `tool_choice`, so the client sends neither —
+  `tool_choice` is `auto`, which still returns a tool-use block for this single-tool prompt.
 - `BedrockClient`: AWS Bedrock Converse API via boto3 — how many insurers reach Claude inside
   their own AWS accounts. Model from `BEDROCK_MODEL_ID`, region from `AWS_REGION`.
 - `FakeClient`: returns scripted tool inputs in order and records every prompt; the test double
@@ -278,6 +279,16 @@ avoidable reviews, 0.26 s per document, 0 tokens. The unseen carrier (`ledger`, 
 written for it) scores 0% field accuracy and 0% straight-through — every one of its documents
 went to a person, which is the safe failure. The 2026 format change (`table_v2`, paid columns
 swapped) is caught by the header check, not the arithmetic: the amounts still add up.
+
+The LLM strategies were measured on the same 80 documents (Dec 6, 2026; `reports/eval_hybrid.md`,
+`reports/eval_llm.md`; model `claude-sonnet-5-5`). Hybrid (rules first, Claude when they fail):
+field accuracy 100.0%, claim recall 100.0%, 100.0% fully correct, 67.5% straight-through,
+**0.0% silent errors**, 100% caught, 1.2% avoidable reviews, 6.46 s per document, 121,998 tokens
+in / 84,211 out. Claude for every document: 100.0% / 100.0% / 100.0% fully correct, 66.2%
+straight-through, **0.0% silent errors**, 100% caught, 2.5% avoidable reviews, 12.04 s per
+document, 251,852 tokens in / 164,542 out. The `ledger` layout the rules could not parse at all
+goes to 100% field accuracy under both LLM strategies. Hybrid is the default: the same accuracy
+at roughly half the tokens and latency.
 
 Tests (38, `pytest -q`, no API key needed): `tests/test_core.py` covers parsing, money/date
 formats, generator determinism, the validator, the classifier, rules exactness and drift, the

@@ -2,7 +2,7 @@
 
 **An AI agent that turns commercial insurance loss runs (PDFs, including scans) into validated claims data, sends anything doubtful to a person, and measures itself against a labeled evaluation set.**
 
-[![ci](https://github.com/OWNER/loss-run-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/loss-run-agent/actions/workflows/ci.yml)
+[![ci](https://github.com/caobaohua/loss-run-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/caobaohua/loss-run-agent/actions/workflows/ci.yml)
 ![python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -46,7 +46,7 @@ Each box is a plain Python function over one state object ([`pipeline.py`](src/l
 |---|---|
 | `read_document` | Text layer via pdfplumber; pages without one are rendered, denoised and OCR'd with Tesseract. |
 | `classify` | Is this a loss run, and which carrier layout is it? |
-| `extract` | Rules for known layouts; for anything else, Claude via a forced tool call that returns schema-valid JSON (Pydantic). |
+| `extract` | Rules for known layouts; for anything else, Claude via a tool call that returns schema-valid JSON (Pydantic). |
 | `validate` | 12 business rules, e.g. paid + expense + reserve − recovery = incurred; claims sum to the printed period total; claim count matches; loss date inside the policy term. |
 | `escalate_to_llm` | Hybrid mode: rules failed validation or saw format drift, so the LLM takes over. |
 | `repair` | The LLM gets the rule failures and the document again, up to 2 times. It is told never to change a printed value just to make the numbers agree, and carrier misprints are never sent for repair. |
@@ -60,8 +60,8 @@ Each box is a plain Python function over one state object ([`pipeline.py`](src/l
 | Strategy | Field accuracy | Claim recall | Straight-through | **Silent errors** | Errors caught |
 |---|---:|---:|---:|---:|---:|
 | Rules only (offline, free) | 73.3% | 74.5% | 40.0% | **0.0%** | 100% |
-| Hybrid: rules, then Claude | _run `make eval-hybrid`_ | | | | |
-| Claude for every document | _run `make eval-llm`_ | | | | |
+| Hybrid: rules, then Claude | 100.0% | 100.0% | 67.5% | **0.0%** | 100% |
+| Claude for every document | 100.0% | 100.0% | 66.2% | **0.0%** | 100% |
 
 What the rules-only baseline shows (full report: [`reports/eval_rules.md`](reports/eval_rules.md)):
 
@@ -69,10 +69,15 @@ What the rules-only baseline shows (full report: [`reports/eval_rules.md`](repor
 * **They never fail silently.** The 2026 format change is the dangerous case: swapped columns still add up, so every arithmetic check passes. A header check catches it instead and sends the document to review.
 * Every document with a wrong value went to a person. The cost of that safety is a 40% straight-through rate, and raising it without letting errors through is what the LLM path is for.
 
+What the LLM paths add (full reports: [`reports/eval_hybrid.md`](reports/eval_hybrid.md), [`reports/eval_llm.md`](reports/eval_llm.md)):
+
+* Hybrid reaches 100.0% field accuracy and 100.0% claim recall with **0.0% silent errors**, lifting straight-through from 40.0% to 67.5% — including the unseen `ledger` layout, which goes from 0% to 100% field accuracy. It takes 6.46 s per document (121,998 tokens in / 84,211 out).
+* Claude for every document matches the accuracy (100.0% / 100.0%, 0.0% silent errors) at 66.2% straight-through, but costs about twice the tokens (251,852 in / 164,542 out) and twice the time (12.04 s per document) — so hybrid is the default. The extra reviews are mostly uncertain fields, not errors: avoidable reviews are 1.2% (hybrid) vs 2.5% (Claude-only).
+
 ## Quick start
 
 ```bash
-git clone https://github.com/OWNER/loss-run-agent.git && cd loss-run-agent
+git clone https://github.com/caobaohua/loss-run-agent.git && cd loss-run-agent
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"            # add ,langgraph or ,bedrock as needed
 # OCR needs Tesseract: brew install tesseract  |  sudo apt-get install tesseract-ocr
