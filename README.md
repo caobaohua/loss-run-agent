@@ -78,7 +78,7 @@ What the LLM paths add (full reports: [`reports/eval_hybrid.md`](reports/eval_hy
 
 ```bash
 git clone https://github.com/caobaohua/loss-run-agent.git && cd loss-run-agent
-python -m venv .venv && source .venv/bin/activate
+python3.12 -m venv .venv && source .venv/bin/activate   # Python 3.11+ required
 pip install -e ".[dev]"            # add ,langgraph or ,bedrock as needed
 # OCR needs Tesseract: brew install tesseract  |  sudo apt-get install tesseract-ocr
 
